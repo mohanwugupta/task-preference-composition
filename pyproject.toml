@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "task-preference-composition"
+version = "0.1.0"
+description = "Auditable Luna outcome-rating validation and factorial task stimulus design"
+requires-python = ">=3.11"
+dependencies = ["numpy==2.2.6", "scipy==1.16.1", "networkx==3.5"]
+
+[project.optional-dependencies]
+test = ["pytest==8.4.1"]
+plots = ["matplotlib==3.10.5"]
+live = ["openai==2.6.0"]
+
+[tool.setuptools.packages.find]
+include = ["publication*", "experiments*", "utility_engineering_replication*", "feature_space_pilot*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

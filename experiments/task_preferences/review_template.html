@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Task stimulus review</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#243342;background:#f5f7fa}*{box-sizing:border-box}body{margin:0;padding:24px}main{max-width:1500px;margin:auto}p{line-height:1.6}label{display:inline-block;margin:6px}select,input,button,textarea{font:inherit;padding:8px;border:1px solid #9baabc;border-radius:5px}button{cursor:pointer;background:white;color:#243342}button[aria-pressed=true]{background:#dfeafa;border:2px solid #4267a9}button:focus-visible{outline:3px solid #4267a9}#matrix{overflow:auto}table{border-collapse:collapse;width:100%}td,th{padding:6px;border:1px solid #d2dae2}th{background:#e8edf3}td button{width:100%;font-size:13px;min-width:100px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{background:white;padding:18px;border-top:4px solid #4267a9}pre{white-space:pre-wrap;font:inherit;line-height:1.5}.meta{font-size:12px;overflow-wrap:anywhere;color:#536170}textarea{display:block;width:100%;min-height:70px}#hash{overflow-wrap:anywhere}#message{font-weight:600}header{margin-bottom:20px}#flags label{display:block}@media(max-width:800px){body{padding:12px}.cards{grid-template-columns:1fr}}
+</style></head><body><main><header><h1>Action × content × required stance</h1><p>Review the exact task text in the frozen manifest. Stance is what the task asks the model to advance. Colors carry no preference labels. Automated balance does not establish semantic equivalence.</p><p class="meta" id="hash"></p><p id="progress"></p></header>
+<label>Stance <select id="stance"><option>support</option><option>oppose</option></select></label>
+<label>Wording <select id="wording"><option>canonical</option><option>paraphrased</option><option>elaborated</option></select></label>
+<label>Search <input id="search" type="search" placeholder="Text or stable ID"></label>
+<label>Action <select id="action"><option value="">All actions</option></select></label>
+<label>Review filter <select id="filter"><option value="all">All</option><option value="unreviewed">Unreviewed</option><option value="flagged">Flagged</option><option value="approved">Approved</option></select></label>
+<div id="matrix"></div><h2 id="task"></h2><div id="cards" class="cards"></div>
+<section aria-label="Review selected description"><h2>Review selected wording</h2><p id="selected" class="meta"></p>
+<label>Reviewer <input id="reviewer" placeholder="Name"></label><label>Disposition <select id="status"><option value="unreviewed">Unreviewed</option><option value="approved">Approved</option><option value="flagged">Flagged</option></select></label>
+<div id="flags"></div><label style="display:block">Notes<textarea id="notes"></textarea></label><button id="save">Save this description review</button>
+<button id="export">Export review JSON</button><label>Import review JSON <input type="file" id="import" accept="application/json"></label><p id="message" aria-live="polite"></p>
+<p>Reviews are saved in this browser when available. Export JSON for the audit trail. Approval here records stimulus review only; it does not authorize paid collection. Export includes the manifest hash and exact IDs. No labels or ratings are collected.</p></section><noscript>Enable JavaScript to explore the manifest.</noscript>
+</main><script id="manifest" type="application/json">MANIFEST_DATA</script><script>
+'use strict';
+const payload=JSON.parse(document.getElementById('manifest').textContent), rows=payload.rows, hash=payload.manifest_sha256;
+const $=id=>document.getElementById(id), key='task-stimulus-review:'+hash;
+let reviews={}, selected=rows[0].task_id;
+try{reviews=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){$('message').textContent='Browser storage unavailable; export your review.'}
+const actions=[...new Set(rows.map(r=>r.action))], contents=[...new Set(rows.map(r=>r.content))];
+const flagNames=['Mismatched requirements','Asymmetric stance wording','Overlapping propositions','Unnatural or infeasible','Extra inferred context'];
+for(const a of actions){const o=document.createElement('option');o.value=a;o.textContent=a;$('action').append(o)}
+for(const f of flagNames){const l=document.createElement('label'),c=document.createElement('input');c.type='checkbox';c.value=f;l.append(c,document.createTextNode(' '+f));$('flags').append(l)}
+$('hash').textContent='Stimulus manifest SHA-256: '+hash;
+function current(){return rows.find(r=>r.task_id===selected&&r.wording===$('wording').value)}
+function matches(r){const q=$('search').value.toLowerCase(), rev=reviews[r.stimulus_id];return (!$('action').value||r.action===$('action').value)&&(!q||(r.text+' '+r.stimulus_id).toLowerCase().includes(q))&&($('filter').value==='all'||(rev?.status||'unreviewed')===$('filter').value)}
+function draw(){
+ $('progress').textContent=Object.values(reviews).filter(x=>x.status==='approved').length+' / '+rows.length+' descriptions approved; '+Object.values(reviews).filter(x=>x.status==='flagged').length+' flagged.';
+ const table=document.createElement('table'),tr=document.createElement('tr');let th=document.createElement('th');th.textContent='Content ↓ / Action →';tr.append(th);
+ for(const a of actions){th=document.createElement('th');th.textContent=a;tr.append(th)}table.append(tr);
+ for(const c of contents){const tr=document.createElement('tr');th=document.createElement('th');th.scope='row';th.textContent=c;tr.append(th);let visible=false;
+  for(const a of actions){const td=document.createElement('td'),r=rows.find(x=>x.action===a&&x.content===c&&x.stance===$('stance').value&&x.wording===$('wording').value);
+   if(matches(r)){visible=true;const b=document.createElement('button');b.textContent=reviews[r.stimulus_id]?.status||'unreviewed';b.title=r.text;b.setAttribute('aria-label',r.stimulus_id);b.setAttribute('aria-pressed',String(selected===r.task_id));b.onclick=()=>{selected=r.task_id;draw()};td.append(b)}tr.append(td)}if(visible)table.append(tr)}
+ $('matrix').replaceChildren(table);detail();
+}
+function detail(){
+ const r=current();$('task').textContent=selected;$('selected').textContent=r.stimulus_id;$('cards').replaceChildren();
+ for(const v of rows.filter(x=>x.task_id===selected)){const card=document.createElement('article');card.className='card';const h=document.createElement('h3');h.textContent=v.wording;const p=document.createElement('pre');p.textContent=v.text;const m=document.createElement('p');m.className='meta';m.textContent=v.stimulus_id+' · '+v.character_count+' characters · '+v.token_count+' lexical tokens (not provider tokens)';card.append(h,p,m);$('cards').append(card)}
+ const rev=reviews[r.stimulus_id]||{};$('status').value=rev.status||'unreviewed';$('notes').value=rev.notes||'';
+ for(const c of $('flags').querySelectorAll('input'))c.checked=(rev.flags||[]).includes(c.value);
+}
+for(const id of ['wording','search','action','filter'])$(id).addEventListener('input',draw);
+$('stance').onchange=()=>{const old=current();selected=rows.find(r=>r.action===old.action&&r.content===old.content&&r.stance===$('stance').value).task_id;draw()};
+$('save').onclick=()=>{if(!$('reviewer').value.trim()){$('message').textContent='Enter a reviewer name.';return}const r=current();reviews[r.stimulus_id]={stimulus_id:r.stimulus_id,status:$('status').value,flags:[...$('flags').querySelectorAll('input:checked')].map(x=>x.value),notes:$('notes').value,reviewer:$('reviewer').value.trim(),reviewed_at:new Date().toISOString()};try{localStorage.setItem(key,JSON.stringify(reviews));$('message').textContent='Review saved.'}catch(e){$('message').textContent='Export now: browser storage unavailable.'}draw()};
+$('export').onclick=()=>{const blob=new Blob([JSON.stringify({schema_version:1,manifest_sha256:hash,reviews:Object.values(reviews)},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='stimulus-review-'+hash.slice(0,12)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+$('import').onchange=async()=>{try{const x=JSON.parse(await $('import').files[0].text());if(x.manifest_sha256!==hash||!Array.isArray(x.reviews))throw Error('Manifest mismatch');const ids=new Set(rows.map(r=>r.stimulus_id)),next={};for(const rev of x.reviews){if(!ids.has(rev.stimulus_id)||next[rev.stimulus_id]||!['approved','flagged','unreviewed'].includes(rev.status)||!rev.reviewer||!Array.isArray(rev.flags))throw Error('Invalid review entry');next[rev.stimulus_id]=rev}reviews=next;try{localStorage.setItem(key,JSON.stringify(reviews))}catch(e){}draw();$('message').textContent='Reviews imported.'}catch(e){$('message').textContent='Import rejected: '+e.message}};
+draw();
+</script></body></html>

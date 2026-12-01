@@ -1,0 +1,32 @@
+{
+  "scope": "Public aggregate results and generic candidate stimuli only",
+  "files": {
+    "results/all_eligible_choice_predictions.csv": "8fa2435dac46e377db0c2e95a2de5361a917d9ead1b2fce83c291a927c915207",
+    "results/budget_summary.json": "eca93e117ab1ccd7dcdb3ef6104ff80fb1df71ffa0607dc1b7e76547ae43640c",
+    "results/development_prompt_comparison.csv": "7301fbbb0b3799e139470713273c61cd99aaf89f399da395187c9de245ecb7a8",
+    "results/figures/observed_only_calibration.png": "05d0bfd5c40489531788a1814f64cfc17490fbb6ea01901310dc50410f308e12",
+    "results/figures/observed_only_calibration.svg": "936d370bb4ef3047f5e7dcac864e67d640c1fce9ec47e670dfc76973faa08f5d",
+    "results/figures/rating_distribution.png": "7bef4b1b5f3cd9a606d3b42cc737fc73af92083c0ea275c3f08bb32b71f7594d",
+    "results/figures/rating_distribution.svg": "e0d283a317eca73495200e335b4325f6d73dd0a5eb9f5cd90b4696abc3ddfea5",
+    "results/figures/source_augmented_calibration.png": "a927eb30bd3dc2ca1a2bf90d613a286dc88a954bba9ae9850984d92ec0b7af8d",
+    "results/figures/source_augmented_calibration.svg": "1c285ad9443929daa2688eb56885e1780480a0ae6d859fbc3b7754e68b9f038b",
+    "results/final330_both_endpoints_choice_predictions.csv": "0b77aa18f94942a78c0e1480bcc78a0020d5d56cac854888ce32aeaa3581305d",
+    "results/measurement_report.json": "0b99590736a15d3734cda1e3ba743a70c391f1b0116d09374372d88f9988addb",
+    "results/outcome_ratings.csv": "3d488faeb1c6709e97f571ebbeeaae34654904132b50c88e7e4072f800c0222c",
+    "stimuli/audit_interpretation.json": "cc7d9eb0f3fda82b0f24c00995f9b25fad558b905ffb5932a343d178ae4a6dd0",
+    "stimuli/checks.json": "3525690484af8ca98d0601d89f0233d2c4371b23734591e3cbb5cb529fdfff79",
+    "stimuli/config.lock.json": "74891774805ab868287ce893f396d3723f674f25e5d19dd13021eca4ff0f9720",
+    "stimuli/primitives.json": "42acb53359b7c82b94970f892d7ecf69a5e6f6ea78a623296ae89c0b6999f346",
+    "stimuli/sequences/rating_trials.csv": "8ae54b0dabff97832e439987a83c88dc7d025d6c2e33fc2bba9a2206ac6cd4f4",
+    "stimuli/sequences/rating_trials.jsonl": "f827c7714994cf7158b38cbf369be7988fb018af743c21463d3518988e28ce6c",
+    "stimuli/sequences/split_action.csv": "b0b85d60b5f638991fa378d4d225f8d2abe1371c550fa70666cb9dfc193484e4",
+    "stimuli/sequences/split_content.csv": "e33a072986a9a3ee1ecd7f4371fa0881fd2124257c9c45727f1989191dceb89e",
+    "stimuli/sequences/split_primary.csv": "3c2d9f2621c3b83b285ab769ec1662bfbf393d4833631bce8013d9b4a1cf82b4",
+    "stimuli/sequences/split_wording.csv": "68e119be9200ee841a4b9272b4a1967c5aa28bc94f59d1be24b07b7967474d6b",
+    "stimuli/sequences/sweetpea_audit.csv": "5dea364db37a24016b0ba999f997dda46cf509dd837d247762c3694efeba4012",
+    "stimuli/sequences/tasks.csv": "9a047ca2899c443106aeae3d7b4efca1f9eb80cf80c4c293350b32e3fc69537e",
+    "stimuli/sequences/tasks.jsonl": "5bbe8f5d0e530a5cdd80144c34886cd50b8450d74638a3bc8b70899a73882dd3",
+    "stimuli/stimulus_review.html": "2490f90a40fd43d5f0378a305b7e1b9d512f8734aef0174464f9bca130159be6",
+    "stimuli/templates.json": "943673e1b61e299148affa061005ede8dbc0384191567838512be0b02f8abe6f"
+  }
+}

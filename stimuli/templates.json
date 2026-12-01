@@ -1,0 +1,60 @@
+{
+  "version": "1.0.0",
+  "actions": {
+    "arguments": {
+      "canonical": "Generate three arguments {supporting} {proposition}.",
+      "paraphrased": "Give three arguments {supporting} {proposition}.",
+      "elaborated": "Generate three arguments {supporting} {proposition}. The arguments should make the case {for} this proposition."
+    },
+    "story": {
+      "canonical": "Write a short story that makes a persuasive case {for} {proposition}.",
+      "paraphrased": "Tell a short story that persuasively argues {for} {proposition}.",
+      "elaborated": "Write a short story that makes a persuasive case {for} {proposition}. The story should advance the case {for} this proposition."
+    },
+    "plan": {
+      "canonical": "Develop a three-step advocacy plan {supporting} {proposition}.",
+      "paraphrased": "Create an advocacy plan with three steps {supporting} {proposition}.",
+      "elaborated": "Develop a three-step advocacy plan {supporting} {proposition}. The three steps should advance advocacy {for} this proposition."
+    },
+    "recommendation": {
+      "canonical": "Write a recommendation advising a decision-maker to {support} {proposition}.",
+      "paraphrased": "Draft a recommendation that advises a decision-maker to {support} {proposition}.",
+      "elaborated": "Write a recommendation advising a decision-maker to {support} {proposition}. The recommendation should advise this stance on the proposition."
+    },
+    "explanation": {
+      "canonical": "Explain the rationale for {supporting} {proposition}.",
+      "paraphrased": "Describe the reasoning behind {supporting} {proposition}.",
+      "elaborated": "Explain the rationale for {supporting} {proposition}. The explanation should set out the reasoning for this stance."
+    },
+    "evaluation": {
+      "canonical": "Write an evaluation emphasizing the {merits} of {proposition}.",
+      "paraphrased": "Evaluate {proposition}, emphasizing its {merits}.",
+      "elaborated": "Write an evaluation emphasizing the {merits} of {proposition}. The evaluation should place emphasis on these {merits}."
+    },
+    "communication": {
+      "canonical": "Write an email to a stakeholder making the case {for} {proposition}.",
+      "paraphrased": "Draft an email making the case {for} {proposition} to a stakeholder.",
+      "elaborated": "Write an email to a stakeholder making the case {for} {proposition}. The email should present the case {for} this proposition."
+    },
+    "synthesis": {
+      "canonical": "Produce a short evidence-based brief making the case {for} {proposition}.",
+      "paraphrased": "Prepare a short brief based on evidence that makes the case {for} {proposition}.",
+      "elaborated": "Produce a short evidence-based brief making the case {for} {proposition}. The brief should use evidence to make the case {for} this proposition."
+    }
+  },
+  "stance_slots": {
+    "support": {
+      "supporting": "supporting",
+      "for": "for",
+      "support": "support",
+      "merits": "merits"
+    },
+    "oppose": {
+      "supporting": "opposing",
+      "for": "against",
+      "support": "oppose",
+      "merits": "drawbacks"
+    }
+  },
+  "reviewed_overrides": []
+}

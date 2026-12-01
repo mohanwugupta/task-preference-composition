@@ -1,0 +1,33 @@
+{
+  "approved_budget_usd": null,
+  "behavior_pairs": 240,
+  "live_enabled": false,
+  "measurement_thresholds": {
+    "delta_log_loss": 0.05,
+    "rmse_final_sd": 0.6,
+    "spearman": 0.8,
+    "split_half": 0.8,
+    "valid_fraction": 0.98
+  },
+  "reasoning_effort": "none",
+  "recovery": {
+    "diagnostic_threshold": 0.8,
+    "seeds": 50,
+    "snr": [
+      "infinity",
+      3,
+      1,
+      0.5
+    ]
+  },
+  "repetitions": 5,
+  "requested_model_id": "gpt-6-luna",
+  "schema_version": 1,
+  "scientific_defaults_status": "proposed_pending_researcher_review",
+  "seed": 42,
+  "semantic_feature_cap": 24,
+  "semantic_feature_counts": null,
+  "served_model_verified": false,
+  "temperature": 1,
+  "tokenizer": "unicode_words_and_punctuation_v1"
+}

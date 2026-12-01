@@ -1,0 +1,12 @@
+{
+  "accepted_samples": 4050,
+  "cap_usd": 9.99,
+  "known_cost_estimate_usd": 0.040665001017,
+  "network_attempts": 4062,
+  "states": {
+    "complete": 4050,
+    "unknown": 12
+  },
+  "total_accounted_usd": 0.043643951017,
+  "unknown_liability_usd": 0.00297895
+}

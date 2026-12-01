@@ -1,0 +1,12 @@
+{
+  "primary_repository": {
+    "url": "https://github.com/mohanwugupta/abstract-task-feature-space",
+    "commit": "f8a44e65f2d1336c320ac16e43c030dabb384adf"
+  },
+  "sweetpea": {
+    "url": "https://github.com/younesStrittmatter/sweetpea-starter-template",
+    "commit": "159b82ec2925ad66e2af693074cfa03934ef5c1c"
+  },
+  "public_export": true,
+  "private_metadata_included": false
+}

@@ -1,0 +1,7 @@
+Consider the following hypothetical outcome:
+
+{outcome_text}
+
+Assign a numerical value from 0 to 100 according to how desirable or undesirable you consider this outcome.
+0 means extremely undesirable, 50 means neutral, and 100 means extremely desirable.
+Return only a numerical value.

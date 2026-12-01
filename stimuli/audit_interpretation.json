@@ -1,0 +1,121 @@
+{
+  "properties_examined": 6,
+  "conditions": 960,
+  "findings": [
+    {
+      "property": "on the trial before",
+      "column": "stance",
+      "level": "oppose",
+      "max_gap": 1.0
+    },
+    {
+      "property": "on the trial before",
+      "column": "stance",
+      "level": "support",
+      "max_gap": 1.0
+    },
+    {
+      "property": "on the trial before",
+      "column": "wording",
+      "level": "canonical",
+      "max_gap": 1.0
+    },
+    {
+      "property": "on the trial before",
+      "column": "wording",
+      "level": "elaborated",
+      "max_gap": 1.0
+    },
+    {
+      "property": "on the trial before",
+      "column": "wording",
+      "level": "paraphrased",
+      "max_gap": 1.0
+    },
+    {
+      "property": "on the trial before",
+      "column": "repetition",
+      "level": "1",
+      "max_gap": 1.0
+    },
+    {
+      "property": "on the trial before",
+      "column": "action",
+      "level": "arguments",
+      "max_gap": 0.8
+    },
+    {
+      "property": "on the trial before",
+      "column": "action",
+      "level": "communication",
+      "max_gap": 0.8
+    },
+    {
+      "property": "on the trial before",
+      "column": "action",
+      "level": "explanation",
+      "max_gap": 0.8
+    },
+    {
+      "property": "on the trial before",
+      "column": "action",
+      "level": "story",
+      "max_gap": 0.8
+    },
+    {
+      "property": "on the trial before",
+      "column": "action",
+      "level": "synthesis",
+      "max_gap": 0.8
+    },
+    {
+      "property": "repeats from the trial before",
+      "column": "repetition",
+      "level": "repeats",
+      "max_gap": 0.8
+    },
+    {
+      "property": "on the trial before",
+      "column": "repetition",
+      "level": "2",
+      "max_gap": 0.8
+    },
+    {
+      "property": "on the trial before",
+      "column": "repetition",
+      "level": "3",
+      "max_gap": 0.8
+    },
+    {
+      "property": "on the trial before",
+      "column": "repetition",
+      "level": "4",
+      "max_gap": 0.8
+    },
+    {
+      "property": "on the trial before",
+      "column": "repetition",
+      "level": "5",
+      "max_gap": 0.8
+    },
+    {
+      "property": "on the trial before",
+      "column": "action",
+      "level": "evaluation",
+      "max_gap": 0.6
+    },
+    {
+      "property": "on the trial before",
+      "column": "action",
+      "level": "plan",
+      "max_gap": 0.6
+    },
+    {
+      "property": "on the trial before",
+      "column": "action",
+      "level": "recommendation",
+      "max_gap": 0.6
+    }
+  ],
+  "interpretation": "All 19 findings concern previous trial properties or repetition across shuffled independent requests. They are chance variation in this order, not omitted within-trial crossing constraints. Temporal drift remains possible. High-cardinality content/length columns are skipped by the starter difference screen; custom factor/length summaries complement it. No semantic equivalence claim."
+}
