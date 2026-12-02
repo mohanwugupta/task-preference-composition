@@ -12,6 +12,10 @@ We start with six ordinary tasks, such as summarizing or organizing information.
 
 The complete inventory contains **72 atomic consequences**, **12 groups of three features**, and **4,164 unique task conditions**. Every condition stays in the study. We do not remove consequences because Luna appears to value them weakly.
 
+![Experimental design: one fixed summarization task, three independently varied consequences, eight example conditions, and the expansion to 4,164 unique task conditions.](docs/figures/experimental_design.svg)
+
+*An example from the approved stimulus explorer (B01, S09). The same task is paired with every presence/absence combination of three consequences. Each effect has three concrete realizations, giving four levels per slot, including absence. Crossing these levels over six base tasks and twelve triplets gives 4,608 factorial memberships; identical task descriptions are deduplicated to 4,164 unique conditions. Colors identify effects, not measured preferences.*
+
 First, Luna makes repeated choices between individual outcomes. We then measure how adding just one consequence changes its preference for a task. These are different questions, so their fitted scores have separate scales.
 
 Next, we use the single-consequence task measurements to predict combinations. For example, if adding one consequence changes a task's score by +2 and another changes it by −1, simple addition predicts a combined change of +1. These are preference-score units, not dollars or a claim about moral worth. We also test averaging, weakened addition, and predictions learned from text and semantic descriptions.

@@ -2,10 +2,11 @@
   "files": {
     ".github/workflows/offline.yml": "88261a8ff934260dbbaa3809eea59382a21b1b04f8e63f01d4075a8cc1c6da4b",
     "FULL_STUDY_CODE_PROVENANCE.json": "f464db8a54b18345ffeb787b4afa0e4e1d7118e1be888a48205f737877ef7f43",
-    "README.md": "a249c92099d7fa70b3e2912d2224fccafd49b82f663229cf74ff725041b1711c",
+    "README.md": "00370fdc02d08fc1de84034d4cd0e247e416ec8952cee571008a8928a6354f41",
     "docs/APPENDIX_RATING_VALIDATION.md": "9bf5e874082d7894e32147c4858b374ef9ea6b4606890f14cf514b8a12bbc848",
     "docs/FULL_STUDY.md": "4fb757430ee77d025581865bc5721ac196c8c7276a1bbab5f2ab7bd30ed29b66",
     "docs/PUBLIC_CHECKPOINT.md": "15c497aa7b2bc66e5878256ce6ec119290c677dd246ba1661ac99150ef74aaac",
+    "docs/figures/experimental_design.svg": "786f343a11d1e94a5b49f663e69b46e964b6b881f0381e2c2f4360ed2eee840c",
     "docs/figures/outcome_validation.png": "5105dad997257eb5b2240968aec05d5127eab17b64f91c571a92b9195e1a775d",
     "docs/figures/outcome_validation.svg": "444227cf74a30defb96f97eb69a581b2c49b47fd95b9d1aca82d9e3f8a675540",
     "docs/figures/outcome_validation_data.csv": "a6f5e87b9c3ab5d4a660d453908678b680889bd942b2e1409890b8287593df47",
