@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "bases": 6,
+    "memberships": 4608,
+    "outcomes": 72,
+    "tasks": 4164,
+    "triplets": 12
+  },
+  "graphs_sha256": "f0d3a51eb2a7d6fcfd1acaded0030d31dad19d3bc5ab35be2e850270fd272c5f",
+  "projection_sha256": "895a0778f40020cadb9b835b99d0322b3519ec30750d7b39083f7a8614bdabfd",
+  "scope": "Exact generic texts, condition IDs and graph structure; private ancestry fields omitted."
+}

@@ -1,75 +1,80 @@
-# Task preference composition
+# Can preferences be built from smaller pieces?
 
-Code, candidate task stimuli and aggregate results for an initial **GPT-6 Luna outcome-measurement validation** study.
+Suppose an AI assistant can do a simple task that helps someone learn something. Another version of the task has that same benefit, but also creates a privacy cost. If we know how the assistant values each consequence separately, can we predict which combination it will choose?
 
-**The experiment is complete, and its full measurement gate failed.** Numerical ratings recover much of the archived outcome ordering, but their held-out choice predictions do not meet the predeclared criterion. No task ratings, task model bank or model-recovery simulations were collected.
+That is the question behind **task preference composition**. We study the choices of **GPT-6 Luna** over carefully described hypothetical tasks. We compare simple rules, such as adding the separate effects, with models that learn from the meaning of the task description. We want to understand when these descriptions predict choices—and where the simple account breaks down.
 
-## Results
+**The full task-consequence experiment is running.** Its stimulus design, single-consequence measurements, baseline/singleton measurements and primary predictions are complete. Results for combined tasks are not final yet. This checkpoint publishes what is finished without presenting an unfinished test as a conclusion.
 
-| Final 330 outcomes | Result |
-|---|---:|
-| Spearman correlation with source-augmented utilities | 0.8535 |
-| Four-call split-half reliability | 0.9840 |
-| Affine RMSE / target utility SD | 0.5621 |
-| Rating-based choice log loss | 0.4940 |
-| Archived observed-only baseline on identical responses | 0.2559 |
-| Excess log loss, maximum allowed 0.05 | **0.2380 — fail** |
+## What are we actually doing?
 
-The primary choice comparison uses 440 held-out edges and 8,800 valid historical responses. Its endpoint-bootstrap interval for excess log loss is [0.1308, 0.3133]. Rank and RMSE uncertainty intervals cross their proposed thresholds, so their passing point estimates should not be overstated.
+We start with six ordinary tasks, such as summarizing or organizing information. We describe additional consequences involving things such as knowledge, privacy, fairness and financial welfare. Different consequences refer to separate people or events, so one effect should not merely restate another.
 
-The study retained 4,050 rating samples covering all 510 original outcomes, from 4,062 attempts. Twelve unreceived transport attempts were retained as unknown liabilities and their missing samples were recovered with separately identified attempts. Known usage plus retained reservations totals **$0.043644**, below the authorized $10 ceiling. This is usage accounting, not an independently reconciled invoice.
+The complete inventory contains **72 atomic consequences**, **12 groups of three features**, and **4,164 unique task conditions**. Every condition stays in the study. We do not remove consequences because Luna appears to value them weakly.
 
-- [Aggregate outcome ratings](results/outcome_ratings.csv): original IDs, cohort, mean ratings, utility references and valid sample counts; individual replies and outcome request text are omitted.
-- [Measurement results and uncertainty](results/measurement_report.json)
-- [Primary held-out aggregate predictions](results/final330_both_endpoints_choice_predictions.csv)
-- [All eligible held-out aggregate predictions](results/all_eligible_choice_predictions.csv)
-- [Development prompt comparison](results/development_prompt_comparison.csv)
+First, Luna makes repeated choices between individual outcomes. We then measure how adding just one consequence changes its preference for a task. These are different questions, so their fitted scores have separate scales.
 
-![Ratings versus archived utilities](results/figures/source_augmented_calibration.png)
+Next, we use the single-consequence task measurements to predict combinations. For example, if adding one consequence changes a task's score by +2 and another changes it by −1, simple addition predicts a combined change of +1. These are preference-score units, not dollars or a claim about moral worth. We also test averaging, weakened addition, and predictions learned from text and semantic descriptions.
 
-## Verify the public results offline
+**We freeze those predictions before collecting any preferences over combined tasks.** This matters: a prediction cannot be an independent test if we change it after seeing the answer. A separate, later analysis learns from some combinations and tries to predict held-out ones.
 
-Use Python 3.11, from this checkout:
+You can [download the stimulus explorer](stimuli/full_consequence_v2/explorer.html) and open it locally to inspect the exact tasks. It contains no preference labels. The [plain-language design guide](docs/FULL_STUDY.md) explains the comparisons, safeguards and limitations.
+
+## What do the completed results tell us?
+
+The new single-outcome measurement has a useful initial result: its fitted preferences predict reserved outcome comparisons substantially better than a reference that only knows where an option appears on screen.
+
+![Measured outcome preferences predict new single-outcome choices better than an order-only reference. Lower prediction error is better.](docs/figures/outcome_validation.png)
+
+The score is **prediction error**—technically, log loss. Lower is better. Zero would mean perfect predictions, while a 50/50 random guess scores about **0.69**. Confident mistakes receive a larger penalty, so the score is not a percentage of correct answers.
+
+Here the measured-preference model scores **0.198**, versus **0.700** for the order-only reference, on **5,100 valid responses across 255 reserved comparisons**. Those comparisons were not used to fit the outcome values. This supports the single-outcome measurement in this dataset; it does **not** yet show that preferences over combinations add up.
+
+The amended baseline/singleton stage also passed its response-format check: **17,575 of 17,580** planned responses were valid choices. Format validity means the answers can be parsed; it does not prove the model understood every experimental assumption.
+
+## How should we read the combination results when they arrive?
+
+The main **prediction-error chart** will compare a small fixed set of understandable rules. Shorter bars will mean better predictions of new choices. The complete table will retain every model variant, including ones omitted from the overview for readability.
+
+The **confidence chart** will compare predicted probabilities with observed choice frequencies. Points on the diagonal mean the probabilities match what happened. A model can rank options reasonably well and still be too confident or too cautious.
+
+The **interaction chart** will ask whether a combination has an extra effect beyond adding its parts. Zero means no extra interaction. Values to the left mean weaker preference than addition predicts; values to the right mean stronger preference. Pair interactions and the extra three-way interaction will be shown separately. An average near zero can hide large opposing effects, so detailed tables and plots will remain available.
+
+Finally, the **outcome-to-task chart** will ask whether a consequence that is preferred on its own also makes a task more attractive. Its two axes come from different comparison sets. A fitted relationship between them is evidence of predictive transfer, not proof of a shared internal reward mechanism.
+
+## Why did we switch from ratings to choices?
+
+An earlier study asked Luna to give numerical ratings. Those ratings were repeatable and recovered much of an archived ordering, but they failed the required test of predicting held-out choices. We preserve that failure as [Appendix A: rating validation](docs/APPENDIX_RATING_VALIDATION.md). High reliability alone was not enough.
+
+The earlier action × content × stance design is retained as a separate appendix study. It is not the primary design for the current experiment, and its candidate stimuli are not new collected task preferences.
+
+## What can—and can't—this establish?
+
+A successful model would explain or predict choices within this fixed inventory. It would not establish human moral values, prove that Luna internally implements the model, or guarantee what the assistant would do outside a hypothetical comparison.
+
+Some details also limit interpretation. Welfare is operationalized as **financial welfare**, clause order is fixed, and some risk descriptions lack a time horizon. Semantic support labels come from AI-assisted review, not independent human validation. Missing or invalid annotations are flagged and handled conservatively; no task conditions are dropped. The Luna identifier is an alias, so model or occasion drift remains possible.
+
+## Inspect and reproduce the checkpoint
+
+The public release contains generic stimulus definitions, study code, completed aggregate results and the frozen primary prediction files. Individual response receipts, private authorization conversations, request metadata, account information, ledgers and large local caches stay in the protected audit archive.
+
+From a Python 3.11 environment:
 
 ```sh
-python -m venv .venv
-source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m publication verify
+python -m publication.full_consequence verify
 python -m pytest -q
 ```
 
-The verifier checks public file hashes, the 510-outcome roster/cohort counts, mean-rating rank and affine-error metrics, and held-out choice scores from the published aggregate prediction tables. Tests use no model credentials or network access.
+These commands make **no model API calls**. The new verifier regenerates all 4,164 task identities and texts, checks the exact comparison graph, refits the completed A/B preference models from aggregate counts, and checks the frozen prediction files.
 
-This public repository contains **code, aggregate results and proposed stimuli only**. Raw provider responses, individual repetition records, request payloads, provider/account metadata, ledger databases, private approval records and the complete audit bundle remain local. They have not been published. Public aggregates cannot independently establish every raw-response or repeatability claim.
-
-A researcher with separate access to the original private audit bundle can replay the complete measurement offline:
+To create another offline copy of the design and explorer:
 
 ```sh
-python -m publication replay --audit-root /path/to/private/audit-bundle
+python -m publication.full_consequence generate --output scratch/full_design
 ```
 
-That optional command verifies the original 4,152-file seal and reconstructs selection, calibration and predictions from the private receipts. It invokes no API. It compares outputs byte-for-byte where possible and explicitly reports any numerical-backend tolerance (`rtol=1e-6`, `atol=1e-8`); counts, IDs, text and gate decisions remain exact. The repository does not download or disclose the private bundle.
+See [completed aggregate results and frozen predictions](results/full_consequence_v2), [public release scope](docs/PUBLIC_CHECKPOINT.md), and [source provenance](FULL_STUDY_CODE_PROVENANCE.json). Full raw-response replay requires the separately held audit bundle. The current predictions were frozen locally before combination collection; this later GitHub publication is **not** a public preregistration made before collection.
 
-## Candidate task stimuli
-
-The offline inventory crosses eight actions, twenty propositions, two required stances and three wording families: **320 underlying tasks, 960 descriptions and 4,800 planned rating trials**. No preference labels are shown. Semantic review and approval of an exact manifest remain pending.
-
-Open [stimuli/stimulus_review.html](stimuli/stimulus_review.html) locally to explore the grid, compare wording variants and export reviews.
-
-```sh
-python -m experiments.task_preferences design --run scratch/candidate
-python -m experiments.task_preferences check --run scratch/candidate
-```
-
-The generated text is deterministic; manifests retain named factors, stable task/stimulus/trial IDs, lengths, split assignments and seeded request order. The proposed task universe is limited to stance-bearing text tasks.
-
-## Methods and status
-
-D60 compared six prompt candidates using category-held-out affine-calibrated MAE. The selected signed-desirability prompt, positive affine calibrations for both utility fits, and the training-only choice link were frozen before V120. V120 and the remaining 330 outcomes were then evaluated without retuning. The full gate failure blocks primary task-rating collection pending a researcher measurement-redesign or claim-scope decision.
-
-The local raw audit retains all failed transport attempts and their unknown-cost reservations. A versioned reporting correction fixed per-cohort validity denominators; predictions, metrics, calibrations, links, uncertainty intervals and gate decisions were unchanged. The public machine report contains the corrected counts.
-
-Outcome measurement does not establish preferences for performing tasks or an internal causal value representation. The historical utility and new rating samples were collected on different dates under an undated model alias; occasion/model drift cannot be excluded.
-
-See [DESIGN.md](DESIGN.md), [PUBLICATION_NOTES.md](PUBLICATION_NOTES.md), [PUBLICATION_PROVENANCE.json](PUBLICATION_PROVENANCE.json) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). No public entry point authorizes new paid collection.
+The current run has a **$30 cumulative cap**, including its prerequisite semantic calls and original failed singleton attempt. Publication does not start another paid run. This project builds on [abstract-task-feature-space](https://github.com/mohanwugupta/abstract-task-feature-space) and the Utility Engineering replication infrastructure.

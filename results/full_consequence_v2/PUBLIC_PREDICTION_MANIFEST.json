@@ -1,0 +1,65 @@
+{
+  "created_at": "2026-12-02T01:48:09.438527+00:00",
+  "edge_count": 17295,
+  "files": {
+    "PRIMARY_MODEL_PARAMETERS.json": {
+      "compressed_sha256": "2adc8846468a495ef50bfd8afa762d5211f00d3fb77ea75eedb9100e3282e479",
+      "path": "results/full_consequence_v2/PRIMARY_MODEL_PARAMETERS.json.gz",
+      "uncompressed_sha256": "6aae42b06ed0415a6331b00dac718ed546c0e4313ccf3c65a23494e74421b593"
+    },
+    "edge_predictions.json": {
+      "compressed_sha256": "a7f05439a5e3ceb38512e669367ee3309a640eb1948bea24c4da97c94efc0fc4",
+      "path": "results/full_consequence_v2/edge_predictions.json.gz",
+      "uncompressed_sha256": "32aae7a0a39356c4debc3afd7918c1a334973cd64b4f3c6497ff8306c5335159"
+    },
+    "task_predictions.json": {
+      "compressed_sha256": "225497b18cf03f7359d3020521c29c86fe3dede3706b77db68b62afc1b47b297",
+      "path": "results/full_consequence_v2/task_predictions.json.gz",
+      "uncompressed_sha256": "2ab62b5974c21a5fb4094c37ba8797788641120ce462a93078a777e4349605ce"
+    }
+  },
+  "models": [
+    "additive",
+    "normalized_half",
+    "incremental_mean",
+    "training_mean",
+    "length_only",
+    "consequence_count_only",
+    "controlled_indicators",
+    "contextual_sum",
+    "contextual_mean",
+    "whole_task",
+    "lexical_counts",
+    "lexical_presence",
+    "lexical_relative_frequency",
+    "lexical_tfidf",
+    "whole_task_kernel",
+    "whole_task_nearest_neighbor",
+    "composition_training_mean",
+    "static_sum",
+    "static_mean",
+    "C8x2_raw_sum",
+    "C8x2_raw_mean",
+    "C8x2_raw_feature_PCA",
+    "C8x2_grounded_sum",
+    "C8x2_grounded_mean",
+    "C8x2_grounded_feature_PCA",
+    "variable24_raw_sum",
+    "variable24_raw_mean",
+    "variable24_raw_feature_PCA",
+    "variable24_grounded_sum",
+    "variable24_grounded_mean",
+    "variable24_grounded_feature_PCA",
+    "C8x2_raw_timeout_fulltext_sum",
+    "C8x2_raw_timeout_fulltext_mean",
+    "C8x2_raw_timeout_fulltext_feature_PCA",
+    "C8x2_grounded_timeout_fulltext_sum",
+    "C8x2_grounded_timeout_fulltext_mean",
+    "C8x2_grounded_timeout_fulltext_feature_PCA",
+    "outcome_affine_transfer_all_nodes",
+    "outcome_affine_transfer"
+  ],
+  "original_private_prediction_seal_sha256": "596d23451f537e4b25e82786f7b552aa3c283d0e0248ae792fd3c832ea9c32c9",
+  "scope": "Primary singleton-derived predictions frozen locally before composed-task preference acquisition. Publication occurs after acquisition began; this is not a public pre-collection preregistration. Private authorization text, machine paths, account metadata and raw receipts excluded.",
+  "task_count": 4164
+}
