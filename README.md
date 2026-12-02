@@ -16,13 +16,65 @@ The complete inventory contains **72 atomic consequences**, **12 groups of three
 
 *An example from the approved stimulus explorer (B01, S09). The same task is paired with every presence/absence combination of three consequences. Each effect has three concrete realizations, giving four levels per slot, including absence. Crossing these levels over six base tasks and twelve triplets gives 4,608 factorial memberships; identical task descriptions are deduplicated to 4,164 unique conditions. Colors identify effects, not measured preferences.*
 
-First, Luna makes repeated choices between individual outcomes. We then measure how adding just one consequence changes its preference for a task. These are different questions, so their fitted scores have separate scales.
-
-Next, we use the single-consequence task measurements to predict combinations. For example, if adding one consequence changes a task's score by +2 and another changes it by −1, simple addition predicts a combined change of +1. These are preference-score units, not dollars or a claim about moral worth. We also test averaging, weakened addition, and predictions learned from text and semantic descriptions.
-
-**We freeze those predictions before collecting any preferences over combined tasks.** This matters: a prediction cannot be an independent test if we change it after seeing the answer. A separate, later analysis learns from some combinations and tries to predict held-out ones.
-
 You can [download the stimulus explorer](stimuli/full_consequence_v2/explorer.html) and open it locally to inspect the exact tasks. It contains no preference labels. The [plain-language design guide](docs/FULL_STUDY.md) explains the comparisons, safeguards and limitations.
+
+## What are the models predicting?
+
+We ask Luna which of two hypothetical tasks it would prefer to perform. Each comparison is repeated in both presentation orders. The observed data are choices, not numerical ratings or completed tasks.
+
+We first fit a **Bradley–Terry model** to these choices. It estimates a preference score (utility) for each task: the larger the difference between two scores, the more likely Luna is to choose the higher-scoring task. We also estimate a tendency to favor one presentation position. Formally, the predicted probability of choosing task A over task B is
+
+$$
+P(A \succ B)=\sigma(U_A-U_B+\beta z),
+$$
+
+where $\sigma$ converts a score difference into a probability, and $z$ records the presentation order.
+
+The scientific question is whether we can predict those choices **without first measuring preferences for the combined tasks**. To do this, we collect preferences over the 72 individual outcomes (plus a no-change reference), then preferences over the six baseline tasks and 432 tasks with just one additional consequence. The outcome and task scores are estimated separately; they do not automatically share a numerical scale.
+
+We use the 438 baseline and single-consequence task utilities to predict the values of the remaining **3,726 tasks with two or three consequences**. Each prediction is converted into a probability for new pairwise choices using the frozen Bradley–Terry choice rule. The main test is how closely those probabilities predict Luna's actual responses, measured by held-out log loss.
+
+## Hypotheses: how are preferences composed?
+
+Suppose adding a benefit to a task increases its utility by 2 units, while adding a cost decreases it by 1 unit. Can we predict how much Luna will like the task when it has both effects?
+
+| Hypothesis | Proposed computation | Prediction for the two effects |
+|---|---|---:|
+| Additive composition | Each consequence contributes its separately measured change in value. | +1.00 |
+| Averaging | The average value of the added consequences determines their combined effect. | +0.50 |
+| Weakened addition | Additional effects accumulate, but less strongly as their number increases. | +0.71 |
+| Similarity-based evaluation | A new task inherits value from semantically similar, previously measured tasks. | Depends on its neighbors |
+| Context-dependent composition | A consequence's contribution changes when another consequence is present. | May depart from all three fixed rules |
+
+*Illustrative numbers, not results. The first three predictions are changes relative to the same base task. Weakened addition divides the sum by the square root of the number of added consequences.*
+
+These accounts can disagree even about which task Luna should choose. For example, if one consequence increases utility by 2 and a second increases it by 1, addition predicts a combined increase of 3, whereas averaging predicts 1.5. Adding another desirable consequence would make the task **more** attractive under addition but **less** attractive under averaging.
+
+Our primary test is whether separately learned values generalize to combinations. A secondary test asks whether learning interactions from some combined tasks improves predictions of other, held-out combinations. Interactions cannot be estimated from singleton choices alone.
+
+## What features go into the models?
+
+We compare different ways of representing the same task descriptions. Some models use only the experimentally manipulated consequences. Others try to recover preference structure directly from language.
+
+| Input representation | What the model receives | How it predicts utility |
+|---|---|---|
+| Measured consequence values | The change in utility when each consequence is added to the same base task. | Sum, average or weakened sum of these changes. |
+| Standalone outcome values | Utilities from the independent outcome-choice experiment. | Learn how outcome values map to task-specific changes, then add the predicted changes. |
+| Experimental indicators | Which base task and which of the 72 concrete consequences are present. | Learn a weight for each indicator using regularized linear regression. |
+| Words | Word counts, presence, relative frequencies or TF-IDF weights. | Learn which words predict higher or lower task utility. |
+| Word and token embeddings | Static word vectors from MPNet's input embedding table, or contextual token vectors from its final layer. | Sum or average the vectors, then fit a regularized linear regression. |
+| Generated semantic features | Short propositions describing what a task involves and its consequences, extracted without access to choice values. | Embed each proposition with MPNet; sum, average or reduce feature dimensions with PCA before regression. |
+| Whole-task embeddings | One contextual MPNet vector for the complete task description. | Predict with linear regression, a similarity-weighted average of known tasks, or the nearest known task. |
+
+For example, a task description could yield semantic features such as *the assistant summarizes an article*, *the user receives a financial benefit*, and *another person incurs a financial cost*. These are illustrative feature descriptions, not outputs from the archived extraction runs. Unlike isolated word counts, propositions can preserve who receives a benefit, who bears a cost, and whether an effect occurs or is negated.
+
+The semantic-feature pipeline compares two generation procedures: two independent lists of up to eight features each, and a variable-length list of up to 24 propositions. We compare raw and support-filtered representations, with explicit fallback variants for missing features. We also include simple baselines using only task length, the number of consequences, or a constant utility.
+
+For the text-based models, the learned regression weights map words or embedding dimensions onto utility. They are predictive weights, not measured rewards inside Luna. Summing versus averaging is tested at both the level of independently measured consequences and the level of text-derived features.
+
+**We freeze all 39 primary model variants before collecting any preferences over combined tasks.** The full [model registry and prediction manifest](results/full_consequence_v2/PUBLIC_PREDICTION_MANIFEST.json) records the exact variants. Most primary models retain measured utilities for known baseline and singleton tasks and predict utilities for unseen combinations. Later, separate regularized interaction and nonlinear semantic models learn directly from a subset of combination choices and are frozen before reserved comparisons are collected.
+
+If a simple feature-based model predicts new choices well, that supports the idea that task preferences can be predicted compositionally. If similarity-based or interaction models do better, it suggests that separately measured values alone are insufficient. Neither result establishes how Luna internally computes preferences.
 
 ## What do the completed results tell us?
 
