@@ -4,7 +4,7 @@ Suppose an AI assistant can perform a task that helps someone learn. Another ver
 
 We study this question in **GPT-6 Luna**, comparing simple rules for combining consequences with models that learn preferences from language.
 
-**Study status:** The full run is complete. Collection, analysis, graph review, the independent audit, and raw-response replay passed. Total usage plus unresolved-cost reserves was **$26.16 of the $30 cap**. Start with the [final researcher handoff](docs/researcher_handoff/RESEARCHER_RESULTS_HANDOFF.md) for the findings, evidence tables, and methodological caveats.
+**Study complete:** 4,164 task conditions, 415,991 usable main-study responses, and an independently audited, replayed analysis. Total accounted API cost: $26.16. [Jump to the results](#what-did-we-find) or read the [full researcher handoff](docs/researcher_handoff/RESEARCHER_RESULTS_HANDOFF.md).
 
 ## Experimental design
 
@@ -75,43 +75,61 @@ Summation and averaging are tested both on measured consequence values and on te
 
 ## What did we find?
 
-**Simple addition often predicts which option Luna chooses, but assigns too much confidence to some wrong predictions.** Weakening the summed effects improves prediction error. Calibrated standalone outcome values perform better still. The generated semantic-feature models do not show an advantage here.
+**Knowing which outcomes Luna prefers helps us predict its preferences over novel combinations.** Adding separately measured task values recovers much of the choice ordering, but produces poorly calibrated probabilities. Calibrating standalone outcome values before adding them gives better predictions than raw addition or the tested language-based models.
 
-On **74,511 valid responses across 3,726 reserved comparison pairs**, the main results were:
+We collected 415,991 usable responses across the main study. The primary results below use **74,511 responses across 3,726 reserved comparison pairs**. All primary predictions were frozen before combination choices were collected.
 
-| Prediction rule | Prediction error ↓ | Response accuracy ↑ |
-|---|---:|---:|
-| Calibrated outcome values; measured singleton comparisons | 0.528 | 81.4% |
-| Calibrated outcome values throughout (sensitivity) | 0.488 | 82.3% |
-| Learn from experimental feature indicators | 0.594 | 80.6% |
-| Add, then weaken the total | 0.621 | 78.3% |
-| Average the separate effects | 0.655 | 76.5% |
-| Add without weakening | 0.694 | 78.7% |
-| Random guessing | 0.693 | 50.0% |
+### Outcome values transfer to task preferences
 
-Prediction error is log loss: lower is better, zero is perfect, and a random 50/50 guess scores about 0.69. Confident mistakes receive a strong penalty. This explains how addition can get many choices right while its log loss is about the same as chance; it still contains useful information about which option is preferred.
-
-![A fixed representative subset of models; shorter bars mean lower prediction error. The calibrated-transfer entries are in the table above and the complete results.](docs/researcher_handoff/figures/preference_prediction.png)
-
-The chart shows a representative set fixed before the reserved test, rather than the best-scoring entries selected afterward. [All 40 model/reference rows](docs/researcher_handoff/evidence/primary_models.csv) are retained.
-
-The 0.488 result is the descriptive minimum across the frozen model bank, not an adjusted claim of a uniquely winning mechanism. The two calibrated-transfer variants predict the same composed-task values but differ in whether measured or predicted singleton values are used for comparison nodes. Their difference is not solely a better composition rule.
-
-![Observed choice frequencies are less extreme than the simple rules' most confident predictions.](docs/researcher_handoff/figures/confidence_check.png)
-
-On this confidence chart, the diagonal means predicted probabilities match observed frequencies. Deviations at extreme probabilities show why good accuracy does not guarantee good calibration.
-
-![Two-consequence interactions and extra three-way interactions vary across base tasks.](docs/researcher_handoff/figures/interaction_summary.png)
-
-Zero means no extra interaction beyond addition. Average two-consequence interactions were negative across all six base tasks, with displayed intervals excluding zero for summarization, drafting, and explanation. The green series isolates the extra three-way interaction after pair effects are removed. These are exploratory summaries of this finite inventory; an average can hide opposing effects, and the intervals do not establish a population-wide result.
+Outcomes preferred on their own also tended to make tasks more desirable (Spearman $\\rho=0.846$ across 432 single-consequence tasks). We learned a mapping between the separately measured outcome and task scales, then summed the mapped increments to predict preferences over new combinations.
 
 ![Standalone outcome values are associated with their effects on tasks, on separately fitted scales.](docs/researcher_handoff/figures/outcome_to_task_transfer.png)
 
-Standalone outcome values were associated with their task-specific effects (descriptive rank correlation 0.846). We learned the mapping between the scales using singleton data before any composition choices were collected. This association does not identify an internal reward mechanism.
+The standalone measurement itself predicted reserved outcome choices well: 0.198 versus 0.700 log loss for an option-order-only baseline, on 5,100 responses.
 
-The standalone measurement also predicted its own reserved comparisons well: **0.198 versus 0.700 log loss** for an option-order-only reference, on 5,100 responses. That supports the outcome measurement, not composition by itself.
+### Which models predict new combinations?
 
-For the collection history, uncertainty, secondary analyses, missing responses, and measured values for every task, read the [researcher handoff](docs/researcher_handoff/RESEARCHER_RESULTS_HANDOFF.md).
+| Frozen prediction rule | Log loss ↓ | Accuracy ↑ |
+|---|---:|---:|
+| Calibrated outcome transfer | **0.528** | **81.4%** |
+| Calibrated outcome transfer, all-node sensitivity | 0.488 | 82.3% |
+| Experimental feature indicators | 0.594 | 80.6% |
+| Weakened addition | 0.621 | 78.3% |
+| Relative word frequencies | 0.643 | 77.9% |
+| Averaging | 0.655 | 76.5% |
+| Whole-task embeddings (ridge) | 0.688 | 76.4% |
+| Unmodified addition | 0.694 | 78.7% |
+| Reviewed semantic propositions (mean) | 0.818 | 74.9% |
+| Whole-task similarity (kernel) | 1.008 | 66.7% |
+| Random guessing | 0.693 | 50.0% |
+
+![Representative frozen prediction models; shorter bars mean lower prediction error.](docs/researcher_handoff/figures/preference_prediction.png)
+
+The figure shows a fixed representative subset; the calibrated-transfer models and other variants are included in the [complete 40-row results table](docs/researcher_handoff/evidence/primary_models.csv). Log loss measures probability prediction, not just which option wins: lower is better, zero is perfect, and confident mistakes are heavily penalized.
+
+The main transfer model uses measured utilities for known baseline and singleton tasks. Its sensitivity variant also predicts singleton utilities using the mapping. Both predict the same composed-task utilities, so the lower score of 0.488 is not evidence of a different composition rule. It is the descriptive minimum across the model bank, not a multiplicity-adjusted winner.
+
+None of the generated semantic-list variants improved log loss over raw addition. This is evidence against these particular representations and fitting procedures, not against semantic feature models in general.
+
+### Does addition fail because of composition or calibration?
+
+Raw addition predicts 78.7% of responses correctly and correlates strongly with fitted composition utilities (descriptive Spearman $\\rho=0.896$), but its log loss is about the same as random guessing. Weakening addition improves log loss without improving accuracy.
+
+![Observed choice frequencies are less extreme than the simple rules' most confident predictions.](docs/researcher_handoff/figures/confidence_check.png)
+
+A model can recover much of the preference ordering while exaggerating differences between options. These results therefore leave open whether the problem is nonadditive valuation, noisy singleton estimates, or the rule that translates utility into choice probabilities. The strongest transfer model still combines values additively after calibration.
+
+### Do consequences interact?
+
+![Two-consequence interactions and extra three-way interactions vary across base tasks.](docs/researcher_handoff/figures/interaction_summary.png)
+
+Average pair interactions were negative across all six base tasks; intervals excluded zero for three. Extra three-way interactions were positive on average, with intervals excluding zero for three tasks. These exploratory contrasts use composition-training data and separate pair effects from the extra three-way effect. They vary across tasks and do not establish a general interaction mechanism.
+
+Models trained on combination choices achieved log loss of 0.493 (factorial interactions) and 0.600 (nonlinear semantic model) on reserved pairs. This is a separate test: those models had already seen the tasks in other comparisons. See the [grouped unseen-task analyses](docs/researcher_handoff/evidence/secondary_reserved_scores.csv) for broader generalization tests.
+
+**Overall:** Task preferences can be predicted from simpler outcome preferences in this inventory. The exact composition rule remains open. The next question is whether better calibration of additive values explains the remaining deviations, or whether genuinely context-dependent feature contributions are needed.
+
+[Full researcher handoff](docs/researcher_handoff/RESEARCHER_RESULTS_HANDOFF.md) · [Measured outcomes](docs/researcher_handoff/evidence/atomic_outcome_values_72.csv) · [All task utilities and predictions](docs/researcher_handoff/evidence/all_task_values_and_predictions_4164.csv)
 
 ## Why choices rather than ratings?
 
