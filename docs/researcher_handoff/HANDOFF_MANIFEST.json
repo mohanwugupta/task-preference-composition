@@ -1,0 +1,27 @@
+{
+  "compiled_at": "2026-12-02T03:57:33.419350+00:00",
+  "source_results_seal_sha256": "cb7648b799f72b11c31b6afe1217882441ca6f23035107141d7e5838843d4c54",
+  "source_audit_sha256": "175ad9f3386e3b3df34d90dbeae600582ab9714fd52942f5ed0c647ea4561fe8",
+  "files": {
+    "RESEARCHER_RESULTS_HANDOFF.md": "920ed535adea041395776652cf5952a9c015f86b5bc00bf454d43ef118812e79",
+    "evidence/all_task_values_and_predictions_4164.csv": "eb8210f77052b7b5ae43f4d0f16968585e1263a720b300264dd8b253ad5e842e",
+    "evidence/atomic_outcome_values_72.csv": "770d99424f2c4ce7653ab4043ed90660648b2f7e45b858a7cf1e613649871b23",
+    "evidence/baseline_singleton_values_438.csv": "435413c046f2bd99c71417592523f58d9830f543633429c65fa187b565fc026e",
+    "evidence/feature_marginal_summary.csv": "d0c630d18151bd927ab05bc7afac9085f8980db87281f62e598dbcbb0b09384f",
+    "evidence/interaction_overview_graph_data.csv": "d4b95d0492e3bbe0761c8a805f463a64cff06d229025f621a21b55a87cf31d48",
+    "evidence/measurement_robustness.csv": "534cdcc1e240e48610f3900826140db48055e4cb46339f9c1a2bdb586321660e",
+    "evidence/outcome_task_calibration.csv": "11642baf4c582800af5e224df29b490ff176d3f6181931c257a244209d707aa1",
+    "evidence/primary_models.csv": "7d996db808d77d1c236a9abe9fa615672c1d072e73a56ec84d43cace27297b69",
+    "evidence/secondary_reserved_scores.csv": "cf154ef0f6dd6158c79ef3d4a653a86d05a94e7cb545c8317c6304a050a739bd",
+    "evidence/semantic_fallback_summary.csv": "c36ca735e489562872e8d792c0be1e7b46e602eeef2570b48c04cb2cc8cce28a",
+    "evidence/stage_drift.csv": "741ef7e0ba64f203bfe2fd4b3ea27026f461bdb0af242e6a0f632d357ea95a12",
+    "figures/confidence_check.png": "98ee776583093cb14285f53a42915fb87a06e2c8221656022831dcddcf84f752",
+    "figures/interaction_summary.png": "160b0c253a791c7900fc063fefa502eb7c016c03a0c458757861336d75b28b4e",
+    "figures/outcome_to_task_transfer.png": "6e976b19bebbc1cda3d463434d17705dcddc91c9af575cd84c8ec10e471ec005",
+    "figures/preference_prediction.png": "6d22db831f287742deeb153e94a3312b7b45adab9ad26738ca966c08fdec4e74"
+  },
+  "API_calls": 0,
+  "scope": "Derived narrative and copied final figures/tables; original experiment artifacts unchanged",
+  "source_archive": "Full original experiment archive held privately",
+  "public_document_note": "Local filesystem paths removed; public-release status updated; numerical findings unchanged"
+}

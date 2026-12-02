@@ -1,13 +1,13 @@
 {
-  "captured_at_UTC": "2026-12-02T02:44:44.908353+00:00",
-  "composed_choice_requests_accounted_so_far": 234461,
-  "final_composition_results_available": false,
-  "known_conservative_usage_USD": 20.789799066787,
-  "notes": "This is a point-in-time progress/accounting snapshot, not interim model evaluation or invoice reconciliation. The live budget ledger remains private.",
+  "captured_at_UTC": "2026-12-02T04:02:01.033926+00:00",
+  "composed_choice_requests_accounted_so_far": 345900,
+  "final_composition_results_available": true,
+  "known_conservative_usage_USD": 26.080997613017,
+  "notes": "Completed conservative usage accounting, not invoice reconciliation. No requests remain in flight; unresolved liability remains reserved. Raw audit archive stays private.",
   "planned_composed_choices": 345900,
   "planned_primary_choices": 416040,
   "raw_receipts_included": false,
-  "status": "composition_collection_in_progress",
+  "status": "complete_audited_and_replayed",
   "total_cap_USD": 30,
-  "unresolved_and_inflight_reserved_USD": 0.129813250007
+  "unresolved_and_inflight_reserved_USD": 0.075482450001
 }

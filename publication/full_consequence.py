@@ -41,6 +41,34 @@ def projection(data):
     keep=lambda r,keys:{k:r[k] for k in keys}
     return dict(tasks=[keep(t,['id','condition_id','base','active','n_features','text','triplets']) for t in data['tasks']],outcomes=[keep(o,['id','condition_id','feature','realization','dimension','pole','text']) for o in data['outcomes']],reference=data['reference'],memberships=data['memberships'])
 
+def verify_composition():
+    """Reproduce every primary test score using aggregated choices and sealed predictions."""
+    rows=json.loads((RESULTS/'D_heldout_counts.json').read_text())
+    with gzip.open(RESULTS/'edge_predictions.json.gz','rt') as stream:
+        frozen=json.load(stream)['predictions']
+    summary=list(csv.DictReader((ROOT/'docs/researcher_handoff/evidence/primary_models.csv').open()))
+    n=np.array([r['n'] for r in rows],float);w=np.array([r['wins'] for r in rows],float)
+    assert (n>0).all() and (w>=0).all() and (w<=n).all()
+    assert sum(r['attempts'] for r in rows)==74520 and int(n.sum())==74511
+    assert len({(r['i'],r['j'],r['z']) for r in rows})==len(rows)==7452
+    pairs={}
+    for r in rows:pairs.setdefault(r['edge_stage_id'],set()).add(r['z'])
+    assert len(pairs)==3726 and all(v=={-1,1} for v in pairs.values())
+    expected=set(json.loads((RESULTS/'PUBLIC_PREDICTION_MANIFEST.json').read_text())['models'])|{'chance'}
+    assert len(summary)==40 and {r['model'] for r in summary}==expected
+    for entry in summary:
+        model=entry['model']
+        p=np.array([.5 if model=='chance' else frozen[r['edge_stage_id']][model]['original' if r['z']==1 else 'reversed'] for r in rows])
+        assert np.isfinite(p).all() and ((p>=0)&(p<=1)).all()
+        p=np.clip(p,1e-12,1-1e-12)
+        loss=float((-w*np.log(p)-(n-w)*np.log1p(-p)).sum()/n.sum())
+        brier=float((w*(1-p)**2+(n-w)*p**2).sum()/n.sum())
+        accuracy=float((w*(p>.5)+(n-w)*(p<.5)+.5*n*(p==.5)).sum()/n.sum())
+        assert abs(loss-float(entry['logloss']))<1e-12,model
+        assert abs(brier-float(entry['brier']))<1e-12,model
+        assert abs(accuracy-float(entry['accuracy']))<1e-12,model
+    return dict(primary_scores_reproduced=len(summary),valid_responses=int(n.sum()),logical_pairs=len(pairs),new_API_calls=0)
+
 def verify():
     manifest=ROOT/'FULL_STUDY_PUBLIC_MANIFEST.json'
     if manifest.exists():
@@ -63,7 +91,8 @@ def verify():
         path=ROOT/entry['path'];assert sha(path)==entry['compressed_sha256'];raw=gzip.decompress(path.read_bytes());assert hashlib.sha256(raw).hexdigest()==entry['uncompressed_sha256']
         if name=='task_predictions.json':
             pred=json.loads(raw)['predictions'];assert set(pred)=={t['id'] for t in data['tasks']};assert all(set(r)==set(manifest['models']) for r in pred.values());assert all(math.isfinite(v) for r in pred.values() for v in r.values())
-    return dict(status='pass',tasks=len(data['tasks']),outcomes=len(data['outcomes']),factorial_memberships=len(data['memberships']),graph_edges={s:len(e) for s,e in graph.items()},primary_models=len(manifest['models']),outcome_validation_logloss=loss,new_API_calls=0,raw_private_bundle_required=False,scope='Generic approved design, aggregate A/B fits and held-out outcome score, frozen singleton-derived predictions; no composed-task results claimed')
+    completed=verify_composition()
+    return dict(status='pass',tasks=len(data['tasks']),outcomes=len(data['outcomes']),factorial_memberships=len(data['memberships']),graph_edges={s:len(e) for s,e in graph.items()},primary_models=len(manifest['models']),outcome_validation_logloss=loss,composition=completed,new_API_calls=0,raw_private_bundle_required=False,scope='Generic approved design, aggregate A/B refits, frozen predictions and all 40 primary composition log-loss/Brier/accuracy scores; full raw audit remains private')
 
 def explorer(data):
     payload=json.dumps(dict(tasks=data['tasks'],bases=data['primitives']['base_tasks'],outcomes=data['outcomes']),ensure_ascii=False).replace('</','<\\/')

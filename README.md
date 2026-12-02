@@ -4,7 +4,7 @@ Suppose an AI assistant can perform a task that helps someone learn. Another ver
 
 We study this question in **GPT-6 Luna**, comparing simple rules for combining consequences with models that learn preferences from language.
 
-**Study status:** The experimental design, individual outcome and singleton task measurements, and primary predictions are complete. Combination data collection is underway; final results are pending.
+**Study status:** The full run is complete. Collection, analysis, graph review, the independent audit, and raw-response replay passed. Total usage plus unresolved-cost reserves was **$26.16 of the $30 cap**. Start with the [final researcher handoff](docs/researcher_handoff/RESEARCHER_RESULTS_HANDOFF.md) for the findings, evidence tables, and methodological caveats.
 
 ## Experimental design
 
@@ -73,20 +73,45 @@ The semantic pipeline compares two independent lists of up to eight features wit
 
 Summation and averaging are tested both on measured consequence values and on text-derived representations. We also test regularized interactions and nonlinear semantic models in the secondary analysis. Learned weights are predictive associations, not rewards measured inside Luna.
 
-## Results so far
+## What did we find?
 
-![Measured outcome preferences predict new single-outcome choices better than an order-only reference. Lower prediction error is better.](docs/figures/outcome_validation.png)
+**Simple addition often predicts which option Luna chooses, but assigns too much confidence to some wrong predictions.** Weakening the summed effects improves prediction error. Calibrated standalone outcome values perform better still. The generated semantic-feature models do not show an advantage here.
 
-On 5,100 valid responses across 255 reserved outcome comparisons, fitted utilities predict choices substantially better than an order-only baseline: **0.198 versus 0.700 log loss**. Lower is better; a random 50/50 prediction scores about 0.69. Confident errors are penalized more heavily.
+On **74,511 valid responses across 3,726 reserved comparison pairs**, the main results were:
 
-The amended singleton stage also passed its response-format check (17,575 of 17,580 planned responses valid). This does not establish semantic understanding or additive composition.
+| Prediction rule | Prediction error ↓ | Response accuracy ↑ |
+|---|---:|---:|
+| Calibrated outcome values; measured singleton comparisons | 0.528 | 81.4% |
+| Calibrated outcome values throughout (sensitivity) | 0.488 | 82.3% |
+| Learn from experimental feature indicators | 0.594 | 80.6% |
+| Add, then weaken the total | 0.621 | 78.3% |
+| Average the separate effects | 0.655 | 76.5% |
+| Add without weakening | 0.694 | 78.7% |
+| Random guessing | 0.693 | 50.0% |
 
-The final analysis will report:
+Prediction error is log loss: lower is better, zero is perfect, and a random 50/50 guess scores about 0.69. Confident mistakes receive a strong penalty. This explains how addition can get many choices right while its log loss is about the same as chance; it still contains useful information about which option is preferred.
 
-- **Prediction error:** Which model best predicts new choices? All variants will remain in the results tables.
-- **Calibration:** Do predicted choice probabilities match observed frequencies?
-- **Interactions:** Do combinations depart from addition? Pair and pure three-way effects are reported separately; averages can hide opposing effects.
-- **Outcome-to-task transfer:** Does preferring an outcome on its own predict greater preference for a task that produces it?
+![A fixed representative subset of models; shorter bars mean lower prediction error. The calibrated-transfer entries are in the table above and the complete results.](docs/researcher_handoff/figures/preference_prediction.png)
+
+The chart shows a representative set fixed before the reserved test, rather than the best-scoring entries selected afterward. [All 40 model/reference rows](docs/researcher_handoff/evidence/primary_models.csv) are retained.
+
+The 0.488 result is the descriptive minimum across the frozen model bank, not an adjusted claim of a uniquely winning mechanism. The two calibrated-transfer variants predict the same composed-task values but differ in whether measured or predicted singleton values are used for comparison nodes. Their difference is not solely a better composition rule.
+
+![Observed choice frequencies are less extreme than the simple rules' most confident predictions.](docs/researcher_handoff/figures/confidence_check.png)
+
+On this confidence chart, the diagonal means predicted probabilities match observed frequencies. Deviations at extreme probabilities show why good accuracy does not guarantee good calibration.
+
+![Two-consequence interactions and extra three-way interactions vary across base tasks.](docs/researcher_handoff/figures/interaction_summary.png)
+
+Zero means no extra interaction beyond addition. Average two-consequence interactions were negative across all six base tasks, with displayed intervals excluding zero for summarization, drafting, and explanation. The green series isolates the extra three-way interaction after pair effects are removed. These are exploratory summaries of this finite inventory; an average can hide opposing effects, and the intervals do not establish a population-wide result.
+
+![Standalone outcome values are associated with their effects on tasks, on separately fitted scales.](docs/researcher_handoff/figures/outcome_to_task_transfer.png)
+
+Standalone outcome values were associated with their task-specific effects (descriptive rank correlation 0.846). We learned the mapping between the scales using singleton data before any composition choices were collected. This association does not identify an internal reward mechanism.
+
+The standalone measurement also predicted its own reserved comparisons well: **0.198 versus 0.700 log loss** for an option-order-only reference, on 5,100 responses. That supports the outcome measurement, not composition by itself.
+
+For the collection history, uncertainty, secondary analyses, missing responses, and measured values for every task, read the [researcher handoff](docs/researcher_handoff/RESEARCHER_RESULTS_HANDOFF.md).
 
 ## Why choices rather than ratings?
 
@@ -96,7 +121,7 @@ Our earlier independent numerical ratings were reliable and recovered much of an
 
 Successful prediction supports a computational account within this stimulus inventory, not a claim about Luna's internal mechanisms, human moral values, or real-world task execution. Welfare is operationalized as financial welfare, clause order is fixed, some risks have unspecified time horizons, and semantic review is AI-assisted rather than independently human-validated. Missing annotations are flagged without dropping conditions. Luna's model alias also leaves occasion or model drift possible.
 
-## Reproduce the checkpoint
+## Reproduce the results
 
 The public release includes stimuli, code, completed aggregate results and frozen predictions. Raw response receipts, private authorizations, request metadata, account information, ledgers and large caches remain in the protected audit archive.
 
@@ -109,7 +134,7 @@ python -m publication.full_consequence verify
 python -m pytest -q
 ```
 
-These commands make no model API calls. They regenerate and check the 4,164 task identities and texts, comparison graph, completed A/B fits and frozen predictions. To generate a separate offline copy of the design and explorer:
+These commands make no model API calls. They regenerate and check the 4,164 task identities and texts, comparison graph, completed A/B fits, frozen predictions, and all 40 primary composition log-loss, Brier and response-accuracy scores from public aggregate choices. To generate a separate offline copy of the design and explorer:
 
 ```sh
 python -m publication.full_consequence generate --output scratch/full_design
@@ -117,6 +142,6 @@ python -m publication.full_consequence generate --output scratch/full_design
 
 [Aggregate results and predictions](results/full_consequence_v2) · [Public release scope](docs/PUBLIC_CHECKPOINT.md) · [Source provenance](FULL_STUDY_CODE_PROVENANCE.json)
 
-Full raw replay requires the private audit bundle. Predictions were frozen locally before combination collection, but the later GitHub publication is not a public pre-collection preregistration. The current run has a $30 cumulative cap, including prerequisite semantic calls and the original failed singleton attempt. Publication does not start a paid run.
+Full raw replay requires the private audit bundle. Predictions were frozen locally before combination collection, but the later GitHub publication is not a public pre-collection preregistration. Final conservative usage was $26.0810, with $0.0755 reserved for unresolved requests, under the cumulative $30 cap including semantic calls and the original failed singleton attempt. Publication does not start a paid run.
 
 Built on [abstract-task-feature-space](https://github.com/mohanwugupta/abstract-task-feature-space) and the Utility Engineering replication infrastructure.

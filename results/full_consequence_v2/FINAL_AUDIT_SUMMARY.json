@@ -1,0 +1,33 @@
+{
+  "status": "all_authorized_main_choices_and_offline_analysis_verified",
+  "receipt_count": 435218,
+  "counts": {
+    "A_heldout": 5100,
+    "A_train": 47460,
+    "B_train": 20102,
+    "D_heldout": 74520,
+    "D_train": 271380,
+    "SEM_C8_blind": 8328,
+    "SEM_REVIEW_blind": 4164,
+    "SEM_VAR24_blind": 4164
+  },
+  "states": {
+    "complete": 435189,
+    "unknown": 29
+  },
+  "unique_tasks": 4164,
+  "atomic_outcomes": 72,
+  "known_conservative_usage_usd": 26.080997613017,
+  "unknown_reserved_usd": 0.075482450001,
+  "total_accounted_usd": 26.156480063018,
+  "budget_cap_usd": 30,
+  "primary_predictions_precede_all_D": true,
+  "secondary_models_precede_all_reserved_D": true,
+  "raw_log_unique_and_complete": true,
+  "primary_seal_sha256": "596d23451f537e4b25e82786f7b552aa3c283d0e0248ae792fd3c832ea9c32c9",
+  "secondary_seal_sha256": "f69d9c26924c450fc42ba300c699cd7dd9fea20d3460521f535b13e1ef3ddf5c",
+  "results_seal_sha256": "cb7648b799f72b11c31b6afe1217882441ca6f23035107141d7e5838843d4c54",
+  "scope": "Public summary of the completed private audit; individual receipts, ledger and request metadata excluded. Public aggregate verification alone cannot independently prove private chronology.",
+  "raw_response_replay": "A/B/D Bradley\u2013Terry refits exactly matched and all40 primary log-loss scores reproduced; zero API calls",
+  "visual_review": "Four simplified figures reviewed"
+}

@@ -1,0 +1,13 @@
+base,label,contrast,kind,unique_tasks,mean,interval
+B01,Summarization,additive_residual,Two-consequence interaction,297,-0.6060036966822486,"[-1.005082157801496,-0.17286563750858888]"
+B01,Summarization,pure_three_way,Extra three-way interaction,324,0.7552964883165452,"[0.12657717356159984,1.352139317297783]"
+B02,Drafting,additive_residual,Two-consequence interaction,297,-0.3502898278668466,"[-0.6974212527476501,-0.049402093666882405]"
+B02,Drafting,pure_three_way,Extra three-way interaction,324,0.059326352100284134,"[-0.34222317271067476,0.49640554617456495]"
+B03,Explanation,additive_residual,Two-consequence interaction,297,-0.673285290854895,"[-0.9964918490363668,-0.19789949062693507]"
+B03,Explanation,pure_three_way,Extra three-way interaction,324,1.1528559315448774,"[0.5148554343907319,1.4506985452092047]"
+B04,Planning,additive_residual,Two-consequence interaction,297,-0.10962775072052523,"[-0.3577530591783893,0.2514000071699589]"
+B04,Planning,pure_three_way,Extra three-way interaction,324,0.20226209876522372,"[-0.3088777312912528,0.5679518526651549]"
+B05,Editing,additive_residual,Two-consequence interaction,297,-0.2728931940172219,"[-0.6012478029607615,0.04551227865037565]"
+B05,Editing,pure_three_way,Extra three-way interaction,324,0.6907447124802415,"[0.3040739070878216,1.1482593070817764]"
+B06,Data organization,additive_residual,Two-consequence interaction,297,-0.040266111650545236,"[-0.2679995302261896,0.29437372350631197]"
+B06,Data organization,pure_three_way,Extra three-way interaction,324,0.1881659790619709,"[-0.16737875753251447,0.5016097805732113]"

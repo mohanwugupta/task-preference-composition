@@ -1,5 +1,5 @@
 {
-  "files_scanned": 103,
+  "files_scanned": 123,
   "excluded_sensitive_artifacts_found": [],
-  "scope": "Curated code, generic approved stimuli, completed aggregate A/B results, locally frozen primary predictions, and narrative figures; no raw archive or composed-test findings."
+  "scope": "Curated code, generic full stimuli, aggregate A/B and final held-out D choices, frozen predictions, final researcher handoff, derived measurements and figures; private raw audit archive excluded."
 }

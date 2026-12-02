@@ -20,3 +20,11 @@ def test_explorer_contains_exact_full_inventory_without_private_ancestry():
     assert len(payload['tasks'])==4164 and len(payload['outcomes'])==72
     assert payload['tasks'][0]['text']==build()['tasks'][0]['text']
     assert all('original_text' not in t and 'source_ids' not in t for t in payload['tasks'])
+
+def test_completed_composition_scores_reproduce_from_public_aggregates():
+    from publication.full_consequence import verify_composition
+    result=verify_composition()
+    assert result['primary_scores_reproduced']==40
+    assert result['valid_responses']==74511
+    assert result['logical_pairs']==3726
+    assert result['new_API_calls']==0

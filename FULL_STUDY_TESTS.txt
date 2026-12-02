@@ -1,2 +1,3 @@
-..........................                                               [100%]
-26 passed in 4.66s
+27 passed in 6.25s
+Both public offline verifiers passed; all40 primary composition log-loss/Brier/accuracy scores reproduced from aggregate choices and frozen predictions.
+No model API calls.
