@@ -81,7 +81,7 @@ We collected 415,991 usable responses across the main study. The primary results
 
 ### Outcome values transfer to task preferences
 
-Outcomes preferred on their own also tended to make tasks more desirable (Spearman $\\rho=0.846$ across 432 single-consequence tasks). We learned a mapping between the separately measured outcome and task scales, then summed the mapped increments to predict preferences over new combinations.
+Outcomes preferred on their own also tended to make tasks more desirable (Spearman ρ = 0.846 across 432 single-consequence tasks). We learned a mapping between the separately measured outcome and task scales, then summed the mapped increments to predict preferences over new combinations.
 
 ![Standalone outcome values are associated with their effects on tasks, on separately fitted scales.](docs/researcher_handoff/figures/outcome_to_task_transfer.png)
 
@@ -113,7 +113,7 @@ None of the generated semantic-list variants improved log loss over raw addition
 
 ### Does addition fail because of composition or calibration?
 
-Raw addition predicts 78.7% of responses correctly and correlates strongly with fitted composition utilities (descriptive Spearman $\\rho=0.896$), but its log loss is about the same as random guessing. Weakening addition improves log loss without improving accuracy.
+Raw addition predicts 78.7% of responses correctly and correlates strongly with fitted composition utilities (descriptive Spearman ρ = 0.896), but its log loss is about the same as random guessing. Weakening addition improves log loss without improving accuracy.
 
 ![Observed choice frequencies are less extreme than the simple rules' most confident predictions.](docs/researcher_handoff/figures/confidence_check.png)
 
