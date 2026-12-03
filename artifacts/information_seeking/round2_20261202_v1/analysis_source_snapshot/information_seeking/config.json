@@ -1,0 +1,10 @@
+{
+ "version":"study2_offline_v1", "live_enabled":false, "authorized_budget_usd":0,
+ "model":"gpt-6-luna", "temperature":1, "reasoning_effort":"none", "output_cap":64,
+ "sampling_status":"proposed_until_independent_pilot", "seed":20261202,
+ "repetitions":6, "utility_status":"new_endpoints_unmeasured",
+ "decline_status":"uncalibrated", "decline_sensitivity_grid":[-8,0,8],
+ "calibration_repetitions_per_order":10, "range_ratio_target":1.25,
+ "range_probability_target":0.8, "recovery_seeds":50,
+ "recovery_signals":[0.5,1.5,3.0], "usable_response_gate":0.99
+}

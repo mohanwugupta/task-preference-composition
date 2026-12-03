@@ -1,0 +1,5 @@
+scale,phase,oriented_cells,saturated_oriented_cells,pooled_pairs,informative_pairs,valid_observations
+A,original,90,85,45,3,900
+A,updated_all_observations,202,155,101,23,1580
+B,original,540,455,270,39,5396
+B,updated_all_observations,1230,823,615,234,10132

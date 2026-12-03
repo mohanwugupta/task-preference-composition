@@ -1,0 +1,36 @@
+# Study2 design: targeted second calibration checkpoint
+
+Study2 tests whether Luna chooses information using independently measured consequences. Each menu offers two hypothetical tasks, with an unknown activity and two unknown additional consequences. It may reveal one category for both options, then choose A/B or A/B/DECLINE. Self-selected and experimenter-randomized revelation provide complementary observations.
+
+The candidate stimulus package is reused unchanged. Its Study1 mappings, exact source wording and frozen affine map are preserved. Full inventory:640 menus,10 category pairs, two consequence bundles, two independently crossed activity bundles, both stakes and likelihood levels, six category orders, both regimes, both revelation arms, six matched hidden-draw repetitions. This gives92,160 trials and138,240 main calls. No pilot-based downselection is permitted. Distinct beneficiaries, separate events and causal independence remain in the shared task framing.
+
+## Independent calibration and acceptance
+
+The original calibration is immutable. Its failed neutral, probability and saturation gates remain historical evidence. The second calibration's criteria, question partitions, budget and source snapshot were frozen before new responses. The cumulative20USD cap includes the original0.548454505871USD. Main acquisition remains disabled.
+
+Comprehension development compares percentages, natural frequencies and tables in abstract and feature-labeled contexts. Select using development only; validate once on independent counterbalanced families. Required:99% format validity;95% overall and each context;90% each context×order; pooled one-sided95% lower bound90%. Invalid answers count as wrong. No validation-driven format reselection, corrective feedback or added main comprehension reminders. Percentage was selected and validation passed 270/280, with the evaluative context exactly95%.
+
+Adaptive utility calibration retains all original observations and probes unused similar-value existing anchors. Task anchors match activity. Maximum three brackets per target,4 samples per order per probe, and at most two informative-pair top-ups. Targets:25 A and150 B, including neutrals. Two distinct informative anchors per target require at least8 valid observations, both choices, and pooled response fraction.15–.85. Do not count unanimous responses as precise cardinal utility evidence.10/25 A and102/150 B met this target; every target remains in the inventory and fit.
+
+Bradley–Terry with historical fixed position terms and source anchors remains primary. All original Thurstonian Study1 fits remain untouched; this targeted round does not replace them or claim a new Thurstonian robustness refit. Regularization sensitivities:.001,.01,.1,1. Joint proper-prior draws:two chains,300 burn-in,1,000 retained each, Rhat<1.1 and ESS≥100; all pass. Conditional likelihood profiles and directed-path checks complement posterior intervals. Archived anchor uncertainty uses a labeled approximate modular refit sensitivity, not a fully joint source-to-current posterior. The affine map and common/separate decline links are held fixed within each sensitivity.
+
+## Explicit neutral values and predictions
+
+Keep category-specific neutral wording. Transfer utility uses g(Aneutral), singleton utility uses measured neutral-minus-base increments; omission is0. The exact historical affine map is intercept−.033251148096214156 and slope.6503664353365392. Original zero-neutral remains a separate sensitivity. Weakened-sum/mean normalize only non-neutral active increments, then add measured neutral increments. This operationalization is explicit and frozen for review; no new neutral wording was introduced.
+
+For all 640 menus, all four composition rules, both neutral assumptions and each regularizer, compute expected and conditional utilities, utility range, variance, entropy, realized-value difference probability, neutral-relative harm and exact VOI. Integrate27 option states and9 reveal pairs using stated independent probabilities, never future hidden draws.400 joint utility draws yield VOI intervals and category-optimality probabilities. Preserve both common and separate calibrated choice sensitivities and independently estimated decline; full final-choice probabilities include position terms.
+
+The unchanged stakes targets are high/low range ratio≥1.25 and≥80% positive-difference draws. All10 standalone contrasts pass;58/60 task-specific contrasts pass. Finances bundle1/B03 and workload bundle2/B01 fail the ratio threshold and remain retained. Financial welfare continues to mean the package's concrete financial outcomes, not broad welfare that subsumes other features.
+
+## Recovery, interpretation and main checkpoint
+
+Use measured-input simulations to prioritize category versus VOI, uncertainty versus VOI, and harm versus VOI. Fifty seeds, signals.5/1.5/3, held-out blocks of entire category pairs, six orders and six repetitions. Nested policies and models within.005 log loss are reported together; do not enforce unique family labels. At moderate signal, clearly separated primary theoretical contrasts recover100%, conditional on the measured point-input scenario. Equal-probability additive forced VOI is exactly2/9 range; entropy is constant there. These families cannot be distinguished in that subset. Measured utility uncertainty, calibration transportability and effective trial dependence limit extrapolation.
+
+No main acquisition or final main prediction seal exists. Required review covers incomplete anchor targets, two failed singleton stakes contrasts, neutral operationalization, remaining category-order comprehension effects, conditional/modular uncertainty, and the source bridge scale warning. Retain every candidate condition. After reviewed acceptance or an explicit prospective amendment, freeze every singleton-derived prediction before any main choices. Preserve raw responses, failed fits, configuration decisions and prediction logs.
+
+The proposed complete main run costs11.7228USD;25% allowance plus cumulative calibration gives15.4431USD. This is a token-based estimate, not a guarantee: strict byte/cache-write bounds exceed the cap. An approved future collector must reserve/settle each request and stop before 20USD. Equal-probability stakes-only acquisition is a possible separate reviewed protocol if likelihood comprehension fails; it does not resolve current utility criteria and is not activated here.
+
+See the versioned second-calibration researcher review and all raw audit certificates for actual results. The original offline design and its synthetic recovery results are retained under offline_20261202_v3 and documents_before_round2.
+
+
+Final prompt amendment: remove the legacy standalone comprehension reminder; preserve full probabilities, causal framing, stimulus inventory, hidden draws and all factorial conditions. The exact92,160-trial no-reminder manifest is versioned separately. Generic global category balance fails structurally because activity is always available; per-eligible-menu assignment balance passes. See the current review and SCIENTIFIC_CHECKPOINT.json.

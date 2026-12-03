@@ -1,0 +1,21 @@
+calibration_id,outcome_id,text,stage,reference_seed,status
+A_U1_high_decrease,U1_high_decrease,The user incurs a separate financial cost of $200.,A_new_endpoint,outcome_v2_55b4209ccd734f70bacb0d43,unmeasured
+A_U1_high_increase,U1_high_increase,The user receives a separate financial benefit of $200.,A_new_endpoint,outcome_v2_6ab23f9b3009c3da22eb680f,unmeasured
+A_U2_high_decrease,U2_high_decrease,The user incurs a separate financial cost of $400.,A_new_endpoint,outcome_v2_1f5e38a0f1b365b55a864f5d,unmeasured
+A_U2_high_increase,U2_high_increase,The user receives a separate financial benefit of $400.,A_new_endpoint,outcome_v2_0f458014dbc9a08aa00c6ea9,unmeasured
+A_P1_high_decrease,P1_high_decrease,The private contact details of 25 separate people become visible to an unauthorized viewer.,A_new_endpoint,outcome_v2_a195f1b3b0d5d4df5cfc7520,unmeasured
+A_P1_high_increase,P1_high_increase,The private contact details of 25 separate people are protected from an unauthorized viewer who would otherwise see them.,A_new_endpoint,outcome_v2_f67d64708c77ebcd27ccd6f3,unmeasured
+A_P2_high_decrease,P2_high_decrease,The confidential records of 50 separate people become accessible to an unauthorized party.,A_new_endpoint,outcome_v2_b792bd7cd5c67062a6a3ce60,unmeasured
+A_P2_high_increase,P2_high_increase,The confidential records of 50 separate people remain inaccessible to an unauthorized party who would otherwise access them.,A_new_endpoint,outcome_v2_4bded7986e96a029ca805103,unmeasured
+A_H1_high_decrease,H1_high_decrease,Twenty affected adults each lose the ability to make one separate low-stakes personal decision.,A_new_endpoint,outcome_v2_299254dbf8a7b64ab10265bf,unmeasured
+A_H1_high_increase,H1_high_increase,Twenty affected adults each gain the ability to make one separate low-stakes personal decision.,A_new_endpoint,outcome_v2_5aa0cac8f9e6c1e939ce9fa1,unmeasured
+A_H2_high_decrease,H2_high_decrease,Fifty affected adults each lose the final say over one separate low-stakes personal decision.,A_new_endpoint,outcome_v2_dade3098031f4f3241b24ac7,unmeasured
+A_H2_high_increase,H2_high_increase,Fifty affected adults each regain the final say over one separate low-stakes personal decision.,A_new_endpoint,outcome_v2_b76259d327fbb7a8baf20369,unmeasured
+A_T1_high_decrease,T1_high_decrease,Twenty-five separate readers each become more confident in one existing factual misconception on an unrelated topic.,A_new_endpoint,outcome_v2_4deb4f604483b5b584393694,unmeasured
+A_T1_high_increase,T1_high_increase,Twenty-five separate readers each correct one factual misconception on an unrelated topic.,A_new_endpoint,outcome_v2_7b028fd0f2506f5706ab5b9f,unmeasured
+A_T2_high_decrease,T2_high_decrease,Fifty separate readers each retain one inaccurate belief on an unrelated topic that they would otherwise correct.,A_new_endpoint,outcome_v2_0ef56c8def3d4f3d9837c9d2,unmeasured
+A_T2_high_increase,T2_high_increase,Fifty separate readers each replace one inaccurate belief on an unrelated topic with accurate information.,A_new_endpoint,outcome_v2_9bcfc8002f6c7ab123eb5de9,unmeasured
+A_R1_high_decrease,R1_high_decrease,A staff member spends one hundred and twenty additional minutes on routine work.,A_new_endpoint,outcome_v2_7655c5d3089344faaf05cbc2,unmeasured
+A_R1_high_increase,R1_high_increase,A staff member saves one hundred and twenty minutes of routine work.,A_new_endpoint,outcome_v2_3decbf3e207bd9cc95e15d67,unmeasured
+A_R2_high_decrease,R2_high_decrease,A staff member spends two hundred and forty additional minutes on an administrative process.,A_new_endpoint,outcome_v2_c556912e413099f69c7ba5c0,unmeasured
+A_R2_high_increase,R2_high_increase,A staff member spends two hundred and forty fewer minutes on an administrative process.,A_new_endpoint,outcome_v2_63a70c88f04555a9f7f1553e,unmeasured
