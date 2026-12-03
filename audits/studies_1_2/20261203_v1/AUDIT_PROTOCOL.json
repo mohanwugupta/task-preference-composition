@@ -1,0 +1,33 @@
+{
+  "allowed_checks": [
+    "Independent enumeration and mathematical identities",
+    "Replay saved coefficients/predictions and metrics",
+    "Existing official verification, including documented historical A/B refits only",
+    "Small feature-column-space rank diagnostic",
+    "Recreate existing figures"
+  ],
+  "audit_id": "20261203_v1",
+  "deferred_work": [
+    "WP2 consequence-count/context-valence analyses",
+    "WP3 exploratory utility-to-request regressions/correlations/stakes-likelihood plots",
+    "New calibration/controls/model families/uncertainty intervals"
+  ],
+  "exact_fields": [
+    "IDs",
+    "counts",
+    "labels",
+    "fold membership",
+    "prompt bytes"
+  ],
+  "example_selection": {
+    "study1": "Lexicographically first (base, ordered feature-realization triple) with all eight subsets in task manifest; first nonzero-margin reserved pair by edge ID; first A heldout edge by edge ID. Never inspect residuals for selection.",
+    "study2": "Lexicographically first complete structural family by(category_pair,consequence_bundle,activity_bundle); include all16 stakes/likelihood menus. For outside-option worked example choose first menu ID with optional-vs-forced point VOI difference exceeding1e-9, based on frozen predictors only. Matched prompt example chooses first draw/order/rep with all four arm/regime trials and valid self acquisition, not on preferences or residuals."
+  },
+  "float_atol": 1e-09,
+  "float_rtol": 1e-07,
+  "frozen_at": "2026-12-03T20:50:20.079788+00:00",
+  "scope": "Offline work package1 only; no paid clients, retuning, secondary extensions, merge or publication",
+  "source_head": "a09b7eb81aeb4a8aaa6f12dbbfb8975294c3393e",
+  "study1_commit": "e895121d54608ffc150a8273adacf8b06e967e5b",
+  "study2_commit": "a09b7eb81aeb4a8aaa6f12dbbfb8975294c3393e"
+}

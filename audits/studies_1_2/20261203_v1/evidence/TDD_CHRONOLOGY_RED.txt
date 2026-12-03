@@ -1,0 +1,14 @@
+.........F                                                               [100%]
+=================================== FAILURES ===================================
+_____________ test_chronology_rejects_missing_and_prefreeze_times ______________
+
+    def test_chronology_rejects_missing_and_prefreeze_times():
+        cutoff='2026-12-02T01:00:00+00:00'
+>       ref.verify_chronology(['2026-12-02T01:00:01+00:00'],cutoff)
+        ^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'reference' has no attribute 'verify_chronology'
+
+audits/studies_1_2/20261203_v1/tests/test_reference.py:85: AttributeError
+=========================== short test summary info ============================
+FAILED audits/studies_1_2/20261203_v1/tests/test_reference.py::test_chronology_rejects_missing_and_prefreeze_times
+1 failed, 9 passed in 0.14s

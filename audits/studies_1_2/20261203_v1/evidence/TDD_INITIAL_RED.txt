@@ -1,0 +1,16 @@
+
+==================================== ERRORS ====================================
+___ ERROR collecting audits/studies_1_2/20261203_v1/tests/test_reference.py ____
+ImportError while importing test module '/Users/mg9965/Desktop/task-preferences/methods_audit_20261203/audits/studies_1_2/20261203_v1/tests/test_reference.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+../../../.pyenv/versions/3.11.8/lib/python3.11/importlib/__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+audits/studies_1_2/20261203_v1/tests/test_reference.py:7: in <module>
+    import reference as ref
+E   ModuleNotFoundError: No module named 'reference'
+=========================== short test summary info ============================
+ERROR audits/studies_1_2/20261203_v1/tests/test_reference.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.26s

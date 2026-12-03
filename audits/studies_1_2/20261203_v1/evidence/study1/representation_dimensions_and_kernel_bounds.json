@@ -1,0 +1,201 @@
+{
+  "C8x2_grounded_feature_PCA": {
+    "alpha": 100,
+    "dimensions": 20,
+    "k": 20,
+    "max_abs_coefficient": 0.6441028245614854
+  },
+  "C8x2_grounded_mean": {
+    "alpha": 100.0,
+    "dimensions": 768,
+    "k": null,
+    "max_abs_coefficient": 0.29142332764871526
+  },
+  "C8x2_grounded_sum": {
+    "alpha": 100.0,
+    "dimensions": 768,
+    "k": null,
+    "max_abs_coefficient": 0.25732779043955767
+  },
+  "C8x2_grounded_timeout_fulltext_feature_PCA": {
+    "alpha": 100,
+    "dimensions": 20,
+    "k": 20,
+    "max_abs_coefficient": 0.6441028245614854
+  },
+  "C8x2_grounded_timeout_fulltext_mean": {
+    "alpha": 100.0,
+    "dimensions": 768,
+    "k": null,
+    "max_abs_coefficient": 0.29142332764871526
+  },
+  "C8x2_grounded_timeout_fulltext_sum": {
+    "alpha": 100.0,
+    "dimensions": 768,
+    "k": null,
+    "max_abs_coefficient": 0.25732779043955767
+  },
+  "C8x2_raw_feature_PCA": {
+    "alpha": 10,
+    "dimensions": 10,
+    "k": 10,
+    "max_abs_coefficient": 0.9946980134167789
+  },
+  "C8x2_raw_mean": {
+    "alpha": 100.0,
+    "dimensions": 768,
+    "k": null,
+    "max_abs_coefficient": 0.2597730095169837
+  },
+  "C8x2_raw_sum": {
+    "alpha": 100.0,
+    "dimensions": 768,
+    "k": null,
+    "max_abs_coefficient": 0.2595534685497224
+  },
+  "C8x2_raw_timeout_fulltext_feature_PCA": {
+    "alpha": 10,
+    "dimensions": 10,
+    "k": 10,
+    "max_abs_coefficient": 0.9946980134167789
+  },
+  "C8x2_raw_timeout_fulltext_mean": {
+    "alpha": 100.0,
+    "dimensions": 768,
+    "k": null,
+    "max_abs_coefficient": 0.2597730095169837
+  },
+  "C8x2_raw_timeout_fulltext_sum": {
+    "alpha": 100.0,
+    "dimensions": 768,
+    "k": null,
+    "max_abs_coefficient": 0.2595534685497224
+  },
+  "composition_training_mean": {
+    "dimensions": 0
+  },
+  "consequence_count_only": {
+    "alpha": 100.0,
+    "dimensions": 1,
+    "k": null,
+    "max_abs_coefficient": 0.0030254820343922316
+  },
+  "contextual_mean": {
+    "alpha": 10.0,
+    "dimensions": 768,
+    "k": null,
+    "max_abs_coefficient": 0.9238275918091886
+  },
+  "contextual_sum": {
+    "alpha": 10.0,
+    "dimensions": 768,
+    "k": null,
+    "max_abs_coefficient": 0.8398011192715256
+  },
+  "controlled_indicators": {
+    "alpha": 0.1,
+    "dimensions": 78,
+    "k": null,
+    "max_abs_coefficient": 0.8219563888986556
+  },
+  "length_only": {
+    "alpha": 100.0,
+    "dimensions": 2,
+    "k": null,
+    "max_abs_coefficient": 0.20284349381546088
+  },
+  "lexical_counts": {
+    "alpha": 100.0,
+    "dimensions": 274,
+    "k": null,
+    "max_abs_coefficient": 0.7813600004619179
+  },
+  "lexical_presence": {
+    "alpha": 100.0,
+    "dimensions": 274,
+    "k": null,
+    "max_abs_coefficient": 0.7892098715910529
+  },
+  "lexical_relative_frequency": {
+    "alpha": 100.0,
+    "dimensions": 274,
+    "k": null,
+    "max_abs_coefficient": 0.7822668825398236
+  },
+  "lexical_tfidf": {
+    "alpha": 100.0,
+    "dimensions": 274,
+    "k": null,
+    "max_abs_coefficient": 0.7813600004619198
+  },
+  "static_mean": {
+    "alpha": 100.0,
+    "dimensions": 768,
+    "k": null,
+    "max_abs_coefficient": 0.2351223895157048
+  },
+  "static_sum": {
+    "alpha": 100.0,
+    "dimensions": 768,
+    "k": null,
+    "max_abs_coefficient": 0.2457688368843252
+  },
+  "variable24_grounded_feature_PCA": {
+    "alpha": 10,
+    "dimensions": 20,
+    "k": 20,
+    "max_abs_coefficient": 1.3341959813006916
+  },
+  "variable24_grounded_mean": {
+    "alpha": 100.0,
+    "dimensions": 768,
+    "k": null,
+    "max_abs_coefficient": 0.3105160352964834
+  },
+  "variable24_grounded_sum": {
+    "alpha": 100.0,
+    "dimensions": 768,
+    "k": null,
+    "max_abs_coefficient": 0.3079105615855234
+  },
+  "variable24_raw_feature_PCA": {
+    "alpha": 10,
+    "dimensions": 20,
+    "k": 20,
+    "max_abs_coefficient": 1.5907457716129194
+  },
+  "variable24_raw_mean": {
+    "alpha": 10.0,
+    "dimensions": 768,
+    "k": null,
+    "max_abs_coefficient": 0.6840018840947791
+  },
+  "variable24_raw_sum": {
+    "alpha": 100.0,
+    "dimensions": 768,
+    "k": null,
+    "max_abs_coefficient": 0.3219730679941859
+  },
+  "whole_task": {
+    "alpha": 10.0,
+    "dimensions": 768,
+    "k": null,
+    "max_abs_coefficient": 0.928917304650616
+  },
+  "whole_task_kernel": {
+    "bandwidth": 1.0,
+    "dimensions": 768,
+    "prediction_max": 0.10717321481125916,
+    "prediction_min": 0.05005440080222136,
+    "training_max": 10.336130006948888,
+    "training_min": -10.054134707944131,
+    "weight_max": 0.002907550332710757,
+    "weight_min": 0.0019038401617359627
+  },
+  "whole_task_nearest_neighbor": {
+    "bounded_max": 10.336130006948888,
+    "bounded_min": -10.054134707944131,
+    "dimensions": 768,
+    "distance": "Squared Euclidean, target-blind ties use first training row"
+  }
+}

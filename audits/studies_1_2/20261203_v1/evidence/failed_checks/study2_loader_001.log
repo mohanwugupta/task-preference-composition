@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/mg9965/Desktop/task-preferences/methods_audit_20261203/audits/studies_1_2/20261203_v1/audit_study2.py", line 196, in <module>
+    if __name__=='__main__':print(json.dumps(run(),sort_keys=True))
+                                             ^^^^^
+  File "/Users/mg9965/Desktop/task-preferences/methods_audit_20261203/audits/studies_1_2/20261203_v1/audit_study2.py", line 34, in run
+    result['utility_inventory']=dict(candidates=45,reused_study1=20,new_nonneutral=20,neutral_A=5,new_singletons=120,neutral_B=30,A_nodes=len(fits['A']['utilities']),A_fixed=len(fits['A']['fixed_utilities']),B_nodes=len(fits['B']['utilities']),B_fixed=len(fits['B']['fixed_utilities']),affine=affine,links={k:v['parameters'] for k,v in links.items()})
+                                                                                                                                                                                                                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mg9965/Desktop/task-preferences/methods_audit_20261203/audits/studies_1_2/20261203_v1/audit_study2.py", line 34, in <dictcomp>
+    result['utility_inventory']=dict(candidates=45,reused_study1=20,new_nonneutral=20,neutral_A=5,new_singletons=120,neutral_B=30,A_nodes=len(fits['A']['utilities']),A_fixed=len(fits['A']['fixed_utilities']),B_nodes=len(fits['B']['utilities']),B_fixed=len(fits['B']['fixed_utilities']),affine=affine,links={k:v['parameters'] for k,v in links.items()})
+                                                                                                                                                                                                                                                                                                                     ~^^^^^^^^^^^^^^
+TypeError: string indices must be integers, not 'str'

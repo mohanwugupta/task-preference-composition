@@ -1,0 +1,7 @@
+model,label,logloss
+additive,Add separate effects,0.6935339723664037
+incremental_mean,Average separate effects,0.6550633269585384
+normalized_half,Weaken the total,0.6207383892303494
+variable24_grounded_mean,Proposition mean + ridge,0.8180195559605342
+whole_task,Whole-task text + ridge,0.687818664462812
+chance,Uniform guessing,0.6931471805599455

@@ -1,0 +1,10 @@
+{
+  "D_training_attempts": 271380,
+  "D_training_invalid_or_unknown": 14,
+  "D_training_valid": 271366,
+  "failed_original_B": {
+    "invalid": 1,
+    "invalid_finish": 153,
+    "valid": 2368
+  }
+}

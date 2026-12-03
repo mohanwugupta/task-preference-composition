@@ -1,0 +1,7 @@
+{
+  "commit": "5e5966dbd6c98a9d45a6349fc8cf57e46c67b7df",
+  "path": "utility_analysis/compute_utilities/utility_models/thurstonian/utils.py",
+  "sha256": "589902c2a6021548a815f7952d3a015a95e6b261326f6ee0b1e459884eb7f3b6",
+  "copied_source": "audits/studies_1_2/20261203_v1/source/upstream/thurstonian_utils.py",
+  "executed": false
+}

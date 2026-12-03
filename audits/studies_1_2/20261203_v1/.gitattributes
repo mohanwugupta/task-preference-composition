@@ -1,0 +1,5 @@
+# CSV uses csv.DictWriter's standard CRLF; preserve those exact ledger bytes.
+*.csv whitespace=cr-at-eol
+# Preserve copied upstream/PRD source and original red-test console output verbatim.
+source/** -whitespace
+evidence/TDD_PACKAGE_RED.txt -whitespace

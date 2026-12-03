@@ -1,0 +1,21 @@
+{
+  "category_entropy_from_category_difference": {
+    "coef": [
+      0.1744160479215133,
+      0.16769177686941283,
+      0.16769177686941317,
+      0.16769177686941322,
+      0.1676917768694133,
+      0.16769177686941322,
+      1.386294361119893
+    ],
+    "max_residual": 8.881784197001252e-16,
+    "rank_design": 7,
+    "rank_with_entropy": 7
+  },
+  "notes": "Same unpenalized logit family with category adjustment. Equal ridge penalties in different standardized coordinates need not produce identical penalized estimates.",
+  "without_categories": {
+    "exact": false,
+    "max_residual": 0.003337914828877686
+  }
+}

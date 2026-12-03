@@ -1,0 +1,15 @@
+scheme,held_group,train_menus,test_menus,shared_category_identities,shared_realization_IDs,family_overlap
+pair,HR,576,64,"[""H"",""R"",""activity""]",24,0
+pair,HT,576,64,"[""H"",""T"",""activity""]",24,0
+pair,PH,576,64,"[""H"",""P"",""activity""]",24,0
+pair,PR,576,64,"[""P"",""R"",""activity""]",24,0
+pair,PT,576,64,"[""P"",""T"",""activity""]",24,0
+pair,TR,576,64,"[""R"",""T"",""activity""]",24,0
+pair,UH,576,64,"[""H"",""U"",""activity""]",24,0
+pair,UP,576,64,"[""P"",""U"",""activity""]",24,0
+pair,UR,576,64,"[""R"",""U"",""activity""]",24,0
+pair,UT,576,64,"[""T"",""U"",""activity""]",24,0
+realization_bundle,1,320,320,"[""H"",""P"",""R"",""T"",""U"",""activity""]",11,0
+realization_bundle,2,320,320,"[""H"",""P"",""R"",""T"",""U"",""activity""]",11,0
+activity_bundle,1,320,320,"[""H"",""P"",""R"",""T"",""U"",""activity""]",45,20
+activity_bundle,2,320,320,"[""H"",""P"",""R"",""T"",""U"",""activity""]",45,20

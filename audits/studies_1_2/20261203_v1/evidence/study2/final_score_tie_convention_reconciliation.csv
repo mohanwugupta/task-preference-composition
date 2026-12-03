@@ -1,0 +1,9 @@
+regime,arm,record_type,n,total_logloss,total_brier,correct_argmax,accuracy,logloss,scope
+forced,self,equal_revealed_code,9311,6952.354412937912,5153.48897281072,75,0.008054988723015789,0.7466818185949856,"Metric reconciliation explicitly requested by PRD B5; no new fit, hypothesis test or population inference"
+forced,random,equal_revealed_code,10464,7810.341836338785,5788.721988238153,112,0.010703363914373088,0.7464011693748839,"Metric reconciliation explicitly requested by PRD B5; no new fit, hypothesis test or population inference"
+forced,self,different_revealed_code,13314,5152.07173363716,3306.8836282842603,10008,0.7516899504281208,0.3869664814208472,"Metric reconciliation explicitly requested by PRD B5; no new fit, hypothesis test or population inference"
+forced,random,different_revealed_code,12562,5984.2229193469175,3958.4679738523378,8886,0.707371437669161,0.4763750134808882,"Metric reconciliation explicitly requested by PRD B5; no new fit, hypothesis test or population inference"
+optional,self,equal_revealed_code,9694,12325.381649337,7093.288986324145,2829,0.29182999793686815,1.2714443624238705,"Metric reconciliation explicitly requested by PRD B5; no new fit, hypothesis test or population inference"
+optional,random,equal_revealed_code,10478,12635.45774370985,7544.11799002019,2136,0.2038556976522237,1.2059035830988596,"Metric reconciliation explicitly requested by PRD B5; no new fit, hypothesis test or population inference"
+optional,self,different_revealed_code,13346,10699.349477372878,6214.284922702947,7479,0.5603926270043459,0.8016896056775722,"Metric reconciliation explicitly requested by PRD B5; no new fit, hypothesis test or population inference"
+optional,random,different_revealed_code,12562,11001.553392960257,6497.9533698977075,6200,0.49355198216844454,0.8757804006495985,"Metric reconciliation explicitly requested by PRD B5; no new fit, hypothesis test or population inference"

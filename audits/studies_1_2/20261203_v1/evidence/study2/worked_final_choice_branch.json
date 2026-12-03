@@ -1,0 +1,17 @@
+{
+  "A_state": 0,
+  "B_state": 0,
+  "arm": "self",
+  "category_index": 0,
+  "counts": [
+    2,
+    0
+  ],
+  "menu_id": "HR_c1_a1_hh_ff",
+  "probabilities": [
+    0.4735321791426961,
+    0.5264678208573038
+  ],
+  "regime": "forced",
+  "scope": "400-draw calibrated final-choice probabilities; same independently frozen bank as main score"
+}

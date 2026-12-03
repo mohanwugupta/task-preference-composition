@@ -1,0 +1,1 @@
+{"additional_denominators": {"D_training_attempts": 271380, "D_training_invalid_or_unknown": 14, "D_training_valid": 271366, "failed_original_B": {"invalid": 1, "invalid_finish": 153, "valid": 2368}}, "max_robustness_error": 1.1937117960769683e-12, "measurement_robustness_rows": 5, "real_menu_VOI_identity_max_error": 3.7470027081099033e-16, "worked_pair_vectors_saved": true}

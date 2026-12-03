@@ -1,0 +1,6 @@
+{
+  "intercept": -0.033251148096214454,
+  "max_error": 4.440892098500626e-16,
+  "method": "Covariance/variance OLS identity on the original432 calibration points; no new calibration or selection",
+  "slope": 0.6503664353365396
+}

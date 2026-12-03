@@ -1,0 +1,28 @@
+{
+  "source_preservation": {
+    "original_files": 6008,
+    "unchanged": true
+  },
+  "package_seal": {
+    "files": 134,
+    "all_sha256_match": true
+  },
+  "frozen_tolerance": {
+    "atol": 1e-09,
+    "rtol": 1e-07
+  },
+  "numerical_max_errors": {
+    "S1_all39_task_values": 2.3314683517128287e-15,
+    "S1_40_scores": 6.575561206645375e-10,
+    "S1_endpoint_intervals": 4.962433242106101e-10,
+    "S1_secondary_saved_scores": 5.551115123125783e-17,
+    "S2_all_point_banks": 5.684341886080802e-14,
+    "S2_selected400_draws": 1.7763568394002505e-14,
+    "S2_policy_scores": 5.551115123125783e-16,
+    "S2_policy_objectives": 4.440892098500626e-16,
+    "S2_final_scores": 2.0317081350640365e-14
+  },
+  "tests": "..............                                                           [100%]\n14 passed in 0.13s",
+  "result": "PASS (software traceability; theoretical limitations retained)",
+  "network_allowed": false
+}

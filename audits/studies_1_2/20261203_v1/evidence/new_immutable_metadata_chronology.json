@@ -1,0 +1,141 @@
+{
+  "no_native_provider_response_text_exported": true,
+  "scope": "New immutable-ledger timing/count/request metadata verification. Full provider-body content, server-header authenticity and original per-receipt cost forensic replay not performed; historical certificates remain distinguished.",
+  "study1": {
+    "all_D_after_primary": true,
+    "all_reserved_D_after_secondary": true,
+    "groups": [
+      {
+        "first_started_at": "2026-12-02T00:17:10.147376+00:00",
+        "known_cost_units": 48212001240,
+        "last_started_at": "2026-12-02T00:18:49.710140+00:00",
+        "requests": 5100,
+        "role": "heldout",
+        "run_id": "live_v2_20261201_v1",
+        "stage": "A",
+        "unresolved_bound_units": 0
+      },
+      {
+        "first_started_at": "2026-12-01T23:55:43.506048+00:00",
+        "known_cost_units": 448216512680,
+        "last_started_at": "2026-12-02T00:16:47.023872+00:00",
+        "requests": 47460,
+        "role": "train",
+        "run_id": "live_v2_20261201_v1",
+        "stage": "A",
+        "unresolved_bound_units": 0
+      },
+      {
+        "first_started_at": "2026-12-02T00:45:35.643646+00:00",
+        "known_cost_units": 774473007296,
+        "last_started_at": "2026-12-02T00:53:36.388704+00:00",
+        "requests": 17580,
+        "role": "train",
+        "run_id": "live_v2_20261201_amendment_v2",
+        "stage": "B",
+        "unresolved_bound_units": 0
+      },
+      {
+        "first_started_at": "2026-12-02T00:18:51.722339+00:00",
+        "known_cost_units": 99908600706,
+        "last_started_at": "2026-12-02T00:19:41.789919+00:00",
+        "requests": 2522,
+        "role": "train",
+        "run_id": "live_v2_20261201_v1",
+        "stage": "B",
+        "unresolved_bound_units": 0
+      },
+      {
+        "first_started_at": "2026-12-02T03:02:43.904926+00:00",
+        "known_cost_units": 3530933731519,
+        "last_started_at": "2026-12-02T03:39:00.313989+00:00",
+        "requests": 74520,
+        "role": "heldout",
+        "run_id": "live_v2_20261201_amendment_v2",
+        "stage": "D",
+        "unresolved_bound_units": 7304500000
+      },
+      {
+        "first_started_at": "2026-12-02T01:48:18.890968+00:00",
+        "known_cost_units": 12919064707981,
+        "last_started_at": "2026-12-02T02:53:17.598665+00:00",
+        "requests": 271380,
+        "role": "train",
+        "run_id": "live_v2_20261201_amendment_v2",
+        "stage": "D",
+        "unresolved_bound_units": 10832600000
+      },
+      {
+        "first_started_at": "2026-12-02T00:04:05.141493+00:00",
+        "known_cost_units": 1413153701039,
+        "last_started_at": "2026-12-02T01:10:24.546537+00:00",
+        "requests": 8328,
+        "role": "blind",
+        "run_id": "live_v2_20261201_v1",
+        "stage": "SEM_C8",
+        "unresolved_bound_units": 3449800000
+      },
+      {
+        "first_started_at": "2026-12-02T01:14:08.009118+00:00",
+        "known_cost_units": 5293812350024,
+        "last_started_at": "2026-12-02T01:45:09.537179+00:00",
+        "requests": 4164,
+        "role": "blind",
+        "run_id": "live_v2_20261201_v1",
+        "stage": "SEM_REVIEW",
+        "unresolved_bound_units": 53895550001
+      },
+      {
+        "first_started_at": "2026-12-02T00:04:09.259866+00:00",
+        "known_cost_units": 1553223000532,
+        "last_started_at": "2026-12-02T01:10:24.340607+00:00",
+        "requests": 4164,
+        "role": "blind",
+        "run_id": "live_v2_20261201_v1",
+        "stage": "SEM_VAR24",
+        "unresolved_bound_units": 0
+      }
+    ],
+    "primary_created_at": "2026-12-02T01:48:09.438527+00:00",
+    "secondary_created_at": "2026-12-02T03:02:17.932487+00:00",
+    "selected_measurement_payloads": 6,
+    "snapshot_sha256": "babd3a679b8b32bc5c47dd3447596b1d339c23dd787a75cef20a0bb5c2c3f8eb"
+  },
+  "study2": {
+    "all_main_after_primary": true,
+    "groups": [
+      {
+        "first_started_at": null,
+        "known_cost_units": 798751008754,
+        "last_started_at": null,
+        "requests": 1,
+        "role": null,
+        "run_id": null,
+        "stage": null,
+        "unresolved_bound_units": 0
+      },
+      {
+        "first_started_at": "2026-12-03T02:59:52.863007+00:00",
+        "known_cost_units": 2178614720880,
+        "last_started_at": "2026-12-03T03:40:26.142578+00:00",
+        "requests": 46080,
+        "role": null,
+        "run_id": null,
+        "stage": "acquisition",
+        "unresolved_bound_units": 964050000
+      },
+      {
+        "first_started_at": "2026-12-03T02:59:52.976066+00:00",
+        "known_cost_units": 4985535537217,
+        "last_started_at": "2026-12-03T03:40:27.787423+00:00",
+        "requests": 92159,
+        "role": null,
+        "run_id": null,
+        "stage": "final",
+        "unresolved_bound_units": 0
+      }
+    ],
+    "primary_created_at": "2026-12-03T02:59:20.837900+00:00",
+    "snapshot_sha256": "84493f6634dc75d21c3f6c868811fb91141fd588cd955ae45251d896bd1f61a2"
+  }
+}

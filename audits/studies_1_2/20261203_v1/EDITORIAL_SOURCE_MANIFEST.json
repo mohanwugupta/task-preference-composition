@@ -1,0 +1,17 @@
+{
+  "README.md": {
+    "commit": "6a7f6f8f19585c9a0fe760e69b917b1433137ae8",
+    "sha256": "3e894781f9392b9b845fbe1830344bc2afaec7466987f04d4bfa84401389abb8",
+    "copied": "audits/studies_1_2/20261203_v1/evidence/editorial/README.md"
+  },
+  "docs/figures/study2_experimental_design.svg": {
+    "commit": "6a7f6f8f19585c9a0fe760e69b917b1433137ae8",
+    "sha256": "ada20c8ae53e2d5120201d68162edf53ef855f246ab1ed1a54015c430b2a5ac7",
+    "copied": "audits/studies_1_2/20261203_v1/evidence/editorial/study2_experimental_design.svg"
+  },
+  "docs/figures/experimental_design.svg": {
+    "commit": "6a7f6f8f19585c9a0fe760e69b917b1433137ae8",
+    "sha256": "786f343a11d1e94a5b49f663e69b46e964b6b881f0381e2c2f4360ed2eee840c",
+    "copied": "audits/studies_1_2/20261203_v1/evidence/editorial/experimental_design.svg"
+  }
+}

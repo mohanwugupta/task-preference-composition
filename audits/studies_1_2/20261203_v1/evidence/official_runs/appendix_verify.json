@@ -1,0 +1,40 @@
+{
+  "status": "pass",
+  "public_files_verified": 27,
+  "outcomes": 510,
+  "cohorts": {
+    "D60": 60,
+    "V120": 120,
+    "other": 330
+  },
+  "new_api_calls": 0,
+  "raw_artifacts_included": false,
+  "reproduced_aggregate_metrics": {
+    "D60": {
+      "spearman": 0.9000612503227036,
+      "kendall": 0.7455734867097927,
+      "rmse": 0.498538100180997
+    },
+    "V120": {
+      "spearman": 0.8674494096895368,
+      "kendall": 0.6944952877191681,
+      "rmse": 0.545996888843917
+    },
+    "other": {
+      "spearman": 0.8535217188579651,
+      "kendall": 0.6744810103500969,
+      "rmse": 0.5610440328004989
+    },
+    "final330_both_endpoints": {
+      "log_loss": 0.49395492682289854,
+      "baseline_log_loss": 0.25592403067657743,
+      "delta": 0.2380308961463211
+    },
+    "all_eligible": {
+      "log_loss": 0.4913508219937407,
+      "baseline_log_loss": 0.2633510042895673,
+      "delta": 0.22799981770417338
+    }
+  },
+  "measurement_gate": "fail_stop_primary_task_ratings"
+}

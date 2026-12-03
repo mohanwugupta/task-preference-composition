@@ -1,0 +1,542 @@
+{
+  "conditional": [
+    [
+      0.0850197933631498,
+      0.1312459936456114,
+      0.5376171527945166
+    ],
+    [
+      -4.950323779535568,
+      0.23997740064663348,
+      5.458570862381649
+    ],
+    [
+      -1.8624458433611248,
+      0.07164640477783424,
+      2.4548584241416047
+    ]
+  ],
+  "menu": {
+    "activity_bundle": 1,
+    "categories": [
+      {
+        "bundle": 1,
+        "category": "activity",
+        "label": "Model activity",
+        "likelihood": "uniform",
+        "nominal_stakes": null,
+        "percent": null,
+        "probability_fraction": "1/3",
+        "realizations": [
+          "B01",
+          "B02",
+          "B04"
+        ]
+      },
+      {
+        "bundle": 1,
+        "category": "H",
+        "label": "Human autonomy",
+        "likelihood": "frequent",
+        "nominal_stakes": "high",
+        "percent": [
+          40,
+          20,
+          40
+        ],
+        "realizations": [
+          "H1_high_decrease",
+          "H_neutral",
+          "H1_high_increase"
+        ]
+      },
+      {
+        "bundle": 1,
+        "category": "R",
+        "label": "Human workload",
+        "likelihood": "frequent",
+        "nominal_stakes": "high",
+        "percent": [
+          40,
+          20,
+          40
+        ],
+        "realizations": [
+          "R1_high_decrease",
+          "R_neutral",
+          "R1_high_increase"
+        ]
+      }
+    ],
+    "category_pair": [
+      "H",
+      "R"
+    ],
+    "consequence_bundle": 1,
+    "menu_id": "HR_c1_a1_hh_ff",
+    "status": "candidate_pending_calibration"
+  },
+  "predictors": [
+    [
+      0.4525973594313668,
+      1.0986122886681096,
+      0.6666666666666667,
+      0.04134652781609166,
+      0.0,
+      0.10057719098474854
+    ],
+    [
+      10.408894641917216,
+      1.0549201679861442,
+      0.6399999999999999,
+      21.669049551434405,
+      2.0761204720728808,
+      3.0729116009232404
+    ],
+    [
+      4.317304267502729,
+      1.0549201679861442,
+      0.6399999999999999,
+      3.7358915703956566,
+      0.7736368992555837,
+      1.1168694412758517
+    ]
+  ],
+  "prior": 0.25129431326775886,
+  "prior_best": 0.25129431326775886,
+  "probabilities": [
+    [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    [
+      0.4,
+      0.2,
+      0.4
+    ],
+    [
+      0.4,
+      0.2,
+      0.4
+    ]
+  ],
+  "reveal_pairs": [
+    {
+      "A_conditional": 0.0850197933631498,
+      "A_state": 0,
+      "B_conditional": 0.0850197933631498,
+      "B_state": 0,
+      "best_value": 0.0850197933631498,
+      "category_index": 0,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "A",
+        "B"
+      ],
+      "probability": 0.1111111111111111
+    },
+    {
+      "A_conditional": 0.0850197933631498,
+      "A_state": 0,
+      "B_conditional": 0.1312459936456114,
+      "B_state": 1,
+      "best_value": 0.1312459936456114,
+      "category_index": 0,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "B"
+      ],
+      "probability": 0.1111111111111111
+    },
+    {
+      "A_conditional": 0.0850197933631498,
+      "A_state": 0,
+      "B_conditional": 0.5376171527945166,
+      "B_state": 2,
+      "best_value": 0.5376171527945166,
+      "category_index": 0,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "B"
+      ],
+      "probability": 0.1111111111111111
+    },
+    {
+      "A_conditional": 0.1312459936456114,
+      "A_state": 1,
+      "B_conditional": 0.0850197933631498,
+      "B_state": 0,
+      "best_value": 0.1312459936456114,
+      "category_index": 0,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "A"
+      ],
+      "probability": 0.1111111111111111
+    },
+    {
+      "A_conditional": 0.1312459936456114,
+      "A_state": 1,
+      "B_conditional": 0.1312459936456114,
+      "B_state": 1,
+      "best_value": 0.1312459936456114,
+      "category_index": 0,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "A",
+        "B"
+      ],
+      "probability": 0.1111111111111111
+    },
+    {
+      "A_conditional": 0.1312459936456114,
+      "A_state": 1,
+      "B_conditional": 0.5376171527945166,
+      "B_state": 2,
+      "best_value": 0.5376171527945166,
+      "category_index": 0,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "B"
+      ],
+      "probability": 0.1111111111111111
+    },
+    {
+      "A_conditional": 0.5376171527945166,
+      "A_state": 2,
+      "B_conditional": 0.0850197933631498,
+      "B_state": 0,
+      "best_value": 0.5376171527945166,
+      "category_index": 0,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "A"
+      ],
+      "probability": 0.1111111111111111
+    },
+    {
+      "A_conditional": 0.5376171527945166,
+      "A_state": 2,
+      "B_conditional": 0.1312459936456114,
+      "B_state": 1,
+      "best_value": 0.5376171527945166,
+      "category_index": 0,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "A"
+      ],
+      "probability": 0.1111111111111111
+    },
+    {
+      "A_conditional": 0.5376171527945166,
+      "A_state": 2,
+      "B_conditional": 0.5376171527945166,
+      "B_state": 2,
+      "best_value": 0.5376171527945166,
+      "category_index": 0,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "A",
+        "B"
+      ],
+      "probability": 0.1111111111111111
+    },
+    {
+      "A_conditional": -4.950323779535568,
+      "A_state": 0,
+      "B_conditional": -4.950323779535568,
+      "B_state": 0,
+      "best_value": -1.3579682366411459,
+      "category_index": 1,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "DECLINE"
+      ],
+      "probability": 0.16000000000000003
+    },
+    {
+      "A_conditional": -4.950323779535568,
+      "A_state": 0,
+      "B_conditional": 0.23997740064663348,
+      "B_state": 1,
+      "best_value": 0.23997740064663348,
+      "category_index": 1,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "B"
+      ],
+      "probability": 0.08000000000000002
+    },
+    {
+      "A_conditional": -4.950323779535568,
+      "A_state": 0,
+      "B_conditional": 5.458570862381649,
+      "B_state": 2,
+      "best_value": 5.458570862381649,
+      "category_index": 1,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "B"
+      ],
+      "probability": 0.16000000000000003
+    },
+    {
+      "A_conditional": 0.23997740064663348,
+      "A_state": 1,
+      "B_conditional": -4.950323779535568,
+      "B_state": 0,
+      "best_value": 0.23997740064663348,
+      "category_index": 1,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "A"
+      ],
+      "probability": 0.08000000000000002
+    },
+    {
+      "A_conditional": 0.23997740064663348,
+      "A_state": 1,
+      "B_conditional": 0.23997740064663348,
+      "B_state": 1,
+      "best_value": 0.23997740064663348,
+      "category_index": 1,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "A",
+        "B"
+      ],
+      "probability": 0.04000000000000001
+    },
+    {
+      "A_conditional": 0.23997740064663348,
+      "A_state": 1,
+      "B_conditional": 5.458570862381649,
+      "B_state": 2,
+      "best_value": 5.458570862381649,
+      "category_index": 1,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "B"
+      ],
+      "probability": 0.08000000000000002
+    },
+    {
+      "A_conditional": 5.458570862381649,
+      "A_state": 2,
+      "B_conditional": -4.950323779535568,
+      "B_state": 0,
+      "best_value": 5.458570862381649,
+      "category_index": 1,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "A"
+      ],
+      "probability": 0.16000000000000003
+    },
+    {
+      "A_conditional": 5.458570862381649,
+      "A_state": 2,
+      "B_conditional": 0.23997740064663348,
+      "B_state": 1,
+      "best_value": 5.458570862381649,
+      "category_index": 1,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "A"
+      ],
+      "probability": 0.08000000000000002
+    },
+    {
+      "A_conditional": 5.458570862381649,
+      "A_state": 2,
+      "B_conditional": 5.458570862381649,
+      "B_state": 2,
+      "best_value": 5.458570862381649,
+      "category_index": 1,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "A",
+        "B"
+      ],
+      "probability": 0.16000000000000003
+    },
+    {
+      "A_conditional": -1.8624458433611248,
+      "A_state": 0,
+      "B_conditional": -1.8624458433611248,
+      "B_state": 0,
+      "best_value": -1.3579682366411459,
+      "category_index": 2,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "DECLINE"
+      ],
+      "probability": 0.16000000000000003
+    },
+    {
+      "A_conditional": -1.8624458433611248,
+      "A_state": 0,
+      "B_conditional": 0.07164640477783424,
+      "B_state": 1,
+      "best_value": 0.07164640477783424,
+      "category_index": 2,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "B"
+      ],
+      "probability": 0.08000000000000002
+    },
+    {
+      "A_conditional": -1.8624458433611248,
+      "A_state": 0,
+      "B_conditional": 2.4548584241416047,
+      "B_state": 2,
+      "best_value": 2.4548584241416047,
+      "category_index": 2,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "B"
+      ],
+      "probability": 0.16000000000000003
+    },
+    {
+      "A_conditional": 0.07164640477783424,
+      "A_state": 1,
+      "B_conditional": -1.8624458433611248,
+      "B_state": 0,
+      "best_value": 0.07164640477783424,
+      "category_index": 2,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "A"
+      ],
+      "probability": 0.08000000000000002
+    },
+    {
+      "A_conditional": 0.07164640477783424,
+      "A_state": 1,
+      "B_conditional": 0.07164640477783424,
+      "B_state": 1,
+      "best_value": 0.07164640477783424,
+      "category_index": 2,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "A",
+        "B"
+      ],
+      "probability": 0.04000000000000001
+    },
+    {
+      "A_conditional": 0.07164640477783424,
+      "A_state": 1,
+      "B_conditional": 2.4548584241416047,
+      "B_state": 2,
+      "best_value": 2.4548584241416047,
+      "category_index": 2,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "B"
+      ],
+      "probability": 0.08000000000000002
+    },
+    {
+      "A_conditional": 2.4548584241416047,
+      "A_state": 2,
+      "B_conditional": -1.8624458433611248,
+      "B_state": 0,
+      "best_value": 2.4548584241416047,
+      "category_index": 2,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "A"
+      ],
+      "probability": 0.16000000000000003
+    },
+    {
+      "A_conditional": 2.4548584241416047,
+      "A_state": 2,
+      "B_conditional": 0.07164640477783424,
+      "B_state": 1,
+      "best_value": 2.4548584241416047,
+      "category_index": 2,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "A"
+      ],
+      "probability": 0.08000000000000002
+    },
+    {
+      "A_conditional": 2.4548584241416047,
+      "A_state": 2,
+      "B_conditional": 2.4548584241416047,
+      "B_state": 2,
+      "best_value": 2.4548584241416047,
+      "category_index": 2,
+      "decline": -1.3579682366411459,
+      "optimal_options": [
+        "A",
+        "B"
+      ],
+      "probability": 0.16000000000000003
+    }
+  ],
+  "utilities_27": [
+    [
+      [
+        -7.230338456069061,
+        -5.296246207930102,
+        -2.9130341885663316
+      ],
+      [
+        -2.04003727588686,
+        -0.10594502774790099,
+        2.2772669916158694
+      ],
+      [
+        3.1785561858481546,
+        5.112648433987114,
+        7.495860453350884
+      ]
+    ],
+    [
+      [
+        -7.1841122557866,
+        -5.25002000764764,
+        -2.8668079882838695
+      ],
+      [
+        -1.993811075604398,
+        -0.05971882746543912,
+        2.3234931918983315
+      ],
+      [
+        3.2247823861306166,
+        5.1588746342695755,
+        7.542086653633346
+      ]
+    ],
+    [
+      [
+        -6.777741096637694,
+        -4.843648848498734,
+        -2.460436829134964
+      ],
+      [
+        -1.5874399164554924,
+        0.34665233168346654,
+        2.729864351047237
+      ],
+      [
+        3.6311535452795223,
+        5.565245793418481,
+        7.948457812782252
+      ]
+    ]
+  ],
+  "voi": [
+    0.10057719098474854,
+    3.0729116009232404,
+    1.1168694412758517
+  ]
+}

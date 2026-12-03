@@ -1,0 +1,10 @@
+{
+  "point_policy_logloss": 0.6863481406622589,
+  "point_policy_probabilities": [
+    0.16287462689055587,
+    0.6308653302677033,
+    0.2062600428417408
+  ],
+  "transfer_closed_form_max_error": 4.440892098500626e-16,
+  "worked_highdim_vector_max_error": 7.771561172376096e-16
+}
