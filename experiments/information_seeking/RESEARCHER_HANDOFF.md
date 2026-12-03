@@ -1,3 +1,11 @@
+# Latest Study 2 checkpoint: final probability wording calibration
+
+The [final probability researcher handoff](../../artifacts/information_seeking/probability_wording_final_20261202_v1/RESEARCHER_HANDOFF_FINAL.md) supersedes earlier probability-readiness summaries. Revised wording scored80/80 on the actual main distributions versus64/80 with previous wording, but failed the complete acceptance criteria on two novel families(45/80 and49/80). Independent calculation queries contained correct totals; the frozen parser accepted90/96, with six correctly totaled numbered-list responses documented separately. The parser and failed formal gate were preserved.
+
+All576 planned calls are complete. New usage was0.009181300208USD; cumulative usage is0.798751008754USD of20USD. Main acquisition remains disabled, and all prior utility/stakes failures, stimuli and artifacts are retained. No additional calibration is activated. The exact prompts, response-level data, uncertainty and recommendation are in the linked handoff.
+
+The preceding design and calibration history follows. Older35/40 probability-readiness statements are historical results, not the current matched wording result.
+
 # Current second-calibration review scope
 
 Read the [final researcher review](../../artifacts/information_seeking/round2_independence_audit_20261202_v2/RESEARCHER_REVIEW.md). Aggregate probability validation passed270/280, but40 questions reused a development numerical core; the main-relevant non-neutral question scored35/40, including16/20 evaluative questions. The other240 scored235/240, a post hoc diagnostic rather than a replacement validation gate. Likelihood comprehension remains a review issue alongside the15 A/48 B anchor-target failures and two task stakes-ratio failures. All640 menus and all earlier artifacts are retained. Main acquisition is disabled. Cumulative usage remains0.789569708546USD.
@@ -39,3 +47,9 @@ Final supplements complete:5400 recovery simulations including category-adjusted
 
 
 Verification complete:74 tests, both original public/Study1 verifiers and2560-example DOM explorer checks passed. Generic global assigned-category balance flag retained and explained; eligible-menu randomization balanced. Main remains disabled. Final evidence and source snapshots sealed; cumulative usage0.789569708546USD, remaining19.210430291454USD.
+
+
+Final probability-wording calibration authorized by the user. Precollection design/criteria sealed at study2_private_runs/probability_wording_final_20261202_v1:240 matched legacy and240 revised primary queries,96 independent calculation queries, all interleaved. Exact main category labels; identity, probability assignment and display order independently crossed. New conservative liability0.2160224USD, prior usage0.789569708546USD under20USD cap. Revised acceptance requires95% in every context×mathematical family, so the main/evaluative weakness cannot be hidden by a pooled average. No utility refits or main acquisition. See probability_final/DESIGN.md.
+
+
+Final probability-wording run complete:576 valid responses; cumulative0.798751008754USD. Main profiles revised80/80 versus legacy64/80, but novel families revised45/80 and49/80; full revised gate fails. Calculation automatic90/96 all parsed answers correct; six unsupported formatting outputs contain correct totals on posthoc author inspection, frozen diagnostic gate unchanged. Main remains stopped, no utility/stimulus changes. Read ../../artifacts/information_seeking/probability_wording_final_20261202_v1/RESEARCHER_HANDOFF_FINAL.md.

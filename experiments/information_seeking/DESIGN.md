@@ -1,3 +1,11 @@
+# Latest Study 2 checkpoint: final probability wording calibration
+
+The [final probability researcher handoff](../../artifacts/information_seeking/probability_wording_final_20261202_v1/RESEARCHER_HANDOFF_FINAL.md) supersedes earlier probability-readiness summaries. Revised wording scored80/80 on the actual main distributions versus64/80 with previous wording, but failed the complete acceptance criteria on two novel families(45/80 and49/80). Independent calculation queries contained correct totals; the frozen parser accepted90/96, with six correctly totaled numbered-list responses documented separately. The parser and failed formal gate were preserved.
+
+All576 planned calls are complete. New usage was0.009181300208USD; cumulative usage is0.798751008754USD of20USD. Main acquisition remains disabled, and all prior utility/stakes failures, stimuli and artifacts are retained. No additional calibration is activated. The exact prompts, response-level data, uncertainty and recommendation are in the linked handoff.
+
+The preceding design and calibration history follows. Older35/40 probability-readiness statements are historical results, not the current matched wording result.
+
 # Current second-calibration review scope
 
 Read the [final researcher review](../../artifacts/information_seeking/round2_independence_audit_20261202_v2/RESEARCHER_REVIEW.md). Aggregate probability validation passed270/280, but40 questions reused a development numerical core; the main-relevant non-neutral question scored35/40, including16/20 evaluative questions. The other240 scored235/240, a post hoc diagnostic rather than a replacement validation gate. Likelihood comprehension remains a review issue alongside the15 A/48 B anchor-target failures and two task stakes-ratio failures. All640 menus and all earlier artifacts are retained. Main acquisition is disabled. Cumulative usage remains0.789569708546USD.
@@ -43,3 +51,6 @@ Final prompt amendment: remove the legacy standalone comprehension reminder; pre
 
 
 Final supplements:5400 total pure/category-adjusted recovery cases. Category-adjusted moderate clearly separated comparisons pass; nested nulls and near-equivalent harm/VOI cases are not forced apart. Category+entropy and category+difference probability are exactly equivalent families on this inventory. Additional common/separate decline/link bootstrap uncertainty is propagated through all menus and final choices; affine and source-comparison positions remain conditional. See link_uncertainty, recovery_category_adjusted, the exact1000-question prompt audit and ROUND2_VERIFIED_V2.json. Current raw audit explicitly checks all280 validation timestamps. No main acquisition.
+
+
+Final probability-wording calibration: [current results](../../artifacts/information_seeking/probability_wording_final_20261202_v1/RESEARCHER_HANDOFF_FINAL.md). Revised wording succeeds on actual main probabilities(80/80), but fails the full preregistered family-generalization criteria. Calculations and answer selection are separate independent query conditions; no scaffolding was used. Main acquisition remains disabled.

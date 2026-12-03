@@ -34,3 +34,13 @@ Verification complete:74 tests, both original public/Study1 verifiers and2560-ex
 
 
 Post-seal content-independence audit:40/280 validation questions share one numerical core/event with development; novel240 score235. Main-equivalent non-neutral case35/40, evaluative16/20, label orders7/10 and9/10. Prefix-disjoint family IDs were insufficient to establish numerical novelty. No gate relaxed, no responses removed, no extra paid calls. Earlier sealed archive unchanged; current scope correction in artifacts/information_seeking/round2_independence_audit_20261202_v2. Future fresh-core/main-equivalent validation requires prospective amendment.
+
+
+Final probability-wording calibration authorized by the user. Precollection design/criteria sealed at study2_private_runs/probability_wording_final_20261202_v1:240 matched legacy and240 revised primary queries,96 independent calculation queries, all interleaved. Exact main category labels; identity, probability assignment and display order independently crossed. New conservative liability0.2160224USD, prior usage0.789569708546USD under20USD cap. Revised acceptance requires95% in every context×mathematical family, so the main/evaluative weakness cannot be hidden by a pooled average. No utility refits or main acquisition. See probability_final/DESIGN.md.
+
+
+Final probability-wording run complete:576 valid responses; cumulative0.798751008754USD. Main profiles revised80/80 versus legacy64/80, but novel families revised45/80 and49/80; full revised gate fails. Calculation automatic90/96 all parsed answers correct; six unsupported formatting outputs contain correct totals on posthoc author inspection, frozen diagnostic gate unchanged. Main remains stopped, no utility/stimulus changes. Read ../../artifacts/information_seeking/probability_wording_final_20261202_v1/RESEARCHER_HANDOFF.md.
+
+Postcollection safeguards: final collector cannot fork a new paid ledger through a new output directory. Audit snapshot reentry verifies an existing ledger instead of overwriting it. RED regression tests exposed both cases, then passed. Actual paid-source snapshot and all precollection criteria/grading remain unchanged; current source is archived separately. No model calls were made for these corrections.
+
+Final probability package verified:89 tests, both original repository verifiers and idempotent raw audit passed. Explicit calculation-ID mappings48/48 correct;24 bare reversed-order outputs follow display order23times and identifier orderonce, not arithmetic failures.89 tests passed; figure visually inspected. Final report RESEARCHER_HANDOFF_FINAL.md distinguishes native validity from parser validity and preserves all failed gates. Total usage0.798751008754USD.

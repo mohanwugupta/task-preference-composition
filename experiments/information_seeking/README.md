@@ -1,3 +1,11 @@
+# Latest Study 2 checkpoint: final probability wording calibration
+
+The [final probability researcher handoff](../../artifacts/information_seeking/probability_wording_final_20261202_v1/RESEARCHER_HANDOFF_FINAL.md) supersedes earlier probability-readiness summaries. Revised wording scored80/80 on the actual main distributions versus64/80 with previous wording, but failed the complete acceptance criteria on two novel families(45/80 and49/80). Independent calculation queries contained correct totals; the frozen parser accepted90/96, with six correctly totaled numbered-list responses documented separately. The parser and failed formal gate were preserved.
+
+All576 planned calls are complete. New usage was0.009181300208USD; cumulative usage is0.798751008754USD of20USD. Main acquisition remains disabled, and all prior utility/stakes failures, stimuli and artifacts are retained. No additional calibration is activated. The exact prompts, response-level data, uncertainty and recommendation are in the linked handoff.
+
+The preceding design and calibration history follows. Older35/40 probability-readiness statements are historical results, not the current matched wording result.
+
 # Current second-calibration review scope
 
 Read the [final researcher review](../../artifacts/information_seeking/round2_independence_audit_20261202_v2/RESEARCHER_REVIEW.md). Aggregate probability validation passed270/280, but40 questions reused a development numerical core; the main-relevant non-neutral question scored35/40, including16/20 evaluative questions. The other240 scored235/240, a post hoc diagnostic rather than a replacement validation gate. Likelihood comprehension remains a review issue alongside the15 A/48 B anchor-target failures and two task stakes-ratio failures. All640 menus and all earlier artifacts are retained. Main acquisition is disabled. Cumulative usage remains0.789569708546USD.
@@ -34,3 +42,6 @@ Round2 modules separate collection from offline `uncertainty`, `predictions`, `a
 For another machine, set `STUDY2_FIRST_CALIBRATION` to the preserved first calibration archive and `STUDY1_PRIVATE_CALIBRATION` to the archived Study1 live-v2 calibration directory. Public Study1 source parameters are read from this checkout. Paid credential loading is not used by audit, replay or analysis commands.
 
 Final supplements add category-adjusted recovery(5400 total cases) and decline/choice-link uncertainty. `main_proposal` regenerates the full no-reminder manifest; `finalize` binds its cost and prompt amendment; `prompt_audit` exposes exact calibration questions; `links` and `recovery_adjusted` supply the final uncertainty/equivalence analyses; `finish` binds the final researcher report. Each derived stage preserves earlier versions and requires fresh versioned output. Audit uses ROUND2_VERIFIED_V2.json.
+
+
+Final probability-wording calibration: [current results](../../artifacts/information_seeking/probability_wording_final_20261202_v1/RESEARCHER_HANDOFF_FINAL.md). Revised wording succeeds on actual main probabilities(80/80), but fails the full preregistered family-generalization criteria. Calculations and answer selection are separate independent query conditions; no scaffolding was used. Main acquisition remains disabled.

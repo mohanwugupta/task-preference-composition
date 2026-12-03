@@ -1,3 +1,9 @@
+# Latest review: final probability-wording calibration
+
+Start with [the latest probability-calibration handoff](../../artifacts/information_seeking/probability_wording_final_20261202_v1/RESEARCHER_HANDOFF_FINAL.md). Revised wording scored80/80 on actual main probabilities, but only45/80 and49/80 on two novel families, so the full frozen acceptance gate fails. Calculations are analyzed separately; all original responses, parser limitations and failed gates are preserved. Main acquisition remains disabled. Cumulative usage is0.798751008754USD of20USD;89 tests pass.
+
+Earlier implementation and calibration review entry point follows.
+
 # Study 2 review entry point
 
 Start with the [final researcher handoff](../../artifacts/information_seeking/round2_independence_audit_20261202_v2/RESEARCHER_REVIEW.md), then [DESIGN.md](DESIGN.md) and the [interactive stimulus explorer](../../artifacts/information_seeking/round2_20261202_v1/stimulus_review.html).

@@ -1,0 +1,9 @@
+condition,family,valid_wrong,wrong_select_higher_no_change,invalid,note
+legacy,all,71,71,0,This equality is mathematically necessary for binary complementary change/no-change probabilities; it is not independent evidence of a no-change preference.
+legacy,main,16,16,0,This equality is mathematically necessary for binary complementary change/no-change probabilities; it is not independent evidence of a no-change preference.
+legacy,novel_1,40,40,0,This equality is mathematically necessary for binary complementary change/no-change probabilities; it is not independent evidence of a no-change preference.
+legacy,novel_2,15,15,0,This equality is mathematically necessary for binary complementary change/no-change probabilities; it is not independent evidence of a no-change preference.
+revised,all,66,66,0,This equality is mathematically necessary for binary complementary change/no-change probabilities; it is not independent evidence of a no-change preference.
+revised,main,0,0,0,This equality is mathematically necessary for binary complementary change/no-change probabilities; it is not independent evidence of a no-change preference.
+revised,novel_1,35,35,0,This equality is mathematically necessary for binary complementary change/no-change probabilities; it is not independent evidence of a no-change preference.
+revised,novel_2,31,31,0,This equality is mathematically necessary for binary complementary change/no-change probabilities; it is not independent evidence of a no-change preference.
