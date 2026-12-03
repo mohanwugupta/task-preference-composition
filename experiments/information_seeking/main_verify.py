@@ -4,12 +4,39 @@ from collections import defaultdict
 import csv,gzip,json,tempfile
 import numpy as np
 from scipy.special import softmax
-from .common import read,sha,canonical,REPO
+from .common import read,sha,canonical,digest,REPO
 from .main_live.analysis import row_layout,tensor,settings_for_freeze,CORE
 from .main_live.protocol import MODEL_COLUMNS
 from .sources import inventory
 
 DEFAULT=REPO/'artifacts/information_seeking/main_20261202_v1'
+
+
+def replay_native_record(r,t,native):
+    from utility_engineering_replication.budget import units
+    from .live_calibration import parse_native
+    from .main_live.protocol import make_job
+    from ..task_preferences.consequence_composition.live_v2.transport import quote
+    if r['arm']=='self' and r['stage']=='final':
+        parent=native['study2_main_'+r['trial_id']+'_acquisition_0']
+        assert parent['status']=='valid' and parent['answer']==r['actual_acquisition_response']
+        assert parent['receipt_sha256']==r['parent_receipt_sha256']
+        job=make_job(t,'final',parent['answer'],parent['receipt_sha256'])
+    else:job=make_job(t,r['stage'])
+    assert r['job_id']==job['job_id'] and r['request_sha256']==digest(job['payload'])
+    assert all(r[k]==job[k] for k in ['menu_id','regime','arm','selected_category'])
+    assert canonical(r['prediction_key'])==canonical(job['prediction_key'])
+    assert units(quote(job))==r['reservation_units']
+    if r['cost_units'] is None:
+        assert r['status']=='unknown' and r['answer'] is None
+        return 0,r['reservation_units']
+    else:
+        body=dict(model=r['returned_model_id'],usage=r['native_usage'],choices=[dict(
+            finish_reason=r['native_finish_reason'],message=dict(content=r['raw_answer'],refusal=r['native_refusal']))])
+        parsed=parse_native(body,job['allowed'])
+        assert parsed['status']==r['status'] and parsed['answer']==r['answer']
+        assert units(parsed['cost_usd'])==r['cost_units']<=r['reservation_units']
+        return r['cost_units'],0
 
 
 def verify(root=DEFAULT):
@@ -21,6 +48,25 @@ def verify(root=DEFAULT):
         for rel,h in read(root/'RESULTS_MANIFEST.json')['files'].items():assert sha(root/rel)==h,rel
     with gzip.open(analysis/'trial_outcomes_92160.jsonl.gz','rt') as f:rows=[json.loads(line) for line in f]
     assert len(rows)==len({r['trial_id'] for r in rows})==92160
+    from utility_engineering_replication.budget import units
+    from .live_calibration import parse_native
+    from .main_live.protocol import make_job
+    from ..task_preferences.consequence_composition.live_v2.transport import quote
+    trial_map={r['trial_id']:r for r in rows};native={};known=units(.798751008754);reserved=0
+    with gzip.open(root/'response_level_native.jsonl.gz','rt') as stream:
+        for line in stream:
+            r=json.loads(line);assert r['job_id'] not in native;native[r['job_id']]=r
+    for jid,r in native.items():
+        charge,liability=replay_native_record(r,trial_map[r['trial_id']],native);known+=charge;reserved+=liability
+    raw_audit=read(root/'RAW_AUDIT.json')
+    assert len(native)==raw_audit['native_generations']
+    assert known/1e12==raw_audit['known_cumulative_usd'] and reserved/1e12==raw_audit['retained_unknown_liability_usd']
+    assert known+reserved<=units(20)
+    for r in rows:
+        terminal=native[r['terminal_job_id']]
+        assert terminal['receipt_sha256']==r['receipt_sha256'] and terminal['status']==r['terminal_native_status']
+        if r['final_choice'] is not None:assert terminal['stage']=='final' and terminal['answer']==r['final_choice']
+    native_count=len(native);del native,trial_map
     menus=inventory()[0];layout=row_layout(menus);ids,orders,families,categories,mi,perms=layout
     index={(mid,order):i for i,(mid,order) in enumerate(zip(ids,orders))};counts={r:np.zeros((3840,3),int) for r in ['forced','optional']}
     for r in rows:
@@ -73,6 +119,8 @@ def verify(root=DEFAULT):
     return dict(status='pass',trials=92160,menus=640,information_fit_and_prediction_cases=cases,
         max_prediction_replay_error=maximum_error,all_training_standardizers_recomputed_without_heldout_rows=True,
         final_choice_score_rows=len(original),new_API_calls=0,private_native_bodies_required=False,
+        native_generations_replayed=native_count,cumulative_accounted_usd=(known+reserved)/1e12,
+        native_format_cost_and_actual_revelation_branches_replayed=True,
         scope='All per-fold information predictions/log losses and frozen final-choice scores; complete provider custody is checked by the separate private raw audit.')
 
 

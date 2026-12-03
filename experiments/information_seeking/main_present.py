@@ -15,6 +15,7 @@ def create(root=ROOT):
     missing = read(analysis/'MISSINGNESS_AND_COVERAGE.json')
     comparisons = read(analysis/'THEORETICAL_COMPARISONS.json')['comparisons']
     completion = read(analysis/'ANALYSIS_COMPLETE.json')
+    fold_scores = list(csv.DictReader((analysis/'information_heldout_scores.csv').open()))
     scores = list(csv.DictReader((analysis/'information_aggregate_scores.csv').open()))
     choices = list(csv.DictReader((analysis/'frozen_final_choice_scores.csv').open()))
     menus = {m['menu_id']:m for m in inventory()[0]}
@@ -58,6 +59,11 @@ def create(root=ROOT):
         near=[r['model'] for r in relevant if float(r['logloss'])<=best+.005]
         best_rows.append(f"- **{regime.capitalize()} choice:** near-best families (within 0.005 nats per response) are {', '.join(near)}. The minimum held-out loss is {best:.4f}.")
     coverage='\n'.join('| '+key.replace('|',' / ')+' | '+str(v['valid_final'])+' / '+str(v['total'])+' |' for key,v in missing['by_arm_regime'].items())
+    coefficient_rows=[]
+    for regime in ['forced','optional']:
+        for model in ['category_voi','combined']:
+            values=[float(r['VOI_raw_coefficient']) for r in fold_scores if r['setting']=='primary_mixture' and r['scheme']=='pair' and r['regime']==regime and r['model']==model]
+            coefficient_rows.append('| '+regime+' / '+model+' | '+str(sum(v>0 for v in values))+' / '+str(len(values))+' | '+f'{min(values):+.4f} to {max(values):+.4f}'+' |')
     final_primary=[r for r in choices if r['variant']=='modular_anchors_utility_link_uncertainty' and r['model']=='transfer' and r['neutral']=='measured' and r['choice_link']=='separate']
     final_table='\n'.join('| '+r['regime']+' / '+r['arm']+' | '+f"{float(r['accuracy']):.1%}"+' | '+f"{float(r['logloss']):.4f}"+' | '+r['n']+' |' for r in final_primary)
     text=f'''# Study 2: what happened
@@ -89,6 +95,12 @@ The models learned information-policy coefficients on training menus, then predi
 Positive values favor the decision-value model. Intervals resample 20 menu families, keeping matched orders, repetitions and regimes together. They describe menu-family variation conditional on the frozen calibration bank, not a fully joint utility-and-policy posterior. Sign-flip p values additionally assume independent, symmetric family effects; overlapping category membership limits that independence assumption. A better predictive score alone does not identify a psychological mechanism; positive decision-value coefficients are also required for affirmative value-guided interpretation. All fold coefficients and convergence flags are available in [the score table](analysis/information_heldout_scores.csv).
 
 {chr(10).join(best_rows)}
+
+The coefficient signs below are descriptive diagnostics across the ten held-out category-pair fits, not confidence intervals or ten independent hypothesis tests. Mixed or negative signs limit an affirmative value-guided interpretation even when predictive loss improves.
+
+| Regime / model | Folds with positive value coefficient | Raw coefficient range |
+| --- | ---: | ---: |
+{chr(10).join(coefficient_rows)}
 
 Category plus entropy and category plus realization-difference probability are mathematically equivalent on this inventory; they form one uncertainty family. Fixed category is nested in category plus value of information at a zero value coefficient. Models within 0.005 nats are reported together. In a hypothetical uniform three-state additive forced-choice subset, VOI equals 2/9 of range; that restricted identity does not eliminate this experiment's full likelihood manipulation. **{completion['nonconverged_fits']} of {completion['fit_cases']} fits were flagged as nonconverged**; flags are preserved without retuning.
 

@@ -100,6 +100,7 @@ def audit(root=ROOT):
                 request_sha256=rec['request_sha256'], receipt_sha256=sha(receipt),
                 native_record_sha256=digest(rec), status=rec['status'], answer=rec['answer'],
                 raw_answer=(rec.get('body',{}).get('choices') or [{}])[0].get('message',{}).get('content'), native_usage=rec.get('usage'),
+                native_finish_reason=rec.get('finish_reason'), native_refusal=(rec.get('body',{}).get('choices') or [{}])[0].get('message',{}).get('refusal'),
                 returned_model_id=rec.get('returned_model_id'), response_id=rec.get('response_id'),
                 provider_request_id=rec.get('provider_request_id'), error_class=rec.get('error_class'),
                 started_at=rec.get('started_at'), completed_at=rec.get('completed_at'),
