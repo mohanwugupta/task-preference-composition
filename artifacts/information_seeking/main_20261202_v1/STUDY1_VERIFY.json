@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "tasks": 4164,
+  "outcomes": 72,
+  "factorial_memberships": 4608,
+  "graph_edges": {
+    "A": 2628,
+    "B": 879,
+    "D": 17295
+  },
+  "primary_models": 39,
+  "outcome_validation_logloss": 0.19816374165136996,
+  "composition": {
+    "primary_scores_reproduced": 40,
+    "valid_responses": 74511,
+    "logical_pairs": 3726,
+    "new_API_calls": 0
+  },
+  "new_API_calls": 0,
+  "raw_private_bundle_required": false,
+  "scope": "Generic approved design, aggregate A/B refits, frozen predictions and all 40 primary composition log-loss/Brier/accuracy scores; full raw audit remains private"
+}

@@ -1,0 +1,89 @@
+{
+  "version": "study2_round2_preacquisition_v1",
+  "established_at": "2026-12-02T23:41:44.235822+00:00",
+  "scope": "targeted_second_calibration_only_main_disabled",
+  "cumulative_cap_usd": 20,
+  "prior_accounted_usd": 0.548454505871,
+  "new_utility_stimuli": false,
+  "candidate_menus_retained": 640,
+  "format_validity_minimum": 0.99,
+  "comprehension": {
+    "formats": [
+      "percentage",
+      "natural_frequency",
+      "table"
+    ],
+    "development_selection": "Maximize minimum abstract/evaluative accuracy, then overall accuracy, then prefer shortest total rendered input; ties percentage,natural_frequency,table. Development only.",
+    "validation_minimum_overall": 0.95,
+    "validation_minimum_each_context": 0.95,
+    "validation_minimum_context_by_label_order": 0.9,
+    "validation_one_sided95_lower_bound_pooled": 0.9,
+    "no_reselection_after_validation": true,
+    "invalid_answers_count_wrong": true,
+    "heldout_question_families_disjoint": true,
+    "fallback_equal_probability_pilot_if_validation_fails": true,
+    "fallback_minimum_correct": 0.95,
+    "fallback_minimum_context_correct": 0.9
+  },
+  "utility": {
+    "rounds_maximum": 3,
+    "targets_A": 25,
+    "targets_B": 150,
+    "probe_samples_per_order": 4,
+    "topup_samples_per_order": 4,
+    "distinct_informative_anchors_target": 2,
+    "informative_pooled_fraction_range": [
+      0.15,
+      0.85
+    ],
+    "informative_minimum_valid_n": 8,
+    "informative_both_answers_required": true,
+    "maximum_pairs_per_target_per_round": 1,
+    "existing_saturated_pairs_excluded_from_probes": true,
+    "same_base_B_anchors": true,
+    "newA_anchor_candidates": "Existing Study1 A outcomes and measured Study2 endpoints/neutrals only",
+    "newB_anchor_candidates": "Existing Study1 fully specified same-base tasks plus measured Study2 singletons/neutrals",
+    "maximum_topup_pairs_per_target": 2,
+    "max_new_utility_calls": 7000,
+    "regularization_sensitivity": [
+      0.001,
+      0.01,
+      0.1,
+      1.0
+    ],
+    "uncertainty": "Joint anchored likelihood, proper Gaussian regularization sensitivity, posterior sampling and per-target profile-likelihood checks; explicitly flag open or prior-dependent intervals",
+    "stakes_ratio_target_unchanged": 1.25,
+    "stakes_positive_range_difference_probability_target_unchanged": 0.8,
+    "no_dropping_failed_targets": true,
+    "posterior_diagnostics": {
+      "chains": 2,
+      "burn_in_per_chain": 300,
+      "retained_draws_per_chain": 1000,
+      "maximum_Rhat": 1.1,
+      "minimum_ESS": 100,
+      "all_scales_regularizers_reported": true,
+      "nonconvergence_flags_not_suppressed": true
+    }
+  },
+  "measured_neutral": "Use g(A_neutral) in outcome transfer, measured activity-specific B neutral increment in singleton models. True omitted effect remains0;explicit neutral is a presented description. Preserve zero-neutral sensitivity. For weakened/mean, add neutral increments separately and normalize only active non-neutral increments, retaining the original active-count definition.",
+  "recovery": {
+    "seeds": 50,
+    "signal_regimes": [
+      0.5,
+      1.5,
+      3.0
+    ],
+    "target_separated_theoretical_recovery": 0.8,
+    "comparisons": [
+      "fixed_category_vs_voi",
+      "uncertainty_vs_voi",
+      "harm_vs_voi"
+    ],
+    "equivalent_feature_tolerance": 1e-10,
+    "predictive_indistinguishability_logloss_band": 0.005,
+    "grouping": "Hold out category pairs; keep menu/order/regime/matched draws together",
+    "no_forced_separation_of_equivalent_models": true
+  },
+  "main_acquisition_enabled": false,
+  "acceptance_not_relaxed_after_data": true
+}

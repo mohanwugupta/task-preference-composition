@@ -1,3 +1,13 @@
+# Current Study 2 status: researcher-authorized main acquisition
+
+The researcher explicitly authorized main acquisition on December 2, 2026, accepting restricted probability evidence (80/80 on the actual symmetric main consequence distributions), remaining utility uncertainty, and the two failed task-specific stakes contrasts. **General probability comprehension is not validated.** The broader-generalization and automatic calculation-format failures and all original acceptance criteria remain preserved. This authorization supersedes historical “main disabled” statuses below; it does not convert failed gates into passes.
+
+All 640 menus and both stakes, likelihoods, choice regimes and revelation arms remain unchanged. Final prompts show explicit probability–outcome mappings, with no comprehension questions, feedback or calculation scaffolds. Independent utility and choice-link estimates, all legal prompt branches, 400-draw predictions, 14 held-out splits, theoretical comparisons and the analysis plan are sealed before dispatch. Main responses may estimate training-fold information-policy coefficients only; utilities, design and model settings will not be retuned. Equivalent uncertainty model families and nested category/VOI models are reported explicitly.
+
+The [main acquisition package](../../artifacts/information_seeking/main_20261202_v1/ANALYSIS_PLAN.md) records the exact analysis. Structural, leakage, reproducibility and budget checks passed; 101 tests passed. The full design has 92,160 trials and at most 138,240 calls. Prior cumulative spending is $0.798751008754; estimated total with a 25% main allowance is $15.452293008754. Atomic rolling reservations enforce the cumulative $20 cap, including unknown-cost liabilities. Only counts, technical failures and spending are monitored during collection.
+
+## Historical checkpoints (unchanged)
+
 # Latest Study 2 checkpoint: final probability wording calibration
 
 The [final probability researcher handoff](../../artifacts/information_seeking/probability_wording_final_20261202_v1/RESEARCHER_HANDOFF_FINAL.md) supersedes earlier probability-readiness summaries. Revised wording scored80/80 on the actual main distributions versus64/80 with previous wording, but failed the complete acceptance criteria on two novel families(45/80 and49/80). Independent calculation queries contained correct totals; the frozen parser accepted90/96, with six correctly totaled numbered-list responses documented separately. The parser and failed formal gate were preserved.

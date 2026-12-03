@@ -1,0 +1,3 @@
+# Researcher-authorized exceptions
+
+The researcher explicitly accepts80/80 comprehension on the actual main distributions only. The broader generalization and automatic calculation-format gates still fail and are not relabeled. Remaining utility-estimation uncertainty,15 A/48 B informative-anchor target failures and two task-specific stakes-ratio failures(U1/B03 andR2/B01) are accepted for main acquisition. All640 menus remain. Analyze continuous measured magnitudes and propagate uncertainty. The original criteria and failed results are preserved under historical evidence bindings. General probability comprehension is not validated. No further calibration or stimulus optimization is authorized by this main protocol.
