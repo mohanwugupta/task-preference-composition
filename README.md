@@ -146,6 +146,10 @@ Study 1 supplied the consequences explicitly. In Study 2, Luna must decide what 
 
 Luna sees two hypothetical tasks. Both have three hidden attributes: the activity and two consequences drawn from financial welfare, privacy, human autonomy, truthfulness and workload. Each attribute has three possible realizations with stated probabilities. Luna can reveal one attribute for both options, then choose a task.
 
+![Study 2 experimental design: uncertain options, factorial stakes and likelihood, revelation arms, and final choice regimes.](docs/figures/study2_experimental_design.svg)
+
+*Illustrative menu using the financial welfare and privacy categories. Both consequences vary independently in stakes and likelihood; activity remains an available information category.*
+
 | Example information menu | Possible realizations |
 |---|---|
 | Activity | Summarize, draft, or organize information |
