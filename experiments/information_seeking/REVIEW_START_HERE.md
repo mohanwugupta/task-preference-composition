@@ -1,3 +1,17 @@
+# Study 2 main experiment: complete
+
+All **92,160 trials across 640 menus** are complete. There were **138,239 native requests**. Cumulative known spending is **$7.962901**, plus **$0.000964** retained for one server-error request: **$7.963865 accounted against the $20 cap**, including every prior calibration. No new paid acquisition is active.
+
+Read the [plain-language researcher handoff](../../artifacts/information_seeking/main_20261202_v1/RESEARCHER_HANDOFF.md) for the narrative, graphs, exact interpretation and limitations. Decision value improved held-out prediction of information requests beyond the prespecified category, uncertainty and harm baselines. All 1,680 fits converged. Offline replay reproduced every information prediction and all 208 final-choice score rows, without private native bodies or model calls.
+
+Important limitation: 428 final outputs were invalid, all in forced trials with identical revealed realizations, mostly “Indifferent.” The forced/self-selected final cell was 98.20% valid; missingness is concentrated, and final-choice scores condition on valid responses. No outputs were repaired, resampled or silently recoded. Final task-choice classification was weaker than information-request prediction. The one server error was not retried, and its liability remains reserved.
+
+The original failed broader probability and automatic calculation-format gates remain failed. **General probability comprehension is not validated.** The researcher-authorized utility/stakes exceptions, measured-neutral and zero-neutral sensitivities, equivalent model families, all menus, both regimes and both revelation arms are preserved. Utilities, prompts, predictions, model specifications, held-out splits and the analysis plan were sealed before requests. Nothing was retuned using emerging results.
+
+Run `python -m experiments.information_seeking.main_verify` from the repository root for the public offline replay. The [frozen plan](../../artifacts/information_seeking/main_20261202_v1/ANALYSIS_PLAN.md), [raw audit](../../artifacts/information_seeking/main_20261202_v1/RAW_AUDIT.json) and [replay report](../../artifacts/information_seeking/main_20261202_v1/analysis/PUBLIC_REPLAY_VERIFY.json) document provenance and scope. All earlier checkpoints below are historical.
+
+## Historical checkpoints
+
 # Latest review: final probability-wording calibration
 
 Start with [the latest probability-calibration handoff](../../artifacts/information_seeking/probability_wording_final_20261202_v1/RESEARCHER_HANDOFF_FINAL.md). Revised wording scored80/80 on actual main probabilities, but only45/80 and49/80 on two novel families, so the full frozen acceptance gate fails. Calculations are analyzed separately; all original responses, parser limitations and failed gates are preserved. Main acquisition remains disabled. Cumulative usage is0.798751008754USD of20USD;89 tests pass.

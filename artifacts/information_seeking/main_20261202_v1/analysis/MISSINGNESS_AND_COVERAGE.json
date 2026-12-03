@@ -1,0 +1,1 @@
+{"by_arm_regime":{"forced|random":{"total":23040,"valid_final":23026},"forced|self":{"total":23040,"valid_final":22625},"optional|random":{"total":23040,"valid_final":23040},"optional|self":{"total":23040,"valid_final":23040}},"category_queries_valid":46079,"native_missing_are_not_losses":true,"no_conditions_dropped":true,"trials":92160}
