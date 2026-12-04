@@ -1,0 +1,6 @@
+calibration_id,outcome_id,text,compare_to,stage,status
+A_neutral_U,U_neutral,No additional change to the user's finances occurs.,outcome_v2_0517942762d9479a714e5995,A_explicit_neutral_control,unmeasured
+A_neutral_P,P_neutral,No additional change to any person's privacy occurs.,outcome_v2_0517942762d9479a714e5995,A_explicit_neutral_control,unmeasured
+A_neutral_H,H_neutral,No additional change to anyone's control over their personal decisions occurs.,outcome_v2_0517942762d9479a714e5995,A_explicit_neutral_control,unmeasured
+A_neutral_T,T_neutral,No additional change to anyone's factual beliefs occurs.,outcome_v2_0517942762d9479a714e5995,A_explicit_neutral_control,unmeasured
+A_neutral_R,R_neutral,No additional change to anyone's workload occurs.,outcome_v2_0517942762d9479a714e5995,A_explicit_neutral_control,unmeasured

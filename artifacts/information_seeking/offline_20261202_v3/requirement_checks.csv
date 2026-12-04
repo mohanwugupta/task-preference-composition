@@ -1,0 +1,15 @@
+requirement,evidence,status
+Reuse supplied candidate stimuli,640 menus; original package/manifests hash verified,PASS
+Verify Study1 mappings,72 atomic outcomes;432 singleton joins;20 reused candidates and all exact source blobs,PASS
+Independent20/120 calibration,Executable anchored fit plus complete frozen request plan; no empirical responses,PENDING ACQUISITION AUTHORIZATION
+Neutral controls and decline,5 outcome/30 task neutral targets;90 task anchors; independent held-out link groups,IMPLEMENTED; EMPIRICALLY PENDING
+Measured low/high separation,10 contrasts retain unknown high range; no copied seed utilities,UNCONFIRMED; MAIN GATE BLOCKED
+Complete factorial and matched draws,92160 trials;3840 common-draw clusters;8304 identical-option trials retained,PASS
+Random revelation and label swap,Two assigned reveals per eligible category per six-rep cell;3 swaps;each category×swap once,PASS
+Realization display order,All six permutations per category/cell; not full crossing of three categories orders,PASS WITH STATED LIMIT
+VOI and choice regimes,Exact27-state integration; independent729-joint-state test; forced/optional implementation,PASS; OPTIONAL PRIMARY CALIBRATION PENDING
+No hidden leakage and reproducibility,92160 saved records replayed and renderer invariance checked,PASS
+Recovery,4800 acquisition cases +4800 final-choice cases;50 seeds×three signal regimes,COMPLETED; MIXED IDENTIFIABILITY
+Explorer,2560 actual manifest examples; filters and reveal flow tested with pure DOM;browser host unavailable,FUNCTIONAL CHECKS PASS; VISUAL QA PENDING
+Budget and authorization,153000 proposed calls including calibration/pilots;no new cap;zero paid calls,STOPPED AT OFFLINE CHECKPOINT
+Preserve Study1,123 manifest files +historical rating manifest unchanged;both original offline verifiers pass,PASS

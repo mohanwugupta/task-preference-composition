@@ -1,0 +1,7 @@
+{
+  "status": "pure_DOM_logic_checks_passed",
+  "examples": 2560,
+  "optional_random_flow": true,
+  "filter_and_reveal_checks": true,
+  "visual_browser_check": "unavailable_browser_access_host"
+}

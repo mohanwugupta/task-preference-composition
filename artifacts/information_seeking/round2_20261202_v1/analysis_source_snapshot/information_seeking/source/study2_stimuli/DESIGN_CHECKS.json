@@ -1,0 +1,30 @@
+{
+  "status": "structurally_verified_candidate_NOT_calibrated",
+  "counts": {
+    "archived_endpoints": 20,
+    "new_endpoints": 20,
+    "explicit_neutrals": 5,
+    "base_tasks": 6,
+    "menus": 640,
+    "presentation_cells": 15360,
+    "planned_trials": 92160,
+    "planned_primary_calls": 138240,
+    "A_new_targets": 20,
+    "B_new_targets": 120,
+    "A_neutral_controls": 5,
+    "B_neutral_controls": 30,
+    "complete_low_only_menus_with_secondary_B_VOI": 160
+  },
+  "gates": {
+    "structural_checks": "pass",
+    "source": "Exact selected source values transcribed from connector at pinned commit; coding agent must rejoin and verify full source files and exact frozen A-to-B mapping",
+    "nominal_stakes": "pending new independent utility measurements and uncertainty checks",
+    "semantic_review": "author review of endpoint families; not independent blind judgments",
+    "decline": "uncalibrated",
+    "neutral": "not validated",
+    "recovery": "not run",
+    "budget": "not estimated or authorized",
+    "live": "blocked",
+    "explorer_QA": "JavaScript syntax and minimal Node DOM interaction fixture pass; browser executable unavailable, visual QA not performed"
+  }
+}

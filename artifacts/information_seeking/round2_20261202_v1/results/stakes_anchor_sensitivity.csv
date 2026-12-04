@@ -1,0 +1,11 @@
+category,bundle,probability_positive_range_difference,difference_interval,scope
+U,1,1.0,"[2.142127704122511,3.7044783669856858]","Approximate modular archived-anchor sensitivity, not fully joint posterior"
+U,2,1.0,"[3.7551828552201565,5.7252473846141765]","Approximate modular archived-anchor sensitivity, not fully joint posterior"
+P,1,1.0,"[3.660605768296797,6.089826237928199]","Approximate modular archived-anchor sensitivity, not fully joint posterior"
+P,2,1.0,"[5.12057952119356,8.62840880615039]","Approximate modular archived-anchor sensitivity, not fully joint posterior"
+H,1,1.0,"[2.204463833019659,3.8991235315857633]","Approximate modular archived-anchor sensitivity, not fully joint posterior"
+H,2,1.0,"[3.5721886211428973,6.028255984712882]","Approximate modular archived-anchor sensitivity, not fully joint posterior"
+T,1,1.0,"[6.054354136715774,7.996941480327955]","Approximate modular archived-anchor sensitivity, not fully joint posterior"
+T,2,1.0,"[7.660548723732729,9.926263418214607]","Approximate modular archived-anchor sensitivity, not fully joint posterior"
+R,1,1.0,"[2.1298030618030905,3.6703400728549793]","Approximate modular archived-anchor sensitivity, not fully joint posterior"
+R,2,1.0,"[3.2013622721698196,4.701147725921932]","Approximate modular archived-anchor sensitivity, not fully joint posterior"

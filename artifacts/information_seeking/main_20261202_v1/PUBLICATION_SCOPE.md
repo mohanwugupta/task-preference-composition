@@ -1,0 +1,3 @@
+# Main Study 2 publication scope
+
+Main acquisition and frozen analysis are complete. Read RESEARCHER_HANDOFF.md. The package contains all640 menus,92160 trial outcomes,138239 response-level native answer/usage records, the pre-dispatch freeze,1680 information fits/predictions and208 final-choice scores. Full provider bodies, headers, original receipts and final ledger remain in the private archive referenced by RAW_AUDIT.json. Public offline replay needs no private native bodies or paid calls. No old Study1 or calibration artifact is replaced. RESEARCHER_HANDOFF_GENERATED.md preserves the automatic report before the explicit postcollection format/missingness qualification. Original acceptance criteria and researcher-authorized exceptions remain unchanged.

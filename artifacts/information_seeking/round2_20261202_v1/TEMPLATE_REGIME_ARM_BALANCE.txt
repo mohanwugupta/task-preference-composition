@@ -1,0 +1,30 @@
+92160 trials, columns: pair, consequence_bundle, activity_bundle, stakes, likelihood, category_order, regime, arm, assigned, swap
+
+Level counts
+  pair: HR=9216, HT=9216, PH=9216, PR=9216, PT=9216, TR=9216, UH=9216, UP=9216, UR=9216, UT=9216
+  consequence_bundle: 1=46080, 2=46080
+  activity_bundle: 1=46080, 2=46080
+  stakes: high-high=23040, high-low=23040, low-high=23040, low-low=23040
+  likelihood: frequent-frequent=23040, frequent-rare=23040, rare-frequent=23040, rare-rare=23040
+  category_order: 60 distinct values (not tabulated)
+  regime: forced=46080, optional=46080
+  arm: random=46080, self=46080
+  assigned: H=12288, P=12288, R=12288, T=12288, U=12288, activity=30720
+  swap: 0=46080, 1=46080
+
+Combinations of regime x arm x swap
+  forced / random / 0: 11520
+  forced / random / 1: 11520
+  forced / self / 0: 11520
+  forced / self / 1: 11520
+  optional / random / 0: 11520
+  optional / random / 1: 11520
+  optional / self / 0: 11520
+  optional / self / 1: 11520
+  -> BALANCED: every combination occurs equally often
+
+What differs between the levels of regime x arm (26 properties looked at)
+  nothing differs by more than chance in these trials
+  Based on 92160 trials. A line is listed when the shares differ by more than 5 points and by more
+  than chance allows over the whole list. With few trials small differences cannot show: generate
+  more sequences, pass all the files, and see whether a line stays.

@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/mg9965/Desktop/task-preferences/publication_full_consequence_v2/experiments/information_seeking/recovery.py", line 112, in <module>
+    p=argparse.ArgumentParser();p.add_argument('--output',required=True);p.add_argument('--seeds',type=int,default=50);a=p.parse_args();run(a.output,seeds=a.seeds)
+                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mg9965/Desktop/task-preferences/publication_full_consequence_v2/experiments/information_seeking/recovery.py", line 88, in run
+    fit=fit_conditional(X[train][:,:,cols],counts[train],alpha=1.)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mg9965/Desktop/task-preferences/publication_full_consequence_v2/experiments/information_seeking/models.py", line 21, in fit_conditional
+    if not result.success:raise RuntimeError(result.message)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: ABNORMAL: 
