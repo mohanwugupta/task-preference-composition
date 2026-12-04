@@ -1,0 +1,38 @@
+[
+  {
+    "alternative": "combined",
+    "baseline": "without_magnitude",
+    "conditional_source_plus_block_percentiles": [
+      -0.02068843333095549,
+      -0.013979223265142768
+    ],
+    "qualification": "Fixed fitted policy coefficients evaluated at coherent single utility/link draws,with linked-block resampling. This conditional estimator-distribution sensitivity differs from log loss of the marginalized32-draw prediction;not a replacement confidence interval or fitted-model posterior."
+  },
+  {
+    "alternative": "combined",
+    "baseline": "without_voi",
+    "conditional_source_plus_block_percentiles": [
+      -0.0010220351993107195,
+      0.0004558656489686978
+    ],
+    "qualification": "Fixed fitted policy coefficients evaluated at coherent single utility/link draws,with linked-block resampling. This conditional estimator-distribution sensitivity differs from log loss of the marginalized32-draw prediction;not a replacement confidence interval or fitted-model posterior."
+  },
+  {
+    "alternative": "category_behavior",
+    "baseline": "category_voi",
+    "conditional_source_plus_block_percentiles": [
+      0.007620961311947993,
+      0.012134243600512573
+    ],
+    "qualification": "Fixed fitted policy coefficients evaluated at coherent single utility/link draws,with linked-block resampling. This conditional estimator-distribution sensitivity differs from log loss of the marginalized32-draw prediction;not a replacement confidence interval or fitted-model posterior."
+  },
+  {
+    "alternative": "magnitude_likelihood",
+    "baseline": "category_magnitude_voi",
+    "conditional_source_plus_block_percentiles": [
+      -0.003993795637327438,
+      0.002358159885283334
+    ],
+    "qualification": "Fixed fitted policy coefficients evaluated at coherent single utility/link draws,with linked-block resampling. This conditional estimator-distribution sensitivity differs from log loss of the marginalized32-draw prediction;not a replacement confidence interval or fitted-model posterior."
+  }
+]

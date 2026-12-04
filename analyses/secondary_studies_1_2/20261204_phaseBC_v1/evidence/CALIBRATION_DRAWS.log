@@ -1,0 +1,18 @@
+SOURCE_BRIDGES_COMPLETE
+{"completed": 25, "total": 400, "seconds": 1.5103422499960288}
+{"completed": 50, "total": 400, "seconds": 2.41899716691114}
+{"completed": 75, "total": 400, "seconds": 3.3027151249116287}
+{"completed": 100, "total": 400, "seconds": 4.189173374907114}
+{"completed": 125, "total": 400, "seconds": 5.158222582889721}
+{"completed": 150, "total": 400, "seconds": 6.011988166952506}
+{"completed": 175, "total": 400, "seconds": 6.892848249990493}
+{"completed": 200, "total": 400, "seconds": 7.757584457984194}
+{"completed": 225, "total": 400, "seconds": 8.725686124991626}
+{"completed": 250, "total": 400, "seconds": 9.597933207987808}
+{"completed": 275, "total": 400, "seconds": 10.493831332889386}
+{"completed": 300, "total": 400, "seconds": 11.359166999929585}
+{"completed": 325, "total": 400, "seconds": 12.298148832982406}
+{"completed": 350, "total": 400, "seconds": 13.158483582898043}
+{"completed": 375, "total": 400, "seconds": 14.085566832916811}
+{"completed": 400, "total": 400, "seconds": 14.96560379199218}
+INDEPENDENT_CALIBRATION_DRAWS_COMPLETE

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "supplementary_scores_checked": 504,
+  "maximum_score_error": 0.0,
+  "all_bootstrap_parameter_records": 14000,
+  "all_converged": true,
+  "independent_bootstrap_objective_probes": 40,
+  "maximum_probed_objective_error": 3.637978807091713e-12,
+  "bootstrap_probes": "Combined model,all20pair/regime cases forrep0(original gradient)andrep99(accelerated gradient);not all14000objectives individually recomputed",
+  "planned_trials": 92160,
+  "valid_finals": 91731,
+  "forced_invalid": 428,
+  "forced_indifferent": 380,
+  "all_prediction_hashes_match": true,
+  "local_report_links_pass": true,
+  "new_API_calls": 0
+}

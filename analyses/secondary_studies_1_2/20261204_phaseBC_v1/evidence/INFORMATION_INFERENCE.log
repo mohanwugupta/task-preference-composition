@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261204_phaseBC_v1/information_inference.py", line 92, in <module>
+    run_refits() if '--refits' in sys.argv else run_conditional()
+                                                ^^^^^^^^^^^^^^^^^
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261204_phaseBC_v1/information_inference.py", line 56, in run_conditional
+    folder=HERE/f'information/primary_mixture/{regime}/fold{fi:02}/{m}';fit=read(folder/'FIT.json');idx=np.load(folder/'PREDICTIONS.npz')['row_indices'];x=X[:,idx][:,:,:,fit['columns']];xx=(x-fit['mean'])/fit['scale'];qbank[k,start:start+20,idx]=softmax(xx@np.array(fit['beta']),2)
+                                                                                                                                                                                                                          ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: shape mismatch: value array of shape (20,384,3) could not be broadcast to indexing result of shape (384,20,3)

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261204_phaseBC_v1/run_choices.py", line 96, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261204_phaseBC_v1/run_choices.py", line 86, in run
+    assert err<1e-9;errors[model]=err
+           ^^^^^^^^
+AssertionError

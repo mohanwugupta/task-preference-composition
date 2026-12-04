@@ -1,0 +1,35 @@
+[
+  {
+    "converged": true,
+    "fold": 0,
+    "held_group": "HR",
+    "logloss": 0.9595187143974662,
+    "model": "category",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "zero_neutral_point"
+  },
+  {
+    "converged": true,
+    "fold": 0,
+    "held_group": "HR",
+    "logloss": 0.8858333722970781,
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "zero_neutral_point"
+  },
+  {
+    "converged": true,
+    "fold": 0,
+    "held_group": "HR",
+    "logloss": 0.8727151881809943,
+    "model": "combined",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "zero_neutral_point"
+  }
+]

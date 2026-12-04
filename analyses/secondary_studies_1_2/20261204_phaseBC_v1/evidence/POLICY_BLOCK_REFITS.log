@@ -1,0 +1,5 @@
+{"refits": 5, "total": 100, "seconds": 158.73658604198135}
+{"refits": 10, "total": 100, "seconds": 233.92847816704307}
+{"refits": 15, "total": 100, "seconds": 311.137657333049}
+/Users/mg9965/.pyenv/versions/3.11.8/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

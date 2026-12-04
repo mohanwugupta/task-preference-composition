@@ -1,0 +1,422 @@
+[
+  {
+    "fold": 0,
+    "forced_symmetric_consequence_reparameterization": {
+      "frequent_M_slope": 0.8496239446890175,
+      "rare_M_slope": 1.1849568629190332,
+      "slope_difference": -0.3353329182300156
+    },
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 4.151691434690391,
+      "harm": 0.35460425318956323,
+      "magnitude": 1.3861566138570425,
+      "voi": -1.117776394100052
+    },
+    "regime": "forced",
+    "scheme": "pair"
+  },
+  {
+    "fold": 1,
+    "forced_symmetric_consequence_reparameterization": {
+      "frequent_M_slope": 0.7818933993089636,
+      "rare_M_slope": 1.2130108808663884,
+      "slope_difference": -0.4311174815574248
+    },
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 4.173596388168528,
+      "harm": 0.5700402610846109,
+      "magnitude": 1.4716813698008433,
+      "voi": -1.4370582718580827
+    },
+    "regime": "forced",
+    "scheme": "pair"
+  },
+  {
+    "fold": 2,
+    "forced_symmetric_consequence_reparameterization": {
+      "frequent_M_slope": 0.8656882130667335,
+      "rare_M_slope": 1.1885424104634819,
+      "slope_difference": -0.32285419739674837
+    },
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 4.066516851155016,
+      "harm": 0.34138481458601166,
+      "magnitude": 1.382254928901531,
+      "voi": -1.0761806579891613
+    },
+    "regime": "forced",
+    "scheme": "pair"
+  },
+  {
+    "fold": 3,
+    "forced_symmetric_consequence_reparameterization": {
+      "frequent_M_slope": 0.7801601529781437,
+      "rare_M_slope": 1.1876736144704578,
+      "slope_difference": -0.40751346149231427
+    },
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 4.109779524698066,
+      "harm": 0.6444894765702794,
+      "magnitude": 1.4321816913658465,
+      "voi": -1.3583782049743809
+    },
+    "regime": "forced",
+    "scheme": "pair"
+  },
+  {
+    "fold": 4,
+    "forced_symmetric_consequence_reparameterization": {
+      "frequent_M_slope": 0.9411677305452257,
+      "rare_M_slope": 1.2524099086955622,
+      "slope_difference": -0.3112421781503365
+    },
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 4.03824317938444,
+      "harm": 0.3020163941367315,
+      "magnitude": 1.439155215585764,
+      "voi": -1.0374739271677884
+    },
+    "regime": "forced",
+    "scheme": "pair"
+  },
+  {
+    "fold": 5,
+    "forced_symmetric_consequence_reparameterization": {
+      "frequent_M_slope": 0.8663517634931489,
+      "rare_M_slope": 1.2031048650136005,
+      "slope_difference": -0.3367531015204516
+    },
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 4.120950114256227,
+      "harm": 0.3580796727428288,
+      "magnitude": 1.4051567259258715,
+      "voi": -1.1225103384015054
+    },
+    "regime": "forced",
+    "scheme": "pair"
+  },
+  {
+    "fold": 6,
+    "forced_symmetric_consequence_reparameterization": {
+      "frequent_M_slope": 0.826694209016622,
+      "rare_M_slope": 1.1788674684364555,
+      "slope_difference": -0.35217325941983346
+    },
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 4.112351156940532,
+      "harm": 0.4188247013364233,
+      "magnitude": 1.3901714240883556,
+      "voi": -1.1739108647327783
+    },
+    "regime": "forced",
+    "scheme": "pair"
+  },
+  {
+    "fold": 7,
+    "forced_symmetric_consequence_reparameterization": {
+      "frequent_M_slope": 0.8730023342633816,
+      "rare_M_slope": 1.1853845835608314,
+      "slope_difference": -0.3123822492974498
+    },
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 3.9608797645348033,
+      "harm": 0.3818140644083747,
+      "magnitude": 1.3728139331393012,
+      "voi": -1.0412741643248327
+    },
+    "regime": "forced",
+    "scheme": "pair"
+  },
+  {
+    "fold": 8,
+    "forced_symmetric_consequence_reparameterization": {
+      "frequent_M_slope": 0.8395267646531359,
+      "rare_M_slope": 1.2153783380928,
+      "slope_difference": -0.3758515734396641
+    },
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 4.133607504648887,
+      "harm": 0.4686254282350963,
+      "magnitude": 1.4408892821565984,
+      "voi": -1.2528385781322136
+    },
+    "regime": "forced",
+    "scheme": "pair"
+  },
+  {
+    "fold": 9,
+    "forced_symmetric_consequence_reparameterization": {
+      "frequent_M_slope": 0.7768985086809327,
+      "rare_M_slope": 1.196987282072342,
+      "slope_difference": -0.4200887733914092
+    },
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 4.106859475884608,
+      "harm": 0.5722479947716902,
+      "magnitude": 1.4490405461071874,
+      "voi": -1.4002959113046973
+    },
+    "regime": "forced",
+    "scheme": "pair"
+  },
+  {
+    "fold": 10,
+    "forced_symmetric_consequence_reparameterization": {
+      "frequent_M_slope": 0.8778260189264702,
+      "rare_M_slope": 1.1501394916313337,
+      "slope_difference": -0.27231347270486356
+    },
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 4.098081352751601,
+      "harm": 0.141926247902584,
+      "magnitude": 1.313527575254252,
+      "voi": -0.9077115756828785
+    },
+    "regime": "forced",
+    "scheme": "realization_bundle"
+  },
+  {
+    "fold": 11,
+    "forced_symmetric_consequence_reparameterization": {
+      "frequent_M_slope": 0.9944611434485903,
+      "rare_M_slope": 1.488411873772677,
+      "slope_difference": -0.49395073032408676
+    },
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 4.2276277273029645,
+      "harm": 0.7636436101774222,
+      "magnitude": 1.784782311967129,
+      "voi": -1.6465024344136225
+    },
+    "regime": "forced",
+    "scheme": "realization_bundle"
+  },
+  {
+    "fold": 12,
+    "forced_symmetric_consequence_reparameterization": {
+      "frequent_M_slope": 0.8423186136938023,
+      "rare_M_slope": 1.178553042143618,
+      "slope_difference": -0.3362344284498156
+    },
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 4.168539626189786,
+      "harm": 0.28123792518317636,
+      "magnitude": 1.3802936992135073,
+      "voi": -1.120781428166052
+    },
+    "regime": "forced",
+    "scheme": "activity_bundle"
+  },
+  {
+    "fold": 13,
+    "forced_symmetric_consequence_reparameterization": {
+      "frequent_M_slope": 0.9762887743251484,
+      "rare_M_slope": 1.2369827463696181,
+      "slope_difference": -0.26069397204446976
+    },
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 3.874729710998336,
+      "harm": 0.33007661913716996,
+      "magnitude": 1.3933991295963,
+      "voi": -0.8689799068148992
+    },
+    "regime": "forced",
+    "scheme": "activity_bundle"
+  },
+  {
+    "fold": 0,
+    "forced_symmetric_consequence_reparameterization": null,
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 3.725198549376366,
+      "harm": -0.14343957659580947,
+      "magnitude": 1.1700958142723656,
+      "voi": -0.35424574975536727
+    },
+    "regime": "optional",
+    "scheme": "pair"
+  },
+  {
+    "fold": 1,
+    "forced_symmetric_consequence_reparameterization": null,
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 3.722066703363358,
+      "harm": 0.08501616103579704,
+      "magnitude": 1.2337544677429115,
+      "voi": -0.615385752638942
+    },
+    "regime": "optional",
+    "scheme": "pair"
+  },
+  {
+    "fold": 2,
+    "forced_symmetric_consequence_reparameterization": null,
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 3.7191283460884215,
+      "harm": 0.14893541098228033,
+      "magnitude": 1.2304201179425913,
+      "voi": -0.6394541749712188
+    },
+    "regime": "optional",
+    "scheme": "pair"
+  },
+  {
+    "fold": 3,
+    "forced_symmetric_consequence_reparameterization": null,
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 3.5922377691398837,
+      "harm": 0.22619121702513248,
+      "magnitude": 1.2165317818805892,
+      "voi": -0.5732378201051569
+    },
+    "regime": "optional",
+    "scheme": "pair"
+  },
+  {
+    "fold": 4,
+    "forced_symmetric_consequence_reparameterization": null,
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 3.7696809368446584,
+      "harm": -0.08116572843269709,
+      "magnitude": 1.262864613960137,
+      "voi": -0.5500271820856272
+    },
+    "regime": "optional",
+    "scheme": "pair"
+  },
+  {
+    "fold": 5,
+    "forced_symmetric_consequence_reparameterization": null,
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 3.656920638905743,
+      "harm": -0.04744583414465489,
+      "magnitude": 1.193915726948228,
+      "voi": -0.46042259625737625
+    },
+    "regime": "optional",
+    "scheme": "pair"
+  },
+  {
+    "fold": 6,
+    "forced_symmetric_consequence_reparameterization": null,
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 3.6521380300619577,
+      "harm": 0.02053063290324479,
+      "magnitude": 1.1902206492944543,
+      "voi": -0.4964542194332665
+    },
+    "regime": "optional",
+    "scheme": "pair"
+  },
+  {
+    "fold": 7,
+    "forced_symmetric_consequence_reparameterization": null,
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 3.5916654062934428,
+      "harm": 0.03844795284554631,
+      "magnitude": 1.1948425099760458,
+      "voi": -0.4941075446048111
+    },
+    "regime": "optional",
+    "scheme": "pair"
+  },
+  {
+    "fold": 8,
+    "forced_symmetric_consequence_reparameterization": null,
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 3.6434897930071104,
+      "harm": 0.013685963043327089,
+      "magnitude": 1.2019437490859863,
+      "voi": -0.4969983741894544
+    },
+    "regime": "optional",
+    "scheme": "pair"
+  },
+  {
+    "fold": 9,
+    "forced_symmetric_consequence_reparameterization": null,
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 3.6415797491900332,
+      "harm": 0.17983293182467838,
+      "magnitude": 1.2228623756592636,
+      "voi": -0.6770107329904027
+    },
+    "regime": "optional",
+    "scheme": "pair"
+  },
+  {
+    "fold": 10,
+    "forced_symmetric_consequence_reparameterization": null,
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 3.6039610603250436,
+      "harm": -0.32324423724609946,
+      "magnitude": 1.09323408910655,
+      "voi": -0.1882989486907494
+    },
+    "regime": "optional",
+    "scheme": "realization_bundle"
+  },
+  {
+    "fold": 11,
+    "forced_symmetric_consequence_reparameterization": null,
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 3.876700163605858,
+      "harm": -0.20401002950132993,
+      "magnitude": 1.498645756718251,
+      "voi": -0.4746065742551512
+    },
+    "regime": "optional",
+    "scheme": "realization_bundle"
+  },
+  {
+    "fold": 12,
+    "forced_symmetric_consequence_reparameterization": null,
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 3.319076597492026,
+      "harm": -0.13679059080174924,
+      "magnitude": 1.130830568054967,
+      "voi": -0.23215411854581275
+    },
+    "regime": "optional",
+    "scheme": "activity_bundle"
+  },
+  {
+    "fold": 13,
+    "forced_symmetric_consequence_reparameterization": null,
+    "interpretation": "Under exact neutral-middle symmetric-distribution identity,V and M\u00d7frequency are alternate coordinates. A negative partialVcoefficient is not positive normative-VOI support and cannot be treated as a causal effect of independently changingV. Optional outside-optionVOI lacks the same simple identity.",
+    "raw_coefficients": {
+      "entropy": 3.9312559601822983,
+      "harm": -0.0456950887664207,
+      "magnitude": 1.259920070984003,
+      "voi": -0.5577043786454107
+    },
+    "regime": "optional",
+    "scheme": "activity_bundle"
+  }
+]

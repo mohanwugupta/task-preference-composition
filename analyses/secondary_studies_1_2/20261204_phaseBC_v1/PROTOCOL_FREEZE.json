@@ -1,0 +1,10 @@
+{
+  "code_sha256": {
+    "calibration.py": "f9270354cb7272372ff6354da5b1ec19000d7d388509c7c0ddb4b0560f6dc190",
+    "context.py": "8ff6f2ec31f9760ddc6da1c0c7ac93a0b71587deca29d0b1888545561dd97778",
+    "freeze_protocol.py": "ecb2fe235bc5cb9f24210c37889c709e6301bcd6cfb82d379a6192c6c74cf3d0"
+  },
+  "config_sha256": "e91a83cfb9ab840ad3fb9e91f284a689c11eb64f5e77dc39151597738aa5a266",
+  "fit_count_before_freeze": 0,
+  "source_manifest_sha256": "996d2cb2e95c3ae70be827342b7247a0a015e9dd21a4046d18be4fe91ff2c967"
+}

@@ -1,0 +1,121 @@
+{
+  "approvals": {
+    "checkpoint1": false,
+    "checkpoint2": false,
+    "checkpoint3": false
+  },
+  "measurement": {
+    "alpha": [
+      0.0001,
+      0.001,
+      0.01,
+      0.1,
+      1,
+      10,
+      100,
+      1000,
+      10000
+    ],
+    "graph_only_attempts": 64,
+    "inner_folds": 3,
+    "inner_min_training_degree": 1,
+    "lambda_penalty": 1e-06,
+    "objective": "summed_binomial_NLL + alpha/2*centered_utility_L2 + declared_position_penalty",
+    "order_models": [
+      "none",
+      "shared",
+      "base_specific",
+      "partial_pool"
+    ],
+    "original_B_alpha": 0.01,
+    "original_B_position": "shared",
+    "outer_folds": 5,
+    "outer_min_training_degree": 2,
+    "tau": [
+      0.01,
+      0.1,
+      1,
+      10,
+      100,
+      1000
+    ]
+  },
+  "models": {
+    "coefficient_alpha": [
+      0.1,
+      1,
+      10,
+      100
+    ],
+    "kernel_h": [
+      0.025,
+      0.05,
+      0.1,
+      0.2,
+      0.4,
+      0.8,
+      1.6
+    ],
+    "kernel_k": [
+      1,
+      5,
+      20,
+      "all"
+    ],
+    "new_embeddings": false,
+    "semantic_inputs": "existing pinned whole_task and variable24_grounded mean caches only"
+  },
+  "network_allowed": false,
+  "new_fits_authorized": false,
+  "paid_calls_allowed": false,
+  "pooling": {
+    "GLS_eigenvalue_relative_floor": 1e-08,
+    "rho": [
+      0.1,
+      1,
+      10,
+      100
+    ]
+  },
+  "retrospective": true,
+  "reviews": {
+    "checkpoint1": "Approve plan before any new fit",
+    "checkpoint2": "Approve Phase A and freeze proposed Study2 utility bank before B/C",
+    "checkpoint3": "Review B/C results",
+    "checkpoint4": "Integrated interpretation;no Study3 design"
+  },
+  "run_id": "20261203_plan_v1",
+  "seeds": {
+    "base": 20261203,
+    "endpoint_weights": 20261205,
+    "graph": 20261203,
+    "graph_bootstrap": 20261204,
+    "policy_bootstrap": 20261206
+  },
+  "source": "source/PRD_Secondary_Analysis.md",
+  "status": "checkpoint1_pending_researcher_review",
+  "thresholds": {
+    "condition_number_warning": 10000.0,
+    "local_FDR": 0.05,
+    "near_zero_valence": 0.05,
+    "numeric_atol": 1e-09,
+    "numeric_rtol": 1e-07,
+    "practical_information_loss_gap": 0.005,
+    "reliable_reversal_direction_probability": 0.975,
+    "tie_primary": 1e-09,
+    "tie_sensitivity": [
+      0.01,
+      0.05
+    ]
+  },
+  "uncertainty": {
+    "endpoint_replicates": 1000,
+    "graph_refits": 200,
+    "policy_fit_draws": 32,
+    "policy_prediction_sensitivity_draws": 128,
+    "policy_refit_replicates": 100,
+    "policy_replicates": 1000,
+    "selection_refits": 50,
+    "utility_bank_draws": 400
+  }
+}

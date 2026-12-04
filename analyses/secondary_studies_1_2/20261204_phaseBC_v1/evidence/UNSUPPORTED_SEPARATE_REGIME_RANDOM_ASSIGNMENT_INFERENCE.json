@@ -1,0 +1,18 @@
+{
+  "assignment_blocks": 7680,
+  "centered_two_sided_randomization_p": 0.000999000999000999,
+  "draws": 1000,
+  "invalid_policy": "Invalid/missing response remains neither observed A nor B;this is an observed response-indicator endpoint,not an imputed A/B choice. Valid-choice conditional association is separate descriptive.",
+  "legal_assignments_each": 36,
+  "null_percentiles": [
+    0.22185200457968862,
+    0.24417802981157102
+  ],
+  "observed": 0.6910094701105055,
+  "pretreatment_modifier": "All possible category-specific conditional utility differences calculated from pretreatment hidden draws;recomputed under reassignment,not held as observed post-treatment mediator",
+  "random_trials": 46080,
+  "scope": "Assignment dependence under legal randomization;does not identify utility as a psychological cause. Self/random arm history differs;no agency effect identified. Point-bank modifier conditional on independent calibration uncertainty",
+  "self_arm_not_used": true,
+  "sharp_null_mean": 0.2330473068016205,
+  "statistic": "Mean (indicator valid A \u2212 indicator valid B) \u00d7 independently estimated pretreatment utility-difference modifier for assigned revelation category"
+}

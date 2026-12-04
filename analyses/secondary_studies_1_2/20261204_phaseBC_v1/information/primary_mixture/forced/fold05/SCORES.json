@@ -1,0 +1,167 @@
+[
+  {
+    "converged": true,
+    "fold": 5,
+    "held_group": "TR",
+    "logloss": 1.0636125987348373,
+    "model": "category",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 5,
+    "held_group": "TR",
+    "logloss": 1.0019751591817618,
+    "model": "category_magnitude",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 5,
+    "held_group": "TR",
+    "logloss": 1.0021581172046377,
+    "model": "category_range",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 5,
+    "held_group": "TR",
+    "logloss": 0.9932351700634732,
+    "model": "category_entropy",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 5,
+    "held_group": "TR",
+    "logloss": 0.9879165179162067,
+    "model": "category_variance",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 5,
+    "held_group": "TR",
+    "logloss": 0.9815747263940744,
+    "model": "category_harm",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 5,
+    "held_group": "TR",
+    "logloss": 0.9573632710086378,
+    "model": "category_voi",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 5,
+    "held_group": "TR",
+    "logloss": 0.9710298619713834,
+    "model": "category_uncertainty_harm",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 5,
+    "held_group": "TR",
+    "logloss": 0.9543156587622492,
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 5,
+    "held_group": "TR",
+    "logloss": 0.9227580897825806,
+    "model": "combined",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 5,
+    "held_group": "TR",
+    "logloss": 0.9738822781316581,
+    "model": "category_behavior",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 5,
+    "held_group": "TR",
+    "logloss": 0.97030422901195,
+    "model": "category_magnitude_behavior",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 5,
+    "held_group": "TR",
+    "logloss": 0.9534451347760151,
+    "model": "without_magnitude",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 5,
+    "held_group": "TR",
+    "logloss": 0.9253381748051367,
+    "model": "without_voi",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 5,
+    "held_group": "TR",
+    "logloss": 0.9522062891152865,
+    "model": "magnitude_likelihood",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  }
+]

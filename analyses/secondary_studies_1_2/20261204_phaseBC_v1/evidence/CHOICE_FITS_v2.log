@@ -1,0 +1,28 @@
+{"folds": 4, "total": 56, "seconds": 5.466683250037022}
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/Users/mg9965/.pyenv/versions/3.11.8/lib/python3.11/concurrent/futures/process.py", line 261, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261204_phaseBC_v1/run_choices.py", line 75, in one
+    opt=minimize(tieobj,[.5,.5],bounds=[(0,1),(0,1)],method='L-BFGS-B',options={'ftol':1e-12,'gtol':1e-8});assert opt.success;fitparams['tie_sensitive']=dict(t=float(opt.x[0]),default_A=float(opt.x[1]),objective=float(opt.fun),scope='Requires numerical-rank/identifiability diagnosis;two parameters may not be separately identified');evaluate('tie_sensitive',base,position=beta,tie=opt.x)
+                                                                                                           ^^^^^^^^^^^^^^^^^^
+AssertionError
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261204_phaseBC_v1/run_choices.py", line 96, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261204_phaseBC_v1/run_choices.py", line 93, in run
+    results.extend(f.result());save(HERE/'results/CHOICE_FOLD_SCORES.json',results)
+                   ^^^^^^^^^^
+  File "/Users/mg9965/.pyenv/versions/3.11.8/lib/python3.11/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/mg9965/.pyenv/versions/3.11.8/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+AssertionError

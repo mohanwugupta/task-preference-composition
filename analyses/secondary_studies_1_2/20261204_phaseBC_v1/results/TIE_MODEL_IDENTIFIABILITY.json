@@ -1,0 +1,842 @@
+[
+  {
+    "arm": "random",
+    "condition": 3547.1445075797515,
+    "default_A": 1.0,
+    "fold": 0,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      65.36804026248711,
+      0.01842835557525349
+    ],
+    "t": 0.9263657123462171
+  },
+  {
+    "arm": "random",
+    "condition": 3464.421905480021,
+    "default_A": 1.0,
+    "fold": 1,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      65.63598769739968,
+      0.018945725863693655
+    ],
+    "t": 0.9331012236538921
+  },
+  {
+    "arm": "random",
+    "condition": 3442.0519267146933,
+    "default_A": 1.0,
+    "fold": 2,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      65.83738697452982,
+      0.019127365994553454
+    ],
+    "t": 0.9315404339944202
+  },
+  {
+    "arm": "random",
+    "condition": 3499.7741817820315,
+    "default_A": 1.0,
+    "fold": 3,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      65.60332431619966,
+      0.018745016366397516
+    ],
+    "t": 0.9329603296098778
+  },
+  {
+    "arm": "random",
+    "condition": 3448.8630790710044,
+    "default_A": 1.0,
+    "fold": 4,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      65.51348432966584,
+      0.018995675626332125
+    ],
+    "t": 0.9309674887788335
+  },
+  {
+    "arm": "random",
+    "condition": 3620.934045422894,
+    "default_A": 1.0,
+    "fold": 5,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      65.5562954313438,
+      0.018104802409812295
+    ],
+    "t": 0.930797304412933
+  },
+  {
+    "arm": "random",
+    "condition": 3497.802084447204,
+    "default_A": 1.0,
+    "fold": 6,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      65.46138087064517,
+      0.01871500424844385
+    ],
+    "t": 0.927917781760336
+  },
+  {
+    "arm": "random",
+    "condition": 3426.3943991860506,
+    "default_A": 1.0,
+    "fold": 7,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      65.70345375223773,
+      0.01917568326864116
+    ],
+    "t": 0.9345750760297776
+  },
+  {
+    "arm": "random",
+    "condition": 3536.225734001898,
+    "default_A": 1.0,
+    "fold": 8,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      65.1568617948951,
+      0.01842553804424639
+    ],
+    "t": 0.9262364899573635
+  },
+  {
+    "arm": "random",
+    "condition": 3500.6002729251736,
+    "default_A": 1.0,
+    "fold": 9,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      65.67913582464179,
+      0.01876224952978106
+    ],
+    "t": 0.9310569021974415
+  },
+  {
+    "arm": "random",
+    "condition": 3513.291995014075,
+    "default_A": 1.0,
+    "fold": 10,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      49.077853495527975,
+      0.013969192872433412
+    ],
+    "t": 0.9281326805162217
+  },
+  {
+    "arm": "random",
+    "condition": 3506.5061489600903,
+    "default_A": 1.0,
+    "fold": 11,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      48.62089711788566,
+      0.013865909555671236
+    ],
+    "t": 0.9326516580168243
+  },
+  {
+    "arm": "random",
+    "condition": 3108.4869596958015,
+    "default_A": 1.0,
+    "fold": 12,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      49.53984804451026,
+      0.01593696505304248
+    ],
+    "t": 0.9241169340381166
+  },
+  {
+    "arm": "random",
+    "condition": 4065.5717817633436,
+    "default_A": 1.0,
+    "fold": 13,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      48.15946035644014,
+      0.011845679511173737
+    ],
+    "t": 0.9371991815948792
+  },
+  {
+    "arm": "self",
+    "condition": 3697.183492682122,
+    "default_A": 1.0,
+    "fold": 0,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      64.77677128797266,
+      0.017520572461763414
+    ],
+    "t": 0.9547510700185191
+  },
+  {
+    "arm": "self",
+    "condition": 3636.21127801613,
+    "default_A": 1.0,
+    "fold": 1,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      64.02853129047787,
+      0.017608583878935387
+    ],
+    "t": 0.9519133372647014
+  },
+  {
+    "arm": "self",
+    "condition": 3637.59173809218,
+    "default_A": 1.0,
+    "fold": 2,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      64.57433770068157,
+      0.01775194753838678
+    ],
+    "t": 0.9535047957967292
+  },
+  {
+    "arm": "self",
+    "condition": 3658.62143677125,
+    "default_A": 1.0,
+    "fold": 3,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      64.41363737455518,
+      0.01760598588505525
+    ],
+    "t": 0.954461184781528
+  },
+  {
+    "arm": "self",
+    "condition": 3620.9599204320366,
+    "default_A": 1.0,
+    "fold": 4,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      64.17491395442765,
+      0.01772317710348216
+    ],
+    "t": 0.9542142034234543
+  },
+  {
+    "arm": "self",
+    "condition": 3782.4883595779943,
+    "default_A": 1.0,
+    "fold": 5,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      64.34196352261276,
+      0.01701048553386461
+    ],
+    "t": 0.9528853269210044
+  },
+  {
+    "arm": "self",
+    "condition": 3694.210108256131,
+    "default_A": 1.0,
+    "fold": 6,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      64.39508135453833,
+      0.01743135324399194
+    ],
+    "t": 0.9511973112420926
+  },
+  {
+    "arm": "self",
+    "condition": 3634.3442828612197,
+    "default_A": 1.0,
+    "fold": 7,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      64.31998251634305,
+      0.01769782318633437
+    ],
+    "t": 0.9546629931229516
+  },
+  {
+    "arm": "self",
+    "condition": 3689.4396129247866,
+    "default_A": 1.0,
+    "fold": 8,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      63.64912850019261,
+      0.017251706269217144
+    ],
+    "t": 0.9468992538970853
+  },
+  {
+    "arm": "self",
+    "condition": 3681.3546636187016,
+    "default_A": 1.0,
+    "fold": 9,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      63.71334817308863,
+      0.017307038847069307
+    ],
+    "t": 0.9475411604461567
+  },
+  {
+    "arm": "self",
+    "condition": 3677.1454370584675,
+    "default_A": 1.0,
+    "fold": 10,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      47.89325323670082,
+      0.01302457410414885
+    ],
+    "t": 0.9523723658290943
+  },
+  {
+    "arm": "self",
+    "condition": 3681.264296717257,
+    "default_A": 1.0,
+    "fold": 11,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      47.86907266032903,
+      0.01300343273451351
+    ],
+    "t": 0.95203847184752
+  },
+  {
+    "arm": "self",
+    "condition": 3450.496077938519,
+    "default_A": 0.9909057928326199,
+    "fold": 12,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      51.1152702746103,
+      0.01481389026969967
+    ],
+    "t": 1.0
+  },
+  {
+    "arm": "self",
+    "condition": 4318.733700038529,
+    "default_A": 1.0,
+    "fold": 13,
+    "rank": 2,
+    "regime": "forced",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": true,
+    "singular_values": [
+      47.305167022087836,
+      0.010953480882987948
+    ],
+    "t": 0.9599051857874269
+  },
+  {
+    "arm": "random",
+    "condition": null,
+    "default_A": 0.7193575532407727,
+    "fold": 0,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      29.131679536101174,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "random",
+    "condition": null,
+    "default_A": 0.7163945678430808,
+    "fold": 1,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      29.16775315116016,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "random",
+    "condition": null,
+    "default_A": 0.7179420188914882,
+    "fold": 2,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      29.222941521515082,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "random",
+    "condition": null,
+    "default_A": 0.7184553638110351,
+    "fold": 3,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      28.802456408700642,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "random",
+    "condition": null,
+    "default_A": 0.7160997592226032,
+    "fold": 4,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      29.170954595567732,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "random",
+    "condition": null,
+    "default_A": 0.7191935066874784,
+    "fold": 5,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      29.313137758227715,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "random",
+    "condition": null,
+    "default_A": 0.722068584626522,
+    "fold": 6,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      29.357605791974205,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "random",
+    "condition": null,
+    "default_A": 0.7185746017632804,
+    "fold": 7,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      28.76582651849393,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "random",
+    "condition": null,
+    "default_A": 0.7178670344287821,
+    "fold": 8,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      29.03670819582006,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "random",
+    "condition": null,
+    "default_A": 0.7167520818596741,
+    "fold": 9,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      29.471960171184172,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "random",
+    "condition": null,
+    "default_A": 0.7196886439495129,
+    "fold": 10,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      22.4738876926032,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "random",
+    "condition": null,
+    "default_A": 0.7169496571481438,
+    "fold": 11,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      20.9872042569302,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "random",
+    "condition": null,
+    "default_A": 0.7360837735654411,
+    "fold": 12,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      21.89137662990214,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "random",
+    "condition": null,
+    "default_A": 0.6985183563108236,
+    "fold": 13,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      21.49532556976591,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "self",
+    "condition": null,
+    "default_A": 0.5767600867896874,
+    "fold": 0,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      33.19996960834134,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "self",
+    "condition": null,
+    "default_A": 0.5762649717321126,
+    "fold": 1,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      33.11024065755279,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "self",
+    "condition": null,
+    "default_A": 0.5760591585888413,
+    "fold": 2,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      33.13984415155015,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "self",
+    "condition": null,
+    "default_A": 0.5752980118914424,
+    "fold": 3,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      32.89892072276616,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "self",
+    "condition": null,
+    "default_A": 0.5760297598832972,
+    "fold": 4,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      32.899675530440334,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "self",
+    "condition": null,
+    "default_A": 0.5748185731828971,
+    "fold": 5,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      33.15724796100864,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "self",
+    "condition": null,
+    "default_A": 0.5778399341069317,
+    "fold": 6,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      33.628698173283134,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "self",
+    "condition": null,
+    "default_A": 0.574627725845925,
+    "fold": 7,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      32.93005655044731,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "self",
+    "condition": null,
+    "default_A": 0.5730568935007361,
+    "fold": 8,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      33.13590079185921,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "self",
+    "condition": null,
+    "default_A": 0.5769796889028538,
+    "fold": 9,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      33.28150643512471,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "self",
+    "condition": null,
+    "default_A": 0.5720466793712443,
+    "fold": 10,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      24.907916641699128,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "self",
+    "condition": null,
+    "default_A": 0.5793935357908645,
+    "fold": 11,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      24.480601851892107,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "self",
+    "condition": null,
+    "default_A": 0.5893399350006604,
+    "fold": 12,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      25.670467325773558,
+      0.0
+    ],
+    "t": 0.0
+  },
+  {
+    "arm": "self",
+    "condition": null,
+    "default_A": 0.5623146642264268,
+    "fold": 13,
+    "rank": 1,
+    "regime": "optional",
+    "scope": "Local prediction-Jacobian rank under frozen calibration;not external mechanism identification",
+    "separate_parameters_identified": false,
+    "singular_values": [
+      23.743408231462467,
+      0.0
+    ],
+    "t": 0.0
+  }
+]

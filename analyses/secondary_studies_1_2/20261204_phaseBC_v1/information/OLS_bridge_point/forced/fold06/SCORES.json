@@ -1,0 +1,35 @@
+[
+  {
+    "converged": true,
+    "fold": 6,
+    "held_group": "UH",
+    "logloss": 1.027808766082567,
+    "model": "category",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "converged": true,
+    "fold": 6,
+    "held_group": "UH",
+    "logloss": 0.9312961665924578,
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "converged": true,
+    "fold": 6,
+    "held_group": "UH",
+    "logloss": 0.9225712632271493,
+    "model": "combined",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "OLS_bridge_point"
+  }
+]

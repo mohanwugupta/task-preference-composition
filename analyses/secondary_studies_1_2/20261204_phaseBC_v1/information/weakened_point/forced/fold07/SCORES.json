@@ -1,0 +1,35 @@
+[
+  {
+    "converged": true,
+    "fold": 7,
+    "held_group": "UP",
+    "logloss": 1.05705467139066,
+    "model": "category",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "weakened_point"
+  },
+  {
+    "converged": true,
+    "fold": 7,
+    "held_group": "UP",
+    "logloss": 0.9452777350586317,
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "weakened_point"
+  },
+  {
+    "converged": true,
+    "fold": 7,
+    "held_group": "UP",
+    "logloss": 0.9246148803111242,
+    "model": "combined",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "weakened_point"
+  }
+]

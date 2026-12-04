@@ -1,0 +1,578 @@
+[
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "independently_revised_EU",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "self",
+    "baseline": "original_frozen_EU",
+    "linked_block_percentiles": [
+      0.007900532078548957,
+      0.009242655297865703
+    ],
+    "loss_difference": 0.008564440534019946,
+    "n": 22625,
+    "planned": 23040,
+    "regime": "forced",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "zero_position_EU",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "self",
+    "baseline": "independently_revised_EU",
+    "linked_block_percentiles": [
+      -0.029968175923536417,
+      -0.028848051430891804
+    ],
+    "loss_difference": -0.029384902196196827,
+    "n": 22625,
+    "planned": 23040,
+    "regime": "forced",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "EU_train_position",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "self",
+    "baseline": "independently_revised_EU",
+    "linked_block_percentiles": [
+      -0.2567842765729057,
+      -0.2392111859392713
+    ],
+    "loss_difference": -0.2475297570878271,
+    "n": 22625,
+    "planned": 23040,
+    "regime": "forced",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 1.0,
+    "alternative": "revealed_only",
+    "approximate_centered_p": 1.0,
+    "arm": "self",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      -5.551115123125783e-17,
+      5.551115123125783e-17
+    ],
+    "loss_difference": 0.0,
+    "n": 22625,
+    "planned": 23040,
+    "regime": "forced",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 1.0,
+    "alternative": "worst_case",
+    "approximate_centered_p": 1.0,
+    "arm": "self",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      -5.551115123125783e-17,
+      5.551115123125783e-17
+    ],
+    "loss_difference": 0.0,
+    "n": 22625,
+    "planned": 23040,
+    "regime": "forced",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 1.0,
+    "alternative": "probability_weighting",
+    "approximate_centered_p": 1.0,
+    "arm": "self",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      -5.551115123125783e-17,
+      5.551115123125783e-17
+    ],
+    "loss_difference": 0.0,
+    "n": 22625,
+    "planned": 23040,
+    "regime": "forced",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "revelation_overweighting",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "self",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      -0.11182587569506472,
+      -0.10253132847840674
+    ],
+    "loss_difference": -0.10721579318326754,
+    "n": 22625,
+    "planned": 23040,
+    "regime": "forced",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "reference_dependent",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "self",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      -0.07108882621623835,
+      -0.06311737426188771
+    ],
+    "loss_difference": -0.06713169430120774,
+    "n": 22625,
+    "planned": 23040,
+    "regime": "forced",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "tie_sensitive",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "self",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      -0.06543498336854955,
+      -0.059367582266831295
+    ],
+    "loss_difference": -0.06260777208630333,
+    "n": 22625,
+    "planned": 23040,
+    "regime": "forced",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "independently_revised_EU",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "random",
+    "baseline": "original_frozen_EU",
+    "linked_block_percentiles": [
+      0.002566436998560459,
+      0.003855738201859385
+    ],
+    "loss_difference": 0.003210500431132135,
+    "n": 23026,
+    "planned": 23040,
+    "regime": "forced",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "zero_position_EU",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "random",
+    "baseline": "independently_revised_EU",
+    "linked_block_percentiles": [
+      -0.031817804613302525,
+      -0.030824866311109315
+    ],
+    "loss_difference": -0.03131337332307649,
+    "n": 23026,
+    "planned": 23040,
+    "regime": "forced",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "EU_train_position",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "random",
+    "baseline": "independently_revised_EU",
+    "linked_block_percentiles": [
+      -0.2742612483177213,
+      -0.25790628717893826
+    ],
+    "loss_difference": -0.26613256823094833,
+    "n": 23026,
+    "planned": 23040,
+    "regime": "forced",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 1.0,
+    "alternative": "revealed_only",
+    "approximate_centered_p": 1.0,
+    "arm": "random",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      -5.551115123125783e-17,
+      5.551115123125783e-17
+    ],
+    "loss_difference": 0.0,
+    "n": 23026,
+    "planned": 23040,
+    "regime": "forced",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 1.0,
+    "alternative": "worst_case",
+    "approximate_centered_p": 1.0,
+    "arm": "random",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      -5.551115123125783e-17,
+      5.551115123125783e-17
+    ],
+    "loss_difference": 0.0,
+    "n": 23026,
+    "planned": 23040,
+    "regime": "forced",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 1.0,
+    "alternative": "probability_weighting",
+    "approximate_centered_p": 1.0,
+    "arm": "random",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      -5.551115123125783e-17,
+      5.551115123125783e-17
+    ],
+    "loss_difference": 0.0,
+    "n": 23026,
+    "planned": 23040,
+    "regime": "forced",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "revelation_overweighting",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "random",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      -0.07752132262356987,
+      -0.06778328215434141
+    ],
+    "loss_difference": -0.07299569922143812,
+    "n": 23026,
+    "planned": 23040,
+    "regime": "forced",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "reference_dependent",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "random",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      -0.05032893603906142,
+      -0.040474476485942254
+    ],
+    "loss_difference": -0.04554972386228323,
+    "n": 23026,
+    "planned": 23040,
+    "regime": "forced",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "tie_sensitive",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "random",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      -0.062112462582576605,
+      -0.05645268176606522
+    ],
+    "loss_difference": -0.05931264950630866,
+    "n": 23026,
+    "planned": 23040,
+    "regime": "forced",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.5174825174825175,
+    "alternative": "independently_revised_EU",
+    "approximate_centered_p": 0.25874125874125875,
+    "arm": "self",
+    "baseline": "original_frozen_EU",
+    "linked_block_percentiles": [
+      -0.0012041152818516698,
+      0.004598288821440688
+    ],
+    "loss_difference": 0.0017533937038181069,
+    "n": 23040,
+    "planned": 23040,
+    "regime": "optional",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "zero_position_EU",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "self",
+    "baseline": "independently_revised_EU",
+    "linked_block_percentiles": [
+      0.0874344479527769,
+      0.09326677427188132
+    ],
+    "loss_difference": 0.09029087581874706,
+    "n": 23040,
+    "planned": 23040,
+    "regime": "optional",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "EU_train_position",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "self",
+    "baseline": "independently_revised_EU",
+    "linked_block_percentiles": [
+      -0.12507089283274986,
+      -0.10716395999161105
+    ],
+    "loss_difference": -0.1159873519421859,
+    "n": 23040,
+    "planned": 23040,
+    "regime": "optional",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "revealed_only",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "self",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      0.007198086856112743,
+      0.009743286183079658
+    ],
+    "loss_difference": 0.008473538366508215,
+    "n": 23040,
+    "planned": 23040,
+    "regime": "optional",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "worst_case",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "self",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      -0.044327203913708924,
+      -0.03546619720757721
+    ],
+    "loss_difference": -0.03972046546627106,
+    "n": 23040,
+    "planned": 23040,
+    "regime": "optional",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "probability_weighting",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "self",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      -0.003242685361321046,
+      -0.0016470773440034699
+    ],
+    "loss_difference": -0.0023872935861365407,
+    "n": 23040,
+    "planned": 23040,
+    "regime": "optional",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "revelation_overweighting",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "self",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      -0.0740415471577811,
+      -0.055399763327782243
+    ],
+    "loss_difference": -0.06490462685289466,
+    "n": 23040,
+    "planned": 23040,
+    "regime": "optional",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "reference_dependent",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "self",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      -0.06879826022783421,
+      -0.059972468182847086
+    ],
+    "loss_difference": -0.06421215536023261,
+    "n": 23040,
+    "planned": 23040,
+    "regime": "optional",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 1.0,
+    "alternative": "tie_sensitive",
+    "approximate_centered_p": 1.0,
+    "arm": "self",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      0.0,
+      0.0
+    ],
+    "loss_difference": 0.0,
+    "n": 23040,
+    "planned": 23040,
+    "regime": "optional",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "independently_revised_EU",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "random",
+    "baseline": "original_frozen_EU",
+    "linked_block_percentiles": [
+      0.004243787851804315,
+      0.007494769882537555
+    ],
+    "loss_difference": 0.005924110279831307,
+    "n": 23040,
+    "planned": 23040,
+    "regime": "optional",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "zero_position_EU",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "random",
+    "baseline": "independently_revised_EU",
+    "linked_block_percentiles": [
+      0.025580739629441455,
+      0.03102721722048406
+    ],
+    "loss_difference": 0.02826163812213056,
+    "n": 23040,
+    "planned": 23040,
+    "regime": "optional",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "EU_train_position",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "random",
+    "baseline": "independently_revised_EU",
+    "linked_block_percentiles": [
+      -0.004632521134151529,
+      -0.001461950921616756
+    ],
+    "loss_difference": -0.0030110066913588973,
+    "n": 23040,
+    "planned": 23040,
+    "regime": "optional",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "revealed_only",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "random",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      0.005686096721798301,
+      0.008667222414365305
+    ],
+    "loss_difference": 0.007165632291346258,
+    "n": 23040,
+    "planned": 23040,
+    "regime": "optional",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "worst_case",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "random",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      -0.04061755785024637,
+      -0.03268195908896852
+    ],
+    "loss_difference": -0.03675012213472861,
+    "n": 23040,
+    "planned": 23040,
+    "regime": "optional",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "probability_weighting",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "random",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      -0.002280188992198223,
+      -0.0010100250018379832
+    ],
+    "loss_difference": -0.0016497752447066638,
+    "n": 23040,
+    "planned": 23040,
+    "regime": "optional",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "revelation_overweighting",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "random",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      -0.04901829607459085,
+      -0.03931016996946839
+    ],
+    "loss_difference": -0.04449327858633145,
+    "n": 23040,
+    "planned": 23040,
+    "regime": "optional",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 0.008991008991008992,
+    "alternative": "reference_dependent",
+    "approximate_centered_p": 0.000999000999000999,
+    "arm": "random",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      -0.05865901800022897,
+      -0.049884205116865324
+    ],
+    "loss_difference": -0.05439556435357029,
+    "n": 23040,
+    "planned": 23040,
+    "regime": "optional",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  },
+  {
+    "Holm_exploratory_family_p": 1.0,
+    "alternative": "tie_sensitive",
+    "approximate_centered_p": 1.0,
+    "arm": "random",
+    "baseline": "EU_train_position",
+    "linked_block_percentiles": [
+      0.0,
+      0.0
+    ],
+    "loss_difference": 0.0,
+    "n": 23040,
+    "planned": 23040,
+    "regime": "optional",
+    "scope": "Conditional on training fits/calibration mixture;all24trial histories/order/regime blocks paired. No heldout model retuning."
+  }
+]

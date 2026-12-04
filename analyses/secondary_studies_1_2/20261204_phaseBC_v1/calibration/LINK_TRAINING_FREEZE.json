@@ -1,0 +1,31 @@
+{
+  "links": {
+    "common": {
+      "common_sensitivity": true,
+      "decline": -0.8334458167578298,
+      "gauge": "Fixed source B task values; decline is estimated on that gauge",
+      "lambda_forced": 0.5100598720650514,
+      "lambda_optional": 0.5100598720650514,
+      "objective": 0.5333293138342692,
+      "position_forced": -0.0958707424387192,
+      "position_forced_score_slope": -0.0479353712193596,
+      "position_model": "Single centered linear physical-position trend per regime; richer terms require an identified amendment",
+      "position_optional": -0.214545368444716
+    },
+    "separate": {
+      "common_sensitivity": false,
+      "decline": -0.8437747028254682,
+      "gauge": "Fixed source B task values; decline is estimated on that gauge",
+      "lambda_forced": 0.5835610486168312,
+      "lambda_optional": 0.4901313024654427,
+      "objective": 0.5326325013056271,
+      "position_forced": -0.10521099222416395,
+      "position_forced_score_slope": -0.05260549611208198,
+      "position_model": "Single centered linear physical-position trend per regime; richer terms require an identified amendment",
+      "position_optional": -0.21058310887431347
+    }
+  },
+  "main_information_or_final_responses_used": false,
+  "source_anchor_bank_sha256": "0661158b84bc194af57e6d0a291fc861b14a29c0d2789ad2d375ce6c3bb3b082",
+  "training_counts_sha256": "5f08aa6365323ecd75c0fc5d835b405c5707736d9445adfbcad56805023467b9"
+}

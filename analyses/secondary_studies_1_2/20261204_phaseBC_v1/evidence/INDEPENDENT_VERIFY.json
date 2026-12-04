@@ -1,0 +1,18 @@
+{
+  "status": "PASS:offline scalar/objective/count replay;methodological limitations retained",
+  "all_previous_tracked_artifacts_unchanged": true,
+  "prediction_banks": 36,
+  "scalar_menu_cases": 23040,
+  "max_point_error": 4.263256414560601e-14,
+  "calibration_draw_fits": 800,
+  "max_calibration_objective_error": 9.094947017729282e-13,
+  "information_score_cases": 1344,
+  "choice_score_cases": 560,
+  "max_score_error": 0.0,
+  "tests": "..............                                                           [100%]\n14 passed in 0.65s",
+  "new_API_calls": 0,
+  "selection_input_separation": "Calibration input files contain only preexisting independent calibration observations;all main fits require independent prediction and model seals",
+  "historical_failed_gates_retained": true,
+  "source_unique_draws": 200,
+  "conditional_refit_draws": 400
+}

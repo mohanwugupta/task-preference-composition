@@ -1,0 +1,26 @@
+{
+  "link_heldout_rows": 180,
+  "link_train_rows": 720,
+  "main_responses_opened": false,
+  "new_API_calls": 0,
+  "original_receipts": 14760,
+  "scales": {
+    "A": {
+      "attempts": 1580,
+      "fixed": 73,
+      "nodes": 98,
+      "oriented_counts": 202,
+      "targets": 25,
+      "valid": 1580
+    },
+    "B": {
+      "attempts": 10136,
+      "fixed": 4164,
+      "nodes": 4314,
+      "oriented_counts": 1230,
+      "targets": 150,
+      "valid": 10132
+    }
+  },
+  "targeted_receipts": 6417
+}

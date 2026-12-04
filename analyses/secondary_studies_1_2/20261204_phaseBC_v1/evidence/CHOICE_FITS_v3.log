@@ -1,0 +1,15 @@
+{"folds": 4, "total": 56, "seconds": 2.411020791041665}
+{"folds": 8, "total": 56, "seconds": 2.416164124966599}
+{"folds": 12, "total": 56, "seconds": 2.4230140830622986}
+{"folds": 16, "total": 56, "seconds": 2.431001082994044}
+{"folds": 20, "total": 56, "seconds": 2.438355499994941}
+{"folds": 24, "total": 56, "seconds": 2.446846624952741}
+{"folds": 28, "total": 56, "seconds": 2.456836208002642}
+{"folds": 32, "total": 56, "seconds": 2.4680267079966143}
+{"folds": 36, "total": 56, "seconds": 2.4804336660308763}
+{"folds": 40, "total": 56, "seconds": 2.4940416660392657}
+{"folds": 44, "total": 56, "seconds": 2.5099130000453442}
+{"folds": 48, "total": 56, "seconds": 2.526519624982029}
+{"folds": 52, "total": 56, "seconds": 2.544218458002433}
+{"folds": 56, "total": 56, "seconds": 4.058890457963571}
+CHOICE_FITS_COMPLETE

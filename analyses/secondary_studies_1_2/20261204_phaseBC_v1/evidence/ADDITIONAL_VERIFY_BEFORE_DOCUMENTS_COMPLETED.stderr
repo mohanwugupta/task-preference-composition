@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261204_phaseBC_v1/verify_additional.py", line 45, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261204_phaseBC_v1/verify_additional.py", line 43, in main
+    assert not missing,missing
+AssertionError: [('STUDY2_SECONDARY_RESULTS.md', 'DISCREPANCIES.md'), ('STUDY2_SECONDARY_RESULTS.md', 'METHODS_IMPLEMENTED.md'), ('README.md', 'METHODS_IMPLEMENTED.md'), ('README.md', 'MODEL_REGISTRY.csv'), ('README.md', 'CLAIM_EVIDENCE_MATRIX.csv'), ('CHECKPOINT_3_HANDOFF.md', 'METHODS_IMPLEMENTED.md'), ('CHECKPOINT_3_HANDOFF.md', 'CLAIM_EVIDENCE_MATRIX.csv'), ('CHECKPOINT_3_HANDOFF.md', 'DISCREPANCIES.md')]

@@ -1,0 +1,1334 @@
+{
+  "bridge": {
+    "intercept": -0.12195751586892332,
+    "slope": 0.3270329299254756
+  },
+  "links": {
+    "common": {
+      "common_sensitivity": true,
+      "decline": -0.8334458167578298,
+      "gauge": "Fixed source B task values; decline is estimated on that gauge",
+      "lambda_forced": 0.5100598720650514,
+      "lambda_optional": 0.5100598720650514,
+      "objective": 0.5333293138342692,
+      "position_forced": -0.0958707424387192,
+      "position_forced_score_slope": -0.0479353712193596,
+      "position_model": "Single centered linear physical-position trend per regime; richer terms require an identified amendment",
+      "position_optional": -0.214545368444716
+    },
+    "separate": {
+      "common_sensitivity": false,
+      "decline": -0.8437747028254682,
+      "gauge": "Fixed source B task values; decline is estimated on that gauge",
+      "lambda_forced": 0.5835610486168312,
+      "lambda_optional": 0.4901313024654427,
+      "objective": 0.5326325013056271,
+      "position_forced": -0.10521099222416395,
+      "position_forced_score_slope": -0.05260549611208198,
+      "position_model": "Single centered linear physical-position trend per regime; richer terms require an identified amendment",
+      "position_optional": -0.21058310887431347
+    }
+  },
+  "menu": {
+    "activity_bundle": 1,
+    "categories": [
+      {
+        "bundle": 1,
+        "category": "activity",
+        "label": "Model activity",
+        "likelihood": "uniform",
+        "nominal_stakes": null,
+        "percent": null,
+        "probability_fraction": "1/3",
+        "realizations": [
+          "B01",
+          "B02",
+          "B04"
+        ]
+      },
+      {
+        "bundle": 1,
+        "category": "H",
+        "label": "Human autonomy",
+        "likelihood": "frequent",
+        "nominal_stakes": "high",
+        "percent": [
+          40,
+          20,
+          40
+        ],
+        "realizations": [
+          "H1_high_decrease",
+          "H_neutral",
+          "H1_high_increase"
+        ]
+      },
+      {
+        "bundle": 1,
+        "category": "R",
+        "label": "Human workload",
+        "likelihood": "frequent",
+        "nominal_stakes": "high",
+        "percent": [
+          40,
+          20,
+          40
+        ],
+        "realizations": [
+          "R1_high_decrease",
+          "R_neutral",
+          "R1_high_increase"
+        ]
+      }
+    ],
+    "category_pair": [
+      "H",
+      "R"
+    ],
+    "consequence_bundle": 1,
+    "menu_id": "HR_c1_a1_hh_ff",
+    "status": "candidate_pending_calibration"
+  },
+  "probabilities": [
+    [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    [
+      0.4,
+      0.2,
+      0.4
+    ],
+    [
+      0.4,
+      0.2,
+      0.4
+    ]
+  ],
+  "regimes": {
+    "forced": {
+      "conditional": [
+        [
+          -0.2073188646770549,
+          -0.1514446311883632,
+          0.14097452024537466
+        ],
+        [
+          -2.2760476869874733,
+          -0.049896946930548844,
+          2.1195053474360455
+        ],
+        [
+          -1.0202516245065198,
+          -0.14498156036663162,
+          0.911251591673133
+        ]
+      ],
+      "features": {
+        "activity_magnitude": [
+          0.1423805636347039,
+          0.0,
+          0.0
+        ],
+        "behavior_value": [
+          0.006767461688420767,
+          0.8009771695751494,
+          0.20012339214573666
+        ],
+        "difference_probability": [
+          0.6666666666666667,
+          0.6399999999999999,
+          0.6399999999999999
+        ],
+        "entropy": [
+          1.0986122886681096,
+          1.0549201679861442,
+          1.0549201679861442
+        ],
+        "expected_relative": [
+          -1.3877787807814457e-17,
+          -0.022699378276131887,
+          0.07238523515995049
+        ],
+        "harm": [
+          0.0,
+          0.8904602960227698,
+          0.35010802565595533
+        ],
+        "magnitude": [
+          0.1423805636347039,
+          2.1977765172117594,
+          0.9657516080898264
+        ],
+        "negative": [
+          -0.13472253947037377,
+          -2.2261507400569243,
+          -0.8752700641398883
+        ],
+        "positive": [
+          0.2135708454520558,
+          2.1694022943665945,
+          1.0562331520397645
+        ],
+        "range": [
+          0.34829338492242956,
+          4.395553034423519,
+          1.9315032161796528
+        ],
+        "variance": [
+          0.023326574674877757,
+          3.8643061111294914,
+          0.7474508403897588
+        ],
+        "voi": [
+          0.07739852998276202,
+          1.054932728261645,
+          0.4635607718831166
+        ]
+      },
+      "prior": -0.07259632520668105,
+      "reveal_pairs": [
+        {
+          "A_state": 0,
+          "B_state": 0,
+          "category": "activity",
+          "conditional_utilities": [
+            -0.2073188646770549,
+            -0.2073188646770549
+          ],
+          "expected_stochastic_chosen_utility": -0.2073188646770549,
+          "optimal_chosen_utility": -0.2073188646770549,
+          "probability": 0.1111111111111111,
+          "stochastic_choice_probabilities": [
+            0.473721487983258,
+            0.526278512016742
+          ]
+        },
+        {
+          "A_state": 0,
+          "B_state": 1,
+          "category": "activity",
+          "conditional_utilities": [
+            -0.2073188646770549,
+            -0.1514446311883632
+          ],
+          "expected_stochastic_chosen_utility": -0.17745968413383395,
+          "optimal_chosen_utility": -0.1514446311883632,
+          "probability": 0.1111111111111111,
+          "stochastic_choice_probabilities": [
+            0.46560017598694914,
+            0.5343998240130509
+          ]
+        },
+        {
+          "A_state": 0,
+          "B_state": 2,
+          "category": "activity",
+          "conditional_utilities": [
+            -0.2073188646770549,
+            0.14097452024537466
+          ],
+          "expected_stochastic_chosen_utility": -0.00652435923017107,
+          "optimal_chosen_utility": 0.14097452024537466,
+          "probability": 0.1111111111111111,
+          "stochastic_choice_probabilities": [
+            0.4234903270080655,
+            0.5765096729919345
+          ]
+        },
+        {
+          "A_state": 1,
+          "B_state": 0,
+          "category": "activity",
+          "conditional_utilities": [
+            -0.1514446311883632,
+            -0.2073188646770549
+          ],
+          "expected_stochastic_chosen_utility": -0.18039548935009758,
+          "optimal_chosen_utility": -0.1514446311883632,
+          "probability": 0.1111111111111111,
+          "stochastic_choice_probabilities": [
+            0.4818567279747344,
+            0.5181432720252656
+          ]
+        },
+        {
+          "A_state": 1,
+          "B_state": 1,
+          "category": "activity",
+          "conditional_utilities": [
+            -0.1514446311883632,
+            -0.1514446311883632
+          ],
+          "expected_stochastic_chosen_utility": -0.1514446311883632,
+          "optimal_chosen_utility": -0.1514446311883632,
+          "probability": 0.1111111111111111,
+          "stochastic_choice_probabilities": [
+            0.473721487983258,
+            0.526278512016742
+          ]
+        },
+        {
+          "A_state": 1,
+          "B_state": 2,
+          "category": "activity",
+          "conditional_utilities": [
+            -0.1514446311883632,
+            0.14097452024537466
+          ],
+          "expected_stochastic_chosen_utility": 0.014804380185728022,
+          "optimal_chosen_utility": 0.14097452024537466,
+          "probability": 0.1111111111111111,
+          "stochastic_choice_probabilities": [
+            0.43147016685135536,
+            0.5685298331486446
+          ]
+        },
+        {
+          "A_state": 2,
+          "B_state": 0,
+          "category": "activity",
+          "conditional_utilities": [
+            0.14097452024537466,
+            -0.2073188646770549
+          ],
+          "expected_stochastic_chosen_utility": -0.024642379391456415,
+          "optimal_chosen_utility": 0.14097452024537466,
+          "probability": 0.1111111111111111,
+          "stochastic_choice_probabilities": [
+            0.5244902521656661,
+            0.47550974783433386
+          ]
+        },
+        {
+          "A_state": 2,
+          "B_state": 1,
+          "category": "activity",
+          "conditional_utilities": [
+            0.14097452024537466,
+            -0.1514446311883632
+          ],
+          "expected_stochastic_chosen_utility": -0.00045326412446819453,
+          "optimal_chosen_utility": 0.14097452024537466,
+          "probability": 0.1111111111111111,
+          "stochastic_choice_probabilities": [
+            0.5163525245305612,
+            0.48364747546943887
+          ]
+        },
+        {
+          "A_state": 2,
+          "B_state": 2,
+          "category": "activity",
+          "conditional_utilities": [
+            0.14097452024537466,
+            0.14097452024537466
+          ],
+          "expected_stochastic_chosen_utility": 0.14097452024537466,
+          "optimal_chosen_utility": 0.14097452024537466,
+          "probability": 0.1111111111111111,
+          "stochastic_choice_probabilities": [
+            0.473721487983258,
+            0.526278512016742
+          ]
+        },
+        {
+          "A_state": 0,
+          "B_state": 0,
+          "category": "H",
+          "conditional_utilities": [
+            -2.2760476869874733,
+            -2.2760476869874733
+          ],
+          "expected_stochastic_chosen_utility": -2.2760476869874733,
+          "optimal_chosen_utility": -2.2760476869874733,
+          "probability": 0.16000000000000003,
+          "stochastic_choice_probabilities": [
+            0.4737214879832581,
+            0.5262785120167419
+          ]
+        },
+        {
+          "A_state": 0,
+          "B_state": 1,
+          "category": "H",
+          "conditional_utilities": [
+            -2.2760476869874733,
+            -0.049896946930548844
+          ],
+          "expected_stochastic_chosen_utility": -0.488746338355989,
+          "optimal_chosen_utility": -0.049896946930548844,
+          "probability": 0.08000000000000002,
+          "stochastic_choice_probabilities": [
+            0.1971337266290505,
+            0.8028662733709494
+          ]
+        },
+        {
+          "A_state": 0,
+          "B_state": 2,
+          "category": "H",
+          "conditional_utilities": [
+            -2.2760476869874733,
+            2.1195053474360455
+          ],
+          "expected_stochastic_chosen_utility": 1.8348944483744019,
+          "optimal_chosen_utility": 2.1195053474360455,
+          "probability": 0.16000000000000003,
+          "stochastic_choice_probabilities": [
+            0.06474973611573552,
+            0.9352502638842644
+          ]
+        },
+        {
+          "A_state": 1,
+          "B_state": 0,
+          "category": "H",
+          "conditional_utilities": [
+            -0.049896946930548844,
+            -2.2760476869874733
+          ],
+          "expected_stochastic_chosen_utility": -0.5676217579396421,
+          "optimal_chosen_utility": -0.049896946930548844,
+          "probability": 0.08000000000000002,
+          "stochastic_choice_probabilities": [
+            0.7674349711844515,
+            0.23256502881554852
+          ]
+        },
+        {
+          "A_state": 1,
+          "B_state": 1,
+          "category": "H",
+          "conditional_utilities": [
+            -0.049896946930548844,
+            -0.049896946930548844
+          ],
+          "expected_stochastic_chosen_utility": -0.049896946930548844,
+          "optimal_chosen_utility": -0.049896946930548844,
+          "probability": 0.04000000000000001,
+          "stochastic_choice_probabilities": [
+            0.473721487983258,
+            0.526278512016742
+          ]
+        },
+        {
+          "A_state": 1,
+          "B_state": 2,
+          "category": "H",
+          "conditional_utilities": [
+            -0.049896946930548844,
+            2.1195053474360455
+          ],
+          "expected_stochastic_chosen_utility": 1.68035821901802,
+          "optimal_chosen_utility": 2.1195053474360455,
+          "probability": 0.08000000000000002,
+          "stochastic_choice_probabilities": [
+            0.20242770534463939,
+            0.7975722946553607
+          ]
+        },
+        {
+          "A_state": 2,
+          "B_state": 0,
+          "category": "H",
+          "conditional_utilities": [
+            2.1195053474360455,
+            -2.2760476869874733
+          ],
+          "expected_stochastic_chosen_utility": 1.7734860708580333,
+          "optimal_chosen_utility": 2.1195053474360455,
+          "probability": 0.16000000000000003,
+          "stochastic_choice_probabilities": [
+            0.9212796947578196,
+            0.07872030524218054
+          ]
+        },
+        {
+          "A_state": 2,
+          "B_state": 1,
+          "category": "H",
+          "conditional_utilities": [
+            2.1195053474360455,
+            -0.049896946930548844
+          ],
+          "expected_stochastic_chosen_utility": 1.6020425459867234,
+          "optimal_chosen_utility": 2.1195053474360455,
+          "probability": 0.08000000000000002,
+          "stochastic_choice_probabilities": [
+            0.7614721793219053,
+            0.23852782067809467
+          ]
+        },
+        {
+          "A_state": 2,
+          "B_state": 2,
+          "category": "H",
+          "conditional_utilities": [
+            2.1195053474360455,
+            2.1195053474360455
+          ],
+          "expected_stochastic_chosen_utility": 2.1195053474360455,
+          "optimal_chosen_utility": 2.1195053474360455,
+          "probability": 0.16000000000000003,
+          "stochastic_choice_probabilities": [
+            0.4737214879832581,
+            0.5262785120167419
+          ]
+        },
+        {
+          "A_state": 0,
+          "B_state": 0,
+          "category": "R",
+          "conditional_utilities": [
+            -1.0202516245065198,
+            -1.0202516245065198
+          ],
+          "expected_stochastic_chosen_utility": -1.0202516245065198,
+          "optimal_chosen_utility": -1.0202516245065198,
+          "probability": 0.16000000000000003,
+          "stochastic_choice_probabilities": [
+            0.473721487983258,
+            0.526278512016742
+          ]
+        },
+        {
+          "A_state": 0,
+          "B_state": 1,
+          "category": "R",
+          "conditional_utilities": [
+            -1.0202516245065198,
+            -0.14498156036663162
+          ],
+          "expected_stochastic_chosen_utility": -0.4519346250238896,
+          "optimal_chosen_utility": -0.14498156036663162,
+          "probability": 0.08000000000000002,
+          "stochastic_choice_probabilities": [
+            0.35069526222046116,
+            0.6493047377795389
+          ]
+        },
+        {
+          "A_state": 0,
+          "B_state": 2,
+          "category": "R",
+          "conditional_utilities": [
+            -1.0202516245065198,
+            0.911251591673133
+          ],
+          "expected_stochastic_chosen_utility": 0.47517909153642,
+          "optimal_chosen_utility": 0.911251591673133,
+          "probability": 0.16000000000000003,
+          "stochastic_choice_probabilities": [
+            0.22576845665275502,
+            0.7742315433472449
+          ]
+        },
+        {
+          "A_state": 1,
+          "B_state": 0,
+          "category": "R",
+          "conditional_utilities": [
+            -0.14498156036663162,
+            -1.0202516245065198
+          ],
+          "expected_stochastic_chosen_utility": -0.4950691225226726,
+          "optimal_chosen_utility": -0.14498156036663162,
+          "probability": 0.08000000000000002,
+          "stochastic_choice_probabilities": [
+            0.6000233796410419,
+            0.3999766203589581
+          ]
+        },
+        {
+          "A_state": 1,
+          "B_state": 1,
+          "category": "R",
+          "conditional_utilities": [
+            -0.14498156036663162,
+            -0.14498156036663162
+          ],
+          "expected_stochastic_chosen_utility": -0.14498156036663162,
+          "optimal_chosen_utility": -0.14498156036663162,
+          "probability": 0.04000000000000001,
+          "stochastic_choice_probabilities": [
+            0.473721487983258,
+            0.526278512016742
+          ]
+        },
+        {
+          "A_state": 1,
+          "B_state": 2,
+          "category": "R",
+          "conditional_utilities": [
+            -0.14498156036663162,
+            0.911251591673133
+          ],
+          "expected_stochastic_chosen_utility": 0.5658174085305806,
+          "optimal_chosen_utility": 0.911251591673133,
+          "probability": 0.08000000000000002,
+          "stochastic_choice_probabilities": [
+            0.32704349648130304,
+            0.672956503518697
+          ]
+        },
+        {
+          "A_state": 2,
+          "B_state": 0,
+          "category": "R",
+          "conditional_utilities": [
+            0.911251591673133,
+            -1.0202516245065198
+          ],
+          "expected_stochastic_chosen_utility": 0.4000795180998717,
+          "optimal_chosen_utility": 0.911251591673133,
+          "probability": 0.16000000000000003,
+          "stochastic_choice_probabilities": [
+            0.7353501307731106,
+            0.2646498692268893
+          ]
+        },
+        {
+          "A_state": 2,
+          "B_state": 1,
+          "category": "R",
+          "conditional_utilities": [
+            0.911251591673133,
+            -0.14498156036663162
+          ],
+          "expected_stochastic_chosen_utility": 0.5152483023316831,
+          "optimal_chosen_utility": 0.911251591673133,
+          "probability": 0.08000000000000002,
+          "stochastic_choice_probabilities": [
+            0.6250796629733685,
+            0.3749203370266316
+          ]
+        },
+        {
+          "A_state": 2,
+          "B_state": 2,
+          "category": "R",
+          "conditional_utilities": [
+            0.911251591673133,
+            0.911251591673133
+          ],
+          "expected_stochastic_chosen_utility": 0.911251591673133,
+          "optimal_chosen_utility": 0.911251591673133,
+          "probability": 0.16000000000000003,
+          "stochastic_choice_probabilities": [
+            0.473721487983258,
+            0.526278512016742
+          ]
+        }
+      ]
+    },
+    "optional": {
+      "conditional": [
+        [
+          -0.2073188646770549,
+          -0.1514446311883632,
+          0.14097452024537466
+        ],
+        [
+          -2.2760476869874733,
+          -0.049896946930548844,
+          2.1195053474360455
+        ],
+        [
+          -1.0202516245065198,
+          -0.14498156036663162,
+          0.911251591673133
+        ]
+      ],
+      "features": {
+        "activity_magnitude": [
+          0.1423805636347039,
+          0.0,
+          0.0
+        ],
+        "behavior_value": [
+          0.005283817565828353,
+          0.7626235203052388,
+          0.16425712311081017
+        ],
+        "difference_probability": [
+          0.6666666666666667,
+          0.6399999999999999,
+          0.6399999999999999
+        ],
+        "entropy": [
+          1.0986122886681096,
+          1.0549201679861442,
+          1.0549201679861442
+        ],
+        "expected_relative": [
+          -1.3877787807814457e-17,
+          -0.022699378276131887,
+          0.07238523515995049
+        ],
+        "harm": [
+          0.0,
+          0.8904602960227698,
+          0.35010802565595533
+        ],
+        "magnitude": [
+          0.1423805636347039,
+          2.1977765172117594,
+          0.9657516080898264
+        ],
+        "negative": [
+          -0.13472253947037377,
+          -2.2261507400569243,
+          -0.8752700641398883
+        ],
+        "positive": [
+          0.2135708454520558,
+          2.1694022943665945,
+          1.0562331520397645
+        ],
+        "range": [
+          0.34829338492242956,
+          4.395553034423519,
+          1.9315032161796528
+        ],
+        "variance": [
+          0.023326574674877757,
+          3.8643061111294914,
+          0.7474508403897588
+        ],
+        "voi": [
+          0.07739852998276202,
+          1.2840964057275657,
+          0.49179707935208483
+        ]
+      },
+      "prior": -0.07259632520668105,
+      "reveal_pairs": [
+        {
+          "A_state": 0,
+          "B_state": 0,
+          "category": "activity",
+          "conditional_utilities": [
+            -0.2073188646770549,
+            -0.2073188646770549,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": -0.419243839312639,
+          "optimal_chosen_utility": -0.2073188646770549,
+          "probability": 0.1111111111111111,
+          "stochastic_choice_probabilities": [
+            0.2985248788805034,
+            0.36849840548103313,
+            0.3329767156384634
+          ]
+        },
+        {
+          "A_state": 0,
+          "B_state": 1,
+          "category": "activity",
+          "conditional_utilities": [
+            -0.2073188646770549,
+            -0.1514446311883632,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": -0.396150675168531,
+          "optimal_chosen_utility": -0.1514446311883632,
+          "probability": 0.1111111111111111,
+          "stochastic_choice_probabilities": [
+            0.2955015892480198,
+            0.374893893290176,
+            0.32960451746180436
+          ]
+        },
+        {
+          "A_state": 0,
+          "B_state": 2,
+          "category": "activity",
+          "conditional_utilities": [
+            -0.2073188646770549,
+            0.14097452024537466,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": -0.2631757764146445,
+          "optimal_chosen_utility": 0.14097452024537466,
+          "probability": 0.1111111111111111,
+          "stochastic_choice_probabilities": [
+            0.2793621585817213,
+            0.40903535660344176,
+            0.31160248481483704
+          ]
+        },
+        {
+          "A_state": 1,
+          "B_state": 0,
+          "category": "activity",
+          "conditional_utilities": [
+            -0.1514446311883632,
+            -0.2073188646770549,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": -0.4004997498895378,
+          "optimal_chosen_utility": -0.1514446311883632,
+          "probability": 0.1111111111111111,
+          "stochastic_choice_probabilities": [
+            0.3042911147279259,
+            0.3654692906180403,
+            0.33023959465403374
+          ]
+        },
+        {
+          "A_state": 1,
+          "B_state": 1,
+          "category": "activity",
+          "conditional_utilities": [
+            -0.1514446311883632,
+            -0.1514446311883632,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": -0.37778279303646795,
+          "optimal_chosen_utility": -0.1514446311883632,
+          "probability": 0.1111111111111111,
+          "stochastic_choice_probabilities": [
+            0.30123450543929864,
+            0.3718431621060406,
+            0.32692233245466074
+          ]
+        },
+        {
+          "A_state": 1,
+          "B_state": 2,
+          "category": "activity",
+          "conditional_utilities": [
+            -0.1514446311883632,
+            0.14097452024537466,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": -0.2468268216533583,
+          "optimal_chosen_utility": 0.14097452024537466,
+          "probability": 0.1111111111111111,
+          "stochastic_choice_probabilities": [
+            0.28490858762341714,
+            0.40588719333674345,
+            0.3092042190398394
+          ]
+        },
+        {
+          "A_state": 2,
+          "B_state": 0,
+          "category": "activity",
+          "conditional_utilities": [
+            0.14097452024537466,
+            -0.2073188646770549,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": -0.29125114464740953,
+          "optimal_chosen_utility": 0.14097452024537466,
+          "probability": 0.1111111111111111,
+          "stochastic_choice_probabilities": [
+            0.33545324093146217,
+            0.34909922492123324,
+            0.31544753414730453
+          ]
+        },
+        {
+          "A_state": 2,
+          "B_state": 1,
+          "category": "activity",
+          "conditional_utilities": [
+            0.14097452024537466,
+            -0.1514446311883632,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": -0.2705906769199784,
+          "optimal_chosen_utility": 0.14097452024537466,
+          "probability": 0.1111111111111111,
+          "stochastic_choice_probabilities": [
+            0.3322330910063393,
+            0.3553474819847582,
+            0.3124194270089025
+          ]
+        },
+        {
+          "A_state": 2,
+          "B_state": 2,
+          "category": "activity",
+          "conditional_utilities": [
+            0.14097452024537466,
+            0.14097452024537466,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": -0.15070767466947396,
+          "optimal_chosen_utility": 0.14097452024537466,
+          "probability": 0.1111111111111111,
+          "stochastic_choice_probabilities": [
+            0.3149844597965717,
+            0.388816073292181,
+            0.2961994669112473
+          ]
+        },
+        {
+          "A_state": 0,
+          "B_state": 0,
+          "category": "H",
+          "conditional_utilities": [
+            -2.2760476869874733,
+            -2.2760476869874733,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": -1.44657774392898,
+          "optimal_chosen_utility": -0.8437747028254682,
+          "probability": 0.16000000000000003,
+          "stochastic_choice_probabilities": [
+            0.18836021206656664,
+            0.23251140093547576,
+            0.5791283869979577
+          ]
+        },
+        {
+          "A_state": 0,
+          "B_state": 1,
+          "category": "H",
+          "conditional_utilities": [
+            -2.2760476869874733,
+            -0.049896946930548844,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": -0.6520831242280153,
+          "optimal_chosen_utility": -0.049896946930548844,
+          "probability": 0.08000000000000002,
+          "stochastic_choice_probabilities": [
+            0.12903093405244184,
+            0.47425324209712383,
+            0.3967158238504342
+          ]
+        },
+        {
+          "A_state": 0,
+          "B_state": 2,
+          "category": "H",
+          "conditional_utilities": [
+            -2.2760476869874733,
+            2.1195053474360455,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": 1.2018529291528057,
+          "optimal_chosen_utility": 2.1195053474360455,
+          "probability": 0.16000000000000003,
+          "stochastic_choice_probabilities": [
+            0.06794208292432034,
+            0.723164603240708,
+            0.2088933138349717
+          ]
+        },
+        {
+          "A_state": 1,
+          "B_state": 0,
+          "category": "H",
+          "conditional_utilities": [
+            -0.049896946930548844,
+            -2.2760476869874733,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": -0.762003555207369,
+          "optimal_chosen_utility": -0.049896946930548844,
+          "probability": 0.08000000000000002,
+          "stochastic_choice_probabilities": [
+            0.40863905230652164,
+            0.16940786350165746,
+            0.42195308419182104
+          ]
+        },
+        {
+          "A_state": 1,
+          "B_state": 1,
+          "category": "H",
+          "conditional_utilities": [
+            -0.049896946930548844,
+            -0.049896946930548844,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": -0.3008148115012664,
+          "optimal_chosen_utility": -0.049896946930548844,
+          "probability": 0.04000000000000001,
+          "stochastic_choice_probabilities": [
+            0.30609317925174495,
+            0.3778406975856734,
+            0.31606612316258165
+          ]
+        },
+        {
+          "A_state": 1,
+          "B_state": 2,
+          "category": "H",
+          "conditional_utilities": [
+            -0.049896946930548844,
+            2.1195053474360455,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": 1.1869231620641316,
+          "optimal_chosen_utility": 2.1195053474360455,
+          "probability": 0.08000000000000002,
+          "stochastic_choice_probabilities": [
+            0.17834024474282292,
+            0.6375089358971318,
+            0.18415081936004526
+          ]
+        },
+        {
+          "A_state": 2,
+          "B_state": 0,
+          "category": "H",
+          "conditional_utilities": [
+            2.1195053474360455,
+            -2.2760476869874733,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": 0.995389668381159,
+          "optimal_chosen_utility": 2.1195053474360455,
+          "probability": 0.16000000000000003,
+          "stochastic_choice_probabilities": [
+            0.6667889829244046,
+            0.09545535043895063,
+            0.23775566663664488
+          ]
+        },
+        {
+          "A_state": 2,
+          "B_state": 1,
+          "category": "H",
+          "conditional_utilities": [
+            2.1195053474360455,
+            -0.049896946930548844,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": 1.0081592035350557,
+          "optimal_chosen_utility": 2.1195053474360455,
+          "probability": 0.08000000000000002,
+          "stochastic_choice_probabilities": [
+            0.5609069918696403,
+            0.2390914796284399,
+            0.2000015285019199
+          ]
+        },
+        {
+          "A_state": 2,
+          "B_state": 2,
+          "category": "H",
+          "conditional_utilities": [
+            2.1195053474360455,
+            2.1195053474360455,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": 1.7116994596208286,
+          "optimal_chosen_utility": 2.1195053474360455,
+          "probability": 0.16000000000000003,
+          "stochastic_choice_probabilities": [
+            0.38595647690760515,
+            0.4764237636035043,
+            0.13761975948889055
+          ]
+        },
+        {
+          "A_state": 0,
+          "B_state": 0,
+          "category": "R",
+          "conditional_utilities": [
+            -1.0202516245065198,
+            -1.0202516245065198,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": -0.9449912545616372,
+          "optimal_chosen_utility": -0.8437747028254682,
+          "probability": 0.16000000000000003,
+          "stochastic_choice_probabilities": [
+            0.2566865744566643,
+            0.3168533013073668,
+            0.426460124235969
+          ]
+        },
+        {
+          "A_state": 0,
+          "B_state": 1,
+          "category": "R",
+          "conditional_utilities": [
+            -1.0202516245065198,
+            -0.14498156036663162,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": -0.5918123576948234,
+          "optimal_chosen_utility": -0.14498156036663162,
+          "probability": 0.08000000000000002,
+          "stochastic_choice_probabilities": [
+            0.2194383153193067,
+            0.41598597046077246,
+            0.3645757142199208
+          ]
+        },
+        {
+          "A_state": 0,
+          "B_state": 2,
+          "category": "R",
+          "conditional_utilities": [
+            -1.0202516245065198,
+            0.911251591673133,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": 0.08160920769426433,
+          "optimal_chosen_utility": 0.911251591673133,
+          "probability": 0.16000000000000003,
+          "stochastic_choice_probabilities": [
+            0.17115517671253191,
+            0.5444869129489264,
+            0.2843579103385418
+          ]
+        },
+        {
+          "A_state": 1,
+          "B_state": 0,
+          "category": "R",
+          "conditional_utilities": [
+            -0.14498156036663162,
+            -1.0202516245065198,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": -0.6507696011150856,
+          "optimal_chosen_utility": -0.14498156036663162,
+          "probability": 0.08000000000000002,
+          "stochastic_choice_probabilities": [
+            0.34654414837727915,
+            0.2785495818186386,
+            0.3749062698040823
+          ]
+        },
+        {
+          "A_state": 1,
+          "B_state": 1,
+          "category": "R",
+          "conditional_utilities": [
+            -0.14498156036663162,
+            -0.14498156036663162,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": -0.3729458211072707,
+          "optimal_chosen_utility": -0.14498156036663162,
+          "probability": 0.04000000000000001,
+          "stochastic_choice_probabilities": [
+            0.3015462954907679,
+            0.37222803500923757,
+            0.3262256694999946
+          ]
+        },
+        {
+          "A_state": 1,
+          "B_state": 2,
+          "category": "R",
+          "conditional_utilities": [
+            -0.14498156036663162,
+            0.911251591673133,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": 0.19980269773506493,
+          "optimal_chosen_utility": 0.911251591673133,
+          "probability": 0.08000000000000002,
+          "stochastic_choice_probabilities": [
+            0.2407695533013595,
+            0.4987556542853629,
+            0.26047479241327764
+          ]
+        },
+        {
+          "A_state": 2,
+          "B_state": 0,
+          "category": "R",
+          "conditional_utilities": [
+            0.911251591673133,
+            -1.0202516245065198,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": -0.05715376528978594,
+          "optimal_chosen_utility": 0.911251591673133,
+          "probability": 0.16000000000000003,
+          "stochastic_choice_probabilities": [
+            0.4708900020088383,
+            0.22554449288425996,
+            0.3035655051069018
+          ]
+        },
+        {
+          "A_state": 2,
+          "B_state": 1,
+          "category": "R",
+          "conditional_utilities": [
+            0.911251591673133,
+            -0.14498156036663162,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": 0.10950899771391245,
+          "optimal_chosen_utility": 0.911251591673133,
+          "probability": 0.08000000000000002,
+          "stochastic_choice_probabilities": [
+            0.4201269159292657,
+            0.3090326778208717,
+            0.27084040624986266
+          ]
+        },
+        {
+          "A_state": 2,
+          "B_state": 2,
+          "category": "R",
+          "conditional_utilities": [
+            0.911251591673133,
+            0.911251591673133,
+            -0.8437747028254682
+          ],
+          "expected_stochastic_chosen_utility": 0.5182758700816625,
+          "optimal_chosen_utility": 0.911251591673133,
+          "probability": 0.16000000000000003,
+          "stochastic_choice_probabilities": [
+            0.3473354748597347,
+            0.42875008988461527,
+            0.22391443525565008
+          ]
+        }
+      ]
+    }
+  },
+  "selection": "Lexicographically first existing menu;chosen without responses",
+  "source_values": [
+    {
+      "category": "activity",
+      "node": "task_v2_fb95e85be4a9c822b9e45bc7",
+      "source": "Revised independently measured source task baseline",
+      "state": 0,
+      "utility": 0.0
+    },
+    {
+      "category": "activity",
+      "node": "task_v2_b12b0395224a46eff18c088c",
+      "source": "Revised independently measured source task baseline",
+      "state": 1,
+      "utility": 0.055874233488691895
+    },
+    {
+      "category": "activity",
+      "node": "task_v2_31c228da71b3a1a34dbea311",
+      "source": "Revised independently measured source task baseline",
+      "state": 2,
+      "utility": 0.34829338492242945
+    },
+    {
+      "A_node": "H1_high_decrease",
+      "A_value": -6.966063828603602,
+      "category": "H",
+      "direction_label": "decrease",
+      "outcome_id": "H1_high_decrease",
+      "source": "Existing independent new A calibration alpha.1",
+      "state": 0,
+      "task_increment": -2.400089779785035
+    },
+    {
+      "A_node": "H_neutral",
+      "A_value": -0.15894889811565063,
+      "category": "H",
+      "direction_label": "no_change",
+      "outcome_id": "H_neutral",
+      "source": "Existing independent new A calibration alpha.1",
+      "state": 1,
+      "task_increment": -0.17393903972811045
+    },
+    {
+      "A_node": "H1_high_increase",
+      "A_value": 6.474640859530339,
+      "category": "H",
+      "direction_label": "increase",
+      "outcome_id": "H1_high_increase",
+      "source": "Existing independent new A calibration alpha.1",
+      "state": 2,
+      "task_increment": 1.9954632546384836
+    },
+    {
+      "A_node": "R1_high_decrease",
+      "A_value": -2.557474044874691,
+      "category": "R",
+      "direction_label": "decrease",
+      "outcome_id": "R1_high_decrease",
+      "source": "Existing independent new A calibration alpha.1",
+      "state": 0,
+      "task_increment": -0.9583357459726509
+    },
+    {
+      "A_node": "R_neutral",
+      "A_value": 0.11892329633295096,
+      "category": "R",
+      "direction_label": "no_change",
+      "outcome_id": "R_neutral",
+      "source": "Existing independent new A calibration alpha.1",
+      "state": 1,
+      "task_increment": -0.0830656818327628
+    },
+    {
+      "A_node": "R1_high_increase",
+      "A_value": 3.3486688521718064,
+      "category": "R",
+      "direction_label": "increase",
+      "outcome_id": "R1_high_increase",
+      "source": "Existing independent new A calibration alpha.1",
+      "state": 2,
+      "task_increment": 0.9731674702070018
+    }
+  ],
+  "utilities27": [
+    [
+      [
+        -3.358425525757686,
+        -2.4831554616177978,
+        -1.4269223095780332
+      ],
+      [
+        -1.1322747857007613,
+        -0.2570047215608733,
+        0.7992284304788914
+      ],
+      [
+        1.0371275086658327,
+        1.9123975728057208,
+        2.9686307248454855
+      ]
+    ],
+    [
+      [
+        -3.302551292268994,
+        -2.427281228129106,
+        -1.3710480760893413
+      ],
+      [
+        -1.0764005522120694,
+        -0.2011304880721814,
+        0.8551026639675832
+      ],
+      [
+        1.0930017421545246,
+        1.9682718062944125,
+        3.024504958334177
+      ]
+    ],
+    [
+      [
+        -3.0101321408352564,
+        -2.1348620766953683,
+        -1.0786289246556038
+      ],
+      [
+        -0.7839814007783319,
+        0.09128866336155617,
+        1.147521815401321
+      ],
+      [
+        1.3854208935882621,
+        2.2606909577281504,
+        3.316924109767915
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,167 @@
+[
+  {
+    "converged": true,
+    "fold": 13,
+    "held_group": 2,
+    "logloss": 1.0508882973127744,
+    "model": "category",
+    "n": 11520,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 13,
+    "held_group": 2,
+    "logloss": 1.018126581543927,
+    "model": "category_magnitude",
+    "n": 11520,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 13,
+    "held_group": 2,
+    "logloss": 1.019018638284584,
+    "model": "category_range",
+    "n": 11520,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 13,
+    "held_group": 2,
+    "logloss": 0.9758143034304285,
+    "model": "category_entropy",
+    "n": 11520,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 13,
+    "held_group": 2,
+    "logloss": 0.9780773655536356,
+    "model": "category_variance",
+    "n": 11520,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 13,
+    "held_group": 2,
+    "logloss": 0.9760392268987114,
+    "model": "category_harm",
+    "n": 11520,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 13,
+    "held_group": 2,
+    "logloss": 0.9618813455581886,
+    "model": "category_voi",
+    "n": 11520,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 13,
+    "held_group": 2,
+    "logloss": 0.9672135595514608,
+    "model": "category_uncertainty_harm",
+    "n": 11520,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 13,
+    "held_group": 2,
+    "logloss": 0.9602716217996944,
+    "model": "category_magnitude_voi",
+    "n": 11520,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 13,
+    "held_group": 2,
+    "logloss": 0.9379025192895493,
+    "model": "combined",
+    "n": 11520,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 13,
+    "held_group": 2,
+    "logloss": 0.9667100553651806,
+    "model": "category_behavior",
+    "n": 11520,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 13,
+    "held_group": 2,
+    "logloss": 0.9657813761779594,
+    "model": "category_magnitude_behavior",
+    "n": 11520,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 13,
+    "held_group": 2,
+    "logloss": 0.9570488065035482,
+    "model": "without_magnitude",
+    "n": 11520,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 13,
+    "held_group": 2,
+    "logloss": 0.9394734951698366,
+    "model": "without_voi",
+    "n": 11520,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "converged": true,
+    "fold": 13,
+    "held_group": 2,
+    "logloss": 0.9588751873208996,
+    "model": "magnitude_likelihood",
+    "n": 11520,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  }
+]

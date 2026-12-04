@@ -1,0 +1,254 @@
+[
+  {
+    "fold": 0,
+    "logloss": 0.9227119671724368,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 1,
+    "logloss": 1.0595332842681726,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 2303,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 2,
+    "logloss": 1.0741602820375866,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 3,
+    "logloss": 0.9394324848461761,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 4,
+    "logloss": 1.0622911939586062,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 5,
+    "logloss": 1.000474214621911,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 6,
+    "logloss": 0.9915830979497066,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 7,
+    "logloss": 1.0199855211001418,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 8,
+    "logloss": 1.0453869326428915,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 9,
+    "logloss": 1.0478782769536241,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 2304,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 10,
+    "logloss": 1.0280814460812375,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 11520,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 11,
+    "logloss": 1.0120653714786427,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 11519,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 12,
+    "logloss": 1.1466059647928635,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 11519,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 13,
+    "logloss": 1.1944488918466538,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 11520,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 0,
+    "logloss": 0.942390018096191,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 2304,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 1,
+    "logloss": 1.0504815829397982,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 2304,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 2,
+    "logloss": 1.0865336348459644,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 2304,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 3,
+    "logloss": 0.9449298796259072,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 2304,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 4,
+    "logloss": 1.0304548654825725,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 2304,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 5,
+    "logloss": 1.0139175441085584,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 2304,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 6,
+    "logloss": 1.0157132666245652,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 2304,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 7,
+    "logloss": 1.034835365017933,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 2304,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 8,
+    "logloss": 1.0174365504865992,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 2304,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 9,
+    "logloss": 1.050917548573844,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 2304,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 10,
+    "logloss": 1.0236859668584535,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 11520,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 11,
+    "logloss": 1.0187445599862377,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 11520,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 12,
+    "logloss": 1.0298354171512896,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 11520,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "standalone_mixture"
+  },
+  {
+    "fold": 13,
+    "logloss": 1.102842559797388,
+    "model": "category_standalone_and_activity_magnitudes",
+    "n": 11520,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "standalone_mixture"
+  }
+]

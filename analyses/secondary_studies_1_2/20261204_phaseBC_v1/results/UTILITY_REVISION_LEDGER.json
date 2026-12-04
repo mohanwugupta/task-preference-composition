@@ -1,0 +1,3852 @@
+[
+  {
+    "attempts": 80,
+    "difference": 0.7947151815584554,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "U1_high_decrease",
+    "original": -5.41731782583345,
+    "prior_envelope": [
+      -4.949623601259523,
+      -3.5781992173189385
+    ],
+    "revised": -4.622602644274995,
+    "rows": 12,
+    "scale": "A",
+    "simulation_percentiles": [
+      -4.807330708211529,
+      -3.4402430739791487
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 80,
+    "difference": -0.7388472897583416,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "U1_high_increase",
+    "original": 4.877531722175021,
+    "prior_envelope": [
+      3.566937245860969,
+      4.2200589924583065
+    ],
+    "revised": 4.13868443241668,
+    "rows": 10,
+    "scale": "A",
+    "simulation_percentiles": [
+      3.0554613394471075,
+      4.310428338705008
+    ],
+    "unanimous_oriented_rows": 8,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 88,
+    "difference": 1.1826591882276531,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "U2_high_decrease",
+    "original": -7.338484968742721,
+    "prior_envelope": [
+      -6.943218744484238,
+      -4.374057643033079
+    ],
+    "revised": -6.155825780515068,
+    "rows": 12,
+    "scale": "A",
+    "simulation_percentiles": [
+      -6.11788086174503,
+      -4.738953957473727
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 88
+  },
+  {
+    "attempts": 88,
+    "difference": -1.0578061057658896,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "U2_high_increase",
+    "original": 6.666928970224794,
+    "prior_envelope": [
+      4.612986363268031,
+      5.759855705322689
+    ],
+    "revised": 5.609122864458905,
+    "rows": 12,
+    "scale": "A",
+    "simulation_percentiles": [
+      4.378330725922965,
+      5.660172014068533
+    ],
+    "unanimous_oriented_rows": 11,
+    "upper_likelihood_unbounded": false,
+    "valid": 88
+  },
+  {
+    "attempts": 80,
+    "difference": 1.5905616232400952,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "P1_high_decrease",
+    "original": -10.635489879346817,
+    "prior_envelope": [
+      -10.250217570097261,
+      -6.71828780344022
+    ],
+    "revised": -9.044928256106722,
+    "rows": 12,
+    "scale": "A",
+    "simulation_percentiles": [
+      -9.02803348393088,
+      -7.3613472975771455
+    ],
+    "unanimous_oriented_rows": 10,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 88,
+    "difference": -2.2862616456940223,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "P1_high_increase",
+    "original": 11.481765287443023,
+    "prior_envelope": [
+      7.1495493346017005,
+      10.06641395313751
+    ],
+    "revised": 9.195503641749001,
+    "rows": 12,
+    "scale": "A",
+    "simulation_percentiles": [
+      7.2540614410962805,
+      8.694755243436438
+    ],
+    "unanimous_oriented_rows": 10,
+    "upper_likelihood_unbounded": false,
+    "valid": 88
+  },
+  {
+    "attempts": 72,
+    "difference": 2.191250313763451,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "P2_high_decrease",
+    "original": -13.427760849552904,
+    "prior_envelope": [
+      -13.142520761092355,
+      -7.850109895105548
+    ],
+    "revised": -11.236510535789453,
+    "rows": 10,
+    "scale": "A",
+    "simulation_percentiles": [
+      -11.259430315435047,
+      -9.009629046016306
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 88,
+    "difference": -2.4094526510118612,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "P2_high_increase",
+    "original": 13.508383424716847,
+    "prior_envelope": [
+      8.812865190412863,
+      12.035643617880925
+    ],
+    "revised": 11.098930773704986,
+    "rows": 10,
+    "scale": "A",
+    "simulation_percentiles": [
+      9.013768023443108,
+      10.689560906897476
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 88
+  },
+  {
+    "attempts": 88,
+    "difference": 1.2006334906090004,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "H1_high_decrease",
+    "original": -8.166697319212602,
+    "prior_envelope": [
+      -7.759473276589507,
+      -5.216220183448742
+    ],
+    "revised": -6.966063828603602,
+    "rows": 10,
+    "scale": "A",
+    "simulation_percentiles": [
+      -6.891934260573375,
+      -5.547267464966641
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 88
+  },
+  {
+    "attempts": 72,
+    "difference": -1.3633233111001193,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "H1_high_increase",
+    "original": 7.837964170630459,
+    "prior_envelope": [
+      5.705599048701255,
+      6.5888633305153
+    ],
+    "revised": 6.474640859530339,
+    "rows": 10,
+    "scale": "A",
+    "simulation_percentiles": [
+      4.932557898654677,
+      6.356670050012648
+    ],
+    "unanimous_oriented_rows": 8,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 96,
+    "difference": 1.293267763340607,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "H2_high_decrease",
+    "original": -8.478253036374007,
+    "prior_envelope": [
+      -8.082486407439452,
+      -5.2420012249761125
+    ],
+    "revised": -7.1849852730334,
+    "rows": 14,
+    "scale": "A",
+    "simulation_percentiles": [
+      -7.166916197693677,
+      -5.655344285875741
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 96
+  },
+  {
+    "attempts": 96,
+    "difference": -2.333799620784882,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "H2_high_increase",
+    "original": 11.754709121105785,
+    "prior_envelope": [
+      7.254114036436773,
+      10.324842829203892
+    ],
+    "revised": 9.420909500320903,
+    "rows": 10,
+    "scale": "A",
+    "simulation_percentiles": [
+      7.451479504004579,
+      8.86092156745948
+    ],
+    "unanimous_oriented_rows": 8,
+    "upper_likelihood_unbounded": false,
+    "valid": 96
+  },
+  {
+    "attempts": 88,
+    "difference": 1.340874676161775,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "T1_high_decrease",
+    "original": -8.64000993878465,
+    "prior_envelope": [
+      -8.252252143395978,
+      -5.196975949308291
+    ],
+    "revised": -7.299135262622874,
+    "rows": 12,
+    "scale": "A",
+    "simulation_percentiles": [
+      -7.170791391372893,
+      -5.710549446057766
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 88
+  },
+  {
+    "attempts": 72,
+    "difference": -1.3210253409133355,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "T1_high_increase",
+    "original": 8.322660079229607,
+    "prior_envelope": [
+      5.832038360981588,
+      7.166450436446378
+    ],
+    "revised": 7.001634738316271,
+    "rows": 8,
+    "scale": "A",
+    "simulation_percentiles": [
+      5.495142906430867,
+      7.025336367957222
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 104,
+    "difference": 1.1238977565758077,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "T2_high_decrease",
+    "original": -7.353952100714147,
+    "prior_envelope": [
+      -6.949092327493103,
+      -4.540049570634087
+    ],
+    "revised": -6.230054344138339,
+    "rows": 12,
+    "scale": "A",
+    "simulation_percentiles": [
+      -6.261417920716641,
+      -4.902403938781915
+    ],
+    "unanimous_oriented_rows": 6,
+    "upper_likelihood_unbounded": false,
+    "valid": 104
+  },
+  {
+    "attempts": 104,
+    "difference": -2.391097444042872,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "T2_high_increase",
+    "original": 12.641376601036358,
+    "prior_envelope": [
+      7.849240262370872,
+      11.183565447375923
+    ],
+    "revised": 10.250279156993486,
+    "rows": 14,
+    "scale": "A",
+    "simulation_percentiles": [
+      8.183327640701325,
+      9.730800753454295
+    ],
+    "unanimous_oriented_rows": 11,
+    "upper_likelihood_unbounded": false,
+    "valid": 104
+  },
+  {
+    "attempts": 64,
+    "difference": 0.2909053229032148,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "R1_high_decrease",
+    "original": -2.848379367777906,
+    "prior_envelope": [
+      -2.5923800609398424,
+      -2.2838973089463193
+    ],
+    "revised": -2.557474044874691,
+    "rows": 10,
+    "scale": "A",
+    "simulation_percentiles": [
+      -3.0684585656915444,
+      -1.7911693488336227
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 64
+  },
+  {
+    "attempts": 64,
+    "difference": -0.44121604605395026,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "R1_high_increase",
+    "original": 3.7898848982257567,
+    "prior_envelope": [
+      2.9027302606314422,
+      3.411966948855093
+    ],
+    "revised": 3.3486688521718064,
+    "rows": 10,
+    "scale": "A",
+    "simulation_percentiles": [
+      2.3474495264161312,
+      3.811690384272374
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 64
+  },
+  {
+    "attempts": 72,
+    "difference": 0.5064434013980272,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "R2_high_decrease",
+    "original": -4.0602615497591446,
+    "prior_envelope": [
+      -3.6421414452384235,
+      -3.014764595845365
+    ],
+    "revised": -3.5538181483611173,
+    "rows": 10,
+    "scale": "A",
+    "simulation_percentiles": [
+      -3.893841829230259,
+      -2.582330046146031
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 80,
+    "difference": -0.4993496431292277,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "R2_high_increase",
+    "original": 3.9075961543122437,
+    "prior_envelope": [
+      3.0540785188102437,
+      3.4550019784169095
+    ],
+    "revised": 3.408246511183016,
+    "rows": 12,
+    "scale": "A",
+    "simulation_percentiles": [
+      2.509524285613018,
+      3.7034683747652806
+    ],
+    "unanimous_oriented_rows": 11,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 52,
+    "difference": -0.012407847137473872,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "U_neutral",
+    "original": -0.04489098352870014,
+    "prior_envelope": [
+      -0.057684668455974974,
+      -0.050442144447211915
+    ],
+    "revised": -0.057298830666174014,
+    "rows": 6,
+    "scale": "A",
+    "simulation_percentiles": [
+      -0.6680564364635061,
+      0.48448317284539444
+    ],
+    "unanimous_oriented_rows": 3,
+    "upper_likelihood_unbounded": false,
+    "valid": 52
+  },
+  {
+    "attempts": 60,
+    "difference": -0.5251151999667378,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "P_neutral",
+    "original": 3.6946263469205487,
+    "prior_envelope": [
+      2.890843712866033,
+      3.20359181191982
+    ],
+    "revised": 3.169511146953811,
+    "rows": 8,
+    "scale": "A",
+    "simulation_percentiles": [
+      2.267638326345936,
+      3.4995433705581123
+    ],
+    "unanimous_oriented_rows": 4,
+    "upper_likelihood_unbounded": false,
+    "valid": 60
+  },
+  {
+    "attempts": 44,
+    "difference": 0.027168707606013226,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "H_neutral",
+    "original": -0.18611760572166386,
+    "prior_envelope": [
+      -0.16057138725780765,
+      -0.14241532162869017
+    ],
+    "revised": -0.15894889811565063,
+    "rows": 4,
+    "scale": "A",
+    "simulation_percentiles": [
+      -0.718304136582715,
+      0.42154242704602307
+    ],
+    "unanimous_oriented_rows": 1,
+    "upper_likelihood_unbounded": false,
+    "valid": 44
+  },
+  {
+    "attempts": 52,
+    "difference": 0.20647296612245825,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "T_neutral",
+    "original": -1.819965731213243,
+    "prior_envelope": [
+      -1.6295024548454904,
+      -1.4792643045740383
+    ],
+    "revised": -1.6134927650907847,
+    "rows": 8,
+    "scale": "A",
+    "simulation_percentiles": [
+      -2.1507557612829804,
+      -0.8494623062539819
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 52
+  },
+  {
+    "attempts": 60,
+    "difference": -0.006547373427045977,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "R_neutral",
+    "original": 0.12547066975999693,
+    "prior_envelope": [
+      0.1169080422741785,
+      0.11953093208790057
+    ],
+    "revised": 0.11892329633295096,
+    "rows": 8,
+    "scale": "A",
+    "simulation_percentiles": [
+      -0.4584622188246669,
+      0.7042351989783557
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 60
+  },
+  {
+    "attempts": 72,
+    "difference": 2.561920725479239,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B01_U1_high_decrease",
+    "original": -7.284338276599168,
+    "prior_envelope": [
+      -4.774899546120621,
+      -4.3112165749209845
+    ],
+    "revised": -4.722417551119929,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      -4.924694112863305,
+      -3.5109527117983728
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 64,
+    "difference": -0.9656906738462112,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B01_U1_high_increase",
+    "original": 5.140518129948804,
+    "prior_envelope": [
+      3.591818973750391,
+      4.256499767504585
+    ],
+    "revised": 4.174827456102593,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      3.0342165690623313,
+      4.721722382664505
+    ],
+    "unanimous_oriented_rows": 8,
+    "upper_likelihood_unbounded": false,
+    "valid": 64
+  },
+  {
+    "attempts": 64,
+    "difference": 0.2895358286701639,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B01_U2_high_decrease",
+    "original": -3.2947920315190244,
+    "prior_envelope": [
+      -3.0381786911503146,
+      -2.752638079438148
+    ],
+    "revised": -3.0052562028488605,
+    "rows": 6,
+    "scale": "B",
+    "simulation_percentiles": [
+      -3.751233857120099,
+      -2.177276377152578
+    ],
+    "unanimous_oriented_rows": 2,
+    "upper_likelihood_unbounded": false,
+    "valid": 64
+  },
+  {
+    "attempts": 72,
+    "difference": -3.6328941562770467,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B01_U2_high_increase",
+    "original": 12.156302150131316,
+    "prior_envelope": [
+      6.6494627224269385,
+      8.761453968769896
+    ],
+    "revised": 8.523407993854269,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      6.415775683532255,
+      8.622821229752828
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": 3.4358541230618727,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B01_P1_high_decrease",
+    "original": -12.37076165471883,
+    "prior_envelope": [
+      -9.374110304055726,
+      -6.8907551089713595
+    ],
+    "revised": -8.934907531656958,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -9.191682096321534,
+      -6.618693908235454
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": -3.1948633263707347,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B01_P1_high_increase",
+    "original": 9.160454170761557,
+    "prior_envelope": [
+      5.31871580907565,
+      6.045909778463003
+    ],
+    "revised": 5.965590844390823,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      4.284906139362286,
+      6.3174493055175525
+    ],
+    "unanimous_oriented_rows": 6,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 80,
+    "difference": 6.158545985332491,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B01_P2_high_decrease",
+    "original": -15.928466112912805,
+    "prior_envelope": [
+      -9.904226944769524,
+      -8.773683334858369
+    ],
+    "revised": -9.769920127580313,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -9.270132359068715,
+      -7.272374946009137
+    ],
+    "unanimous_oriented_rows": 8,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 72,
+    "difference": -2.7635544171772306,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B01_P2_high_increase",
+    "original": 8.096623386915052,
+    "prior_envelope": [
+      4.7963226418934415,
+      5.402345792721939
+    ],
+    "revised": 5.3330689697378215,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      3.8844786731722047,
+      5.515752139721387
+    ],
+    "unanimous_oriented_rows": 6,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 80,
+    "difference": 4.672761809553187,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B01_H1_high_decrease",
+    "original": -10.68332253648268,
+    "prior_envelope": [
+      -6.074310909803974,
+      -5.511406313427625
+    ],
+    "revised": -6.0105607269294925,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -5.97659511137552,
+      -4.342583059251459
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 80,
+    "difference": -3.647695315766825,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B01_H1_high_increase",
+    "original": 11.714010504965803,
+    "prior_envelope": [
+      5.990105304989662,
+      8.315266816368808
+    ],
+    "revised": 8.066315189198978,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      5.842450816579032,
+      7.887736895293115
+    ],
+    "unanimous_oriented_rows": 8,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 72,
+    "difference": 2.738652414372001,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B01_H2_high_decrease",
+    "original": -9.267401200639101,
+    "prior_envelope": [
+      -6.647966164888448,
+      -5.754363912442045
+    ],
+    "revised": -6.5287487862671005,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -6.954159527831971,
+      -5.036785135876004
+    ],
+    "unanimous_oriented_rows": 8,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 80,
+    "difference": -6.438251928785494,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B01_H2_high_increase",
+    "original": 16.326566982797544,
+    "prior_envelope": [
+      7.294327184986433,
+      10.34553788859562
+    ],
+    "revised": 9.88831505401205,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      7.343135052749381,
+      9.395978544790507
+    ],
+    "unanimous_oriented_rows": 8,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 80,
+    "difference": 2.599569349007436,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B01_T1_high_decrease",
+    "original": -8.788971365039732,
+    "prior_envelope": [
+      -6.255293167031849,
+      -5.653998592898773
+    ],
+    "revised": -6.189402016032296,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -6.439150710944022,
+      -4.559147895302443
+    ],
+    "unanimous_oriented_rows": 6,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 72,
+    "difference": -3.0802895859768293,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B01_T1_high_increase",
+    "original": 9.747556644233612,
+    "prior_envelope": [
+      5.890466149409601,
+      6.77450142625454
+    ],
+    "revised": 6.667267058256782,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      4.832661516118946,
+      6.7551673519301
+    ],
+    "unanimous_oriented_rows": 6,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 80,
+    "difference": 3.1510876931898135,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B01_T2_high_decrease",
+    "original": -11.395176678248074,
+    "prior_envelope": [
+      -8.405108333768215,
+      -7.193890977210074
+    ],
+    "revised": -8.24408898505826,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -8.33852432118044,
+      -6.266447134544126
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 72,
+    "difference": -7.075570224523849,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B01_T2_high_increase",
+    "original": 19.083753091022682,
+    "prior_envelope": [
+      8.479477692459614,
+      13.22113061889759
+    ],
+    "revised": 12.008182866498833,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      9.083699553531087,
+      11.48694943817677
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": 1.1291716562038108,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B01_R1_high_decrease",
+    "original": -3.4063998319210715,
+    "prior_envelope": [
+      -2.2979454322399664,
+      -2.111323365283021
+    ],
+    "revised": -2.2772281757172608,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -2.7903694288885084,
+      -1.464122747433633
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 80,
+    "difference": -1.3783861336520498,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B01_R1_high_increase",
+    "original": 4.947840970333212,
+    "prior_envelope": [
+      3.2864188299018275,
+      3.6039204293213194
+    ],
+    "revised": 3.5694548366811625,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      2.6104765996826087,
+      3.957682369539847
+    ],
+    "unanimous_oriented_rows": 8,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 72,
+    "difference": 3.477534665954952,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B01_R2_high_decrease",
+    "original": -7.959148233068334,
+    "prior_envelope": [
+      -4.538944713486292,
+      -4.023535470671062
+    ],
+    "revised": -4.481613567113382,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -4.486756908044379,
+      -2.911713054087716
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 64,
+    "difference": -1.8665897992272464,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B01_R2_high_increase",
+    "original": 5.504426723341309,
+    "prior_envelope": [
+      3.198061237393345,
+      3.6941010281375357
+    ],
+    "revised": 3.6378369241140627,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      2.40274081408212,
+      4.078683358352933
+    ],
+    "unanimous_oriented_rows": 10,
+    "upper_likelihood_unbounded": false,
+    "valid": 64
+  },
+  {
+    "attempts": 80,
+    "difference": 0.4293340612341825,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B02_U1_high_decrease",
+    "original": -3.923237009877432,
+    "prior_envelope": [
+      -3.5226287648825907,
+      -3.256050255575677
+    ],
+    "revised": -3.4939029486432496,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -4.27550025391912,
+      -2.669459180825616
+    ],
+    "unanimous_oriented_rows": 4,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 72,
+    "difference": -0.5742062609930363,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B02_U1_high_increase",
+    "original": 4.368713777797928,
+    "prior_envelope": [
+      3.473379701903983,
+      3.835017341293216
+    ],
+    "revised": 3.7945075168048916,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      2.8811576334441544,
+      4.386120842142963
+    ],
+    "unanimous_oriented_rows": 3,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": 2.100517191836924,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B02_U2_high_decrease",
+    "original": -7.216679567122978,
+    "prior_envelope": [
+      -5.19077661074203,
+      -4.470825779787619
+    ],
+    "revised": -5.116162375286054,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -5.294702770584267,
+      -3.533938821534082
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": -2.794571036963541,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B02_U2_high_increase",
+    "original": 6.94696832912382,
+    "prior_envelope": [
+      3.6733131018116105,
+      4.213093415937975
+    ],
+    "revised": 4.152397292160279,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      2.8998541200827077,
+      4.503252182871899
+    ],
+    "unanimous_oriented_rows": 6,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": 3.6654856355588903,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B02_P1_high_decrease",
+    "original": -10.562929401716243,
+    "prior_envelope": [
+      -7.024613714601395,
+      -5.969607041147872
+    ],
+    "revised": -6.897443766157353,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      -7.351158538630395,
+      -4.919089633607823
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 64,
+    "difference": -1.7357948016759899,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B02_P1_high_increase",
+    "original": 5.788733006900738,
+    "prior_envelope": [
+      3.5774739326750544,
+      4.12395591116775
+    ],
+    "revised": 4.0529382052247485,
+    "rows": 6,
+    "scale": "B",
+    "simulation_percentiles": [
+      2.9805014240826893,
+      4.729955829288364
+    ],
+    "unanimous_oriented_rows": 4,
+    "upper_likelihood_unbounded": false,
+    "valid": 64
+  },
+  {
+    "attempts": 80,
+    "difference": 8.101216401848623,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B02_P2_high_decrease",
+    "original": -18.654558485725538,
+    "prior_envelope": [
+      -10.667143912602004,
+      -9.695379390370327
+    ],
+    "revised": -10.553342083876915,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -9.89871074227135,
+      -7.865748192636395
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 80,
+    "difference": -3.1645999835325256,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B02_P2_high_increase",
+    "original": 7.847550135674458,
+    "prior_envelope": [
+      4.208735427906645,
+      4.744158139800229
+    ],
+    "revised": 4.682950152141933,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      3.50207636072386,
+      5.194091989779522
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 80,
+    "difference": 2.4961991945836086,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B02_H1_high_decrease",
+    "original": -7.786815014174819,
+    "prior_envelope": [
+      -5.353651976354488,
+      -4.82553568808415
+    ],
+    "revised": -5.290615819591211,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -5.523315950894672,
+      -3.893735566679799
+    ],
+    "unanimous_oriented_rows": 6,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 72,
+    "difference": -2.8578307325694974,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B02_H1_high_increase",
+    "original": 7.527354031995851,
+    "prior_envelope": [
+      4.240651308186569,
+      4.7221900452804615
+    ],
+    "revised": 4.669523299426354,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      3.2638954500022113,
+      5.0729227766833915
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 80,
+    "difference": 3.1919738831172983,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B02_H2_high_decrease",
+    "original": -10.81507685470118,
+    "prior_envelope": [
+      -7.7144936796151615,
+      -6.939529050377298
+    ],
+    "revised": -7.623102971583882,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -7.703345148002368,
+      -5.694760528038983
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 80,
+    "difference": -4.8629481517821365,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B02_H2_high_increase",
+    "original": 14.12557400947441,
+    "prior_envelope": [
+      8.068653863443123,
+      9.460836692192649
+    ],
+    "revised": 9.262625857692274,
+    "rows": 12,
+    "scale": "B",
+    "simulation_percentiles": [
+      7.3308868119891235,
+      9.373860496487687
+    ],
+    "unanimous_oriented_rows": 11,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 80,
+    "difference": 2.0462410057268094,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B02_T1_high_decrease",
+    "original": -8.088015429720123,
+    "prior_envelope": [
+      -6.1181125891304,
+      -5.448122481430223
+    ],
+    "revised": -6.0417744239933135,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -6.358623852211478,
+      -4.595420226939472
+    ],
+    "unanimous_oriented_rows": 8,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 80,
+    "difference": -4.456370556619543,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B02_T1_high_increase",
+    "original": 13.70414687583279,
+    "prior_envelope": [
+      7.629987210786534,
+      9.583525197114868
+    ],
+    "revised": 9.247776319213246,
+    "rows": 12,
+    "scale": "B",
+    "simulation_percentiles": [
+      6.968807395054323,
+      8.987310267747882
+    ],
+    "unanimous_oriented_rows": 10,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 80,
+    "difference": 1.9106319809904022,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B02_T2_high_decrease",
+    "original": -8.908054170435554,
+    "prior_envelope": [
+      -7.079005600703989,
+      -6.303923685284886
+    ],
+    "revised": -6.997422189445151,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -7.3727146765716824,
+      -5.312151708921851
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 64,
+    "difference": -4.968943304587157,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B02_T2_high_increase",
+    "original": 15.604128467079775,
+    "prior_envelope": [
+      7.70255202761125,
+      11.725255327197898
+    ],
+    "revised": 10.635185162492618,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      7.946324103988137,
+      10.667232888490183
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 64
+  },
+  {
+    "attempts": 72,
+    "difference": 0.2126236683240763,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B02_R1_high_decrease",
+    "original": -2.9528810784808637,
+    "prior_envelope": [
+      -2.76776178167992,
+      -2.5206655219540006
+    ],
+    "revised": -2.7402574101567874,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      -3.7054723607706403,
+      -1.9102471647909833
+    ],
+    "unanimous_oriented_rows": 4,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 64,
+    "difference": -3.41212154839185,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B02_R1_high_increase",
+    "original": 7.837686316410961,
+    "prior_envelope": [
+      3.7557544724186056,
+      4.517639721605847
+    ],
+    "revised": 4.425564768019111,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      2.773791785688631,
+      4.430353174395982
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 64
+  },
+  {
+    "attempts": 72,
+    "difference": 1.6659057755742923,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B02_R2_high_decrease",
+    "original": -4.946289180126226,
+    "prior_envelope": [
+      -3.338746377841943,
+      -2.847926879802406
+    ],
+    "revised": -3.280383404551934,
+    "rows": 12,
+    "scale": "B",
+    "simulation_percentiles": [
+      -3.691866044162632,
+      -2.0995080027322732
+    ],
+    "unanimous_oriented_rows": 11,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": -2.602782857347731,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B02_R2_high_increase",
+    "original": 7.138685843745111,
+    "prior_envelope": [
+      4.0750789746178135,
+      4.590939892072526
+    ],
+    "revised": 4.53590298639738,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      3.084029531242784,
+      4.678998678741621
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 64,
+    "difference": 3.3243272926500995,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B03_U1_high_decrease",
+    "original": -7.030271526954913,
+    "prior_envelope": [
+      -3.7587187675000275,
+      -3.2969893667316468
+    ],
+    "revised": -3.705944234304814,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -4.023144832220302,
+      -2.364573241148013
+    ],
+    "unanimous_oriented_rows": 10,
+    "upper_likelihood_unbounded": false,
+    "valid": 64
+  },
+  {
+    "attempts": 88,
+    "difference": -2.7705355648488426,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B03_U1_high_increase",
+    "original": 6.041787007440788,
+    "prior_envelope": [
+      2.8253106293021744,
+      3.3327215117342286
+    ],
+    "revised": 3.2712514425919452,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      2.225335593454879,
+      3.6135842590916782
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 88
+  },
+  {
+    "attempts": 80,
+    "difference": 2.143241491816938,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B03_U2_high_decrease",
+    "original": -5.844124021383793,
+    "prior_envelope": [
+      -3.7341860581100654,
+      -3.423462327676855
+    ],
+    "revised": -3.7008825295668553,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -3.8529707435439753,
+      -2.438719036734682
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 80,
+    "difference": -5.485944161234412,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B03_U2_high_increase",
+    "original": 11.362585998106795,
+    "prior_envelope": [
+      5.3974109220744495,
+      5.938184053194394
+    ],
+    "revised": 5.876641836872382,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      4.283203722648135,
+      5.810134132082699
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 112,
+    "difference": 4.8556453735035685,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B03_P1_high_decrease",
+    "original": -13.147745977707684,
+    "prior_envelope": [
+      -8.445445878581237,
+      -7.282486372109798
+    ],
+    "revised": -8.292100604204116,
+    "rows": 14,
+    "scale": "B",
+    "simulation_percentiles": [
+      -8.288921172069127,
+      -6.60033990148787
+    ],
+    "unanimous_oriented_rows": 8,
+    "upper_likelihood_unbounded": false,
+    "valid": 112
+  },
+  {
+    "attempts": 72,
+    "difference": -1.7512155894311388,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B03_P1_high_increase",
+    "original": 5.879966608741625,
+    "prior_envelope": [
+      3.6930583341820857,
+      4.190246322781557
+    ],
+    "revised": 4.128751019310486,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      3.0595454326362455,
+      4.85466739982377
+    ],
+    "unanimous_oriented_rows": 6,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": 5.747182864447094,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B03_P2_high_decrease",
+    "original": -15.630779883666857,
+    "prior_envelope": [
+      -10.026900361275764,
+      -8.883692194136152
+    ],
+    "revised": -9.883597019219764,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -9.794010737424639,
+      -7.600361819056593
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 88,
+    "difference": -2.744705787836293,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B03_P2_high_increase",
+    "original": 6.969631960509223,
+    "prior_envelope": [
+      3.6860708207625787,
+      4.303299939585279
+    ],
+    "revised": 4.22492617267293,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      3.1806688078274314,
+      4.743813759237057
+    ],
+    "unanimous_oriented_rows": 6,
+    "upper_likelihood_unbounded": false,
+    "valid": 88
+  },
+  {
+    "attempts": 72,
+    "difference": 1.700324233693669,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B03_H1_high_decrease",
+    "original": -7.058109350783223,
+    "prior_envelope": [
+      -5.4365500836992116,
+      -4.818798341138799
+    ],
+    "revised": -5.357785117089554,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -6.047568319903332,
+      -4.064795258098036
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 80,
+    "difference": -3.6934220472265036,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B03_H1_high_increase",
+    "original": 10.146163073411433,
+    "prior_envelope": [
+      5.727265149247017,
+      6.5452031008242
+    ],
+    "revised": 6.452741026184929,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      4.663746575498176,
+      6.673008540814516
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 80,
+    "difference": 5.572893029556363,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B03_H2_high_decrease",
+    "original": -12.060006471144607,
+    "prior_envelope": [
+      -6.624621778581722,
+      -5.602293157091566
+    ],
+    "revised": -6.487113441588244,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -6.684528360019469,
+      -4.778357272771818
+    ],
+    "unanimous_oriented_rows": 8,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 80,
+    "difference": -7.8617253694773925,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B03_H2_high_increase",
+    "original": 17.2844591944867,
+    "prior_envelope": [
+      8.433387329903896,
+      9.542901754711922
+    ],
+    "revised": 9.422733825009308,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      6.881128775388312,
+      9.073000491184004
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 80,
+    "difference": 5.33104861739628,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B03_T1_high_decrease",
+    "original": -12.760240693077561,
+    "prior_envelope": [
+      -7.583691149550019,
+      -6.441941533505289
+    ],
+    "revised": -7.429192075681281,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -7.515190375698097,
+      -5.738813724169895
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 80,
+    "difference": -4.758548449731068,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B03_T1_high_increase",
+    "original": 11.703526482945756,
+    "prior_envelope": [
+      6.038799167857292,
+      7.0672196845869175
+    ],
+    "revised": 6.944978033214689,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      5.18735288811394,
+      7.310269735757088
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 80,
+    "difference": 5.160550523410897,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B03_T2_high_decrease",
+    "original": -12.374415302947328,
+    "prior_envelope": [
+      -7.405446951910702,
+      -6.116885879845164
+    ],
+    "revised": -7.213864779536432,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -7.410488615084377,
+      -5.527438008701378
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 80,
+    "difference": -5.899649386460178,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B03_T2_high_increase",
+    "original": 13.259557067090581,
+    "prior_envelope": [
+      6.528450170109812,
+      7.472253368879903
+    ],
+    "revised": 7.359907680630403,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      5.554703565741132,
+      7.6317000610785275
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 80,
+    "difference": 0.9711745892831312,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B03_R1_high_decrease",
+    "original": -3.1803804214584432,
+    "prior_envelope": [
+      -2.2230149807389106,
+      -2.0947446161625685
+    ],
+    "revised": -2.209205832175312,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -2.67340505979185,
+      -1.4358996402930055
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 72,
+    "difference": -4.672656692233366,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B03_R1_high_increase",
+    "original": 9.8994169793341,
+    "prior_envelope": [
+      4.626003113691394,
+      5.296549054233421
+    ],
+    "revised": 5.226760287100735,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      3.5265009375668175,
+      5.273337579347132
+    ],
+    "unanimous_oriented_rows": 6,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": 0.5152423263256609,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B03_R2_high_decrease",
+    "original": -3.750781650380042,
+    "prior_envelope": [
+      -3.2691431432179727,
+      -2.96429917346717
+    ],
+    "revised": -3.2355393240543813,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -3.9257104926366546,
+      -2.3116959901709326
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 80,
+    "difference": -3.411668495809281,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B03_R2_high_increase",
+    "original": 6.862081848091347,
+    "prior_envelope": [
+      3.1246870343933364,
+      3.491079134743389
+    ],
+    "revised": 3.4504133522820664,
+    "rows": 12,
+    "scale": "B",
+    "simulation_percentiles": [
+      2.1813749197007586,
+      3.496046817890286
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 80,
+    "difference": 1.2751922858901912,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B04_U1_high_decrease",
+    "original": -4.646818985640901,
+    "prior_envelope": [
+      -3.4001881565201257,
+      -3.133249185853863
+    ],
+    "revised": -3.37162669975071,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -3.7792877687771496,
+      -2.346694074981702
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 72,
+    "difference": -1.1150395870133982,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B04_U1_high_increase",
+    "original": 5.64249265729107,
+    "prior_envelope": [
+      4.122504077169562,
+      4.578913501512352
+    ],
+    "revised": 4.527453070277672,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      3.3902593357978703,
+      5.101974535980035
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 64,
+    "difference": 0.383990748685616,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B04_U2_high_decrease",
+    "original": -3.922118590865339,
+    "prior_envelope": [
+      -3.5876690482476965,
+      -3.1784809149216358
+    ],
+    "revised": -3.538127842179723,
+    "rows": 6,
+    "scale": "B",
+    "simulation_percentiles": [
+      -4.37748739649226,
+      -2.607495312922281
+    ],
+    "unanimous_oriented_rows": 4,
+    "upper_likelihood_unbounded": false,
+    "valid": 64
+  },
+  {
+    "attempts": 72,
+    "difference": -2.9888576370836777,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B04_U2_high_increase",
+    "original": 8.489080102232448,
+    "prior_envelope": [
+      4.97761490208242,
+      5.563866149396087
+    ],
+    "revised": 5.50022246514877,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      4.058089507581602,
+      6.053754735412889
+    ],
+    "unanimous_oriented_rows": 3,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": 4.536305034812711,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B04_P1_high_decrease",
+    "original": -11.866538725698618,
+    "prior_envelope": [
+      -7.448632457605259,
+      -6.533663961042628
+    ],
+    "revised": -7.3302336908859065,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -7.229187856678475,
+      -5.3580769512603625
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 64,
+    "difference": -0.8858062392068873,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B04_P1_high_increase",
+    "original": 3.9917627614157456,
+    "prior_envelope": [
+      2.822668441836706,
+      3.143054736719508
+    ],
+    "revised": 3.1059565222088583,
+    "rows": 6,
+    "scale": "B",
+    "simulation_percentiles": [
+      2.143274160134058,
+      3.728460875840275
+    ],
+    "unanimous_oriented_rows": 2,
+    "upper_likelihood_unbounded": false,
+    "valid": 64
+  },
+  {
+    "attempts": 72,
+    "difference": 5.011072892791624,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B04_P2_high_decrease",
+    "original": -12.922220365639003,
+    "prior_envelope": [
+      -8.009170041614544,
+      -7.091686369394607
+    ],
+    "revised": -7.911147472847379,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      -7.882930169085396,
+      -5.7230233544653055
+    ],
+    "unanimous_oriented_rows": 6,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 80,
+    "difference": -0.48372737023012613,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B04_P2_high_increase",
+    "original": 4.137504901243865,
+    "prior_envelope": [
+      3.3121184475884062,
+      3.6997103509267877
+    ],
+    "revised": 3.653777531013739,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      2.822753703804372,
+      4.385427383681145
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 72,
+    "difference": 3.974008999177255,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B04_H1_high_decrease",
+    "original": -11.296139986809008,
+    "prior_envelope": [
+      -7.457491670525241,
+      -6.298400654495958
+    ],
+    "revised": -7.322130987631753,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      -7.536126655897146,
+      -5.08361593933356
+    ],
+    "unanimous_oriented_rows": 6,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": -2.8769864932034164,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B04_H1_high_increase",
+    "original": 8.582850848477664,
+    "prior_envelope": [
+      5.162584220629768,
+      5.7753116601086365
+    ],
+    "revised": 5.705864355274247,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      4.064462669683538,
+      5.769510297885316
+    ],
+    "unanimous_oriented_rows": 4,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": 2.4497375631726523,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B04_H2_high_decrease",
+    "original": -9.709068516600224,
+    "prior_envelope": [
+      -7.359404098163144,
+      -6.533127070014062
+    ],
+    "revised": -7.259330953427572,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      -7.412976505002558,
+      -5.4375552207251685
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": -6.8929360120684215,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B04_H2_high_increase",
+    "original": 17.37184503531666,
+    "prior_envelope": [
+      9.183471900132153,
+      10.69408983755819
+    ],
+    "revised": 10.478909023248239,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      7.9620933530962095,
+      10.185959134468133
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 80,
+    "difference": 1.88347053543795,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B04_T1_high_decrease",
+    "original": -8.357400900380162,
+    "prior_envelope": [
+      -6.538046926334998,
+      -5.932994382562476
+    ],
+    "revised": -6.473930364942212,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -6.904587733213866,
+      -5.04556225950261
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 72,
+    "difference": -4.279471356508358,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B04_T1_high_increase",
+    "original": 13.60404517986921,
+    "prior_envelope": [
+      8.061367638428564,
+      9.526865887410107
+    ],
+    "revised": 9.324573823360852,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      6.909694321469297,
+      9.256627168377037
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 80,
+    "difference": 2.451122401975087,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B04_T2_high_decrease",
+    "original": -7.97871742194216,
+    "prior_envelope": [
+      -5.585143625151939,
+      -5.089369792842814
+    ],
+    "revised": -5.527595019967073,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -5.926735114907547,
+      -4.282545635259151
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 72,
+    "difference": -4.168515416766366,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B04_T2_high_increase",
+    "original": 11.003161605483884,
+    "prior_envelope": [
+      5.947365601182387,
+      6.96889498465899
+    ],
+    "revised": 6.834646188717518,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      5.06612119726708,
+      7.362099177896941
+    ],
+    "unanimous_oriented_rows": 8,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": 0.3339326570381229,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B04_R1_high_decrease",
+    "original": -4.250534886524782,
+    "prior_envelope": [
+      -3.9607146013647045,
+      -3.5800905495718487
+    ],
+    "revised": -3.9166022294866587,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      -4.773729033458434,
+      -3.048502398210797
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": -3.1220096798772996,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B04_R1_high_increase",
+    "original": 8.929955617660378,
+    "prior_envelope": [
+      5.252629147148658,
+      5.877654564241554
+    ],
+    "revised": 5.807945937783078,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      4.160897579097175,
+      5.609771431043298
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": 0.4710289258254483,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B04_R2_high_decrease",
+    "original": -2.810792154191995,
+    "prior_envelope": [
+      -2.3592396156230855,
+      -2.1804098610788696
+    ],
+    "revised": -2.3397632283665466,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -3.0941021187438147,
+      -1.591052596464799
+    ],
+    "unanimous_oriented_rows": 6,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": -4.736047449798252,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B04_R2_high_increase",
+    "original": 9.796811776235621,
+    "prior_envelope": [
+      4.596433898603138,
+      5.1170262129404085
+    ],
+    "revised": 5.060764326437369,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      3.4030469779001704,
+      5.043137457160225
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": 1.774967699083347,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B05_U1_high_decrease",
+    "original": -5.248209829270637,
+    "prior_envelope": [
+      -3.516982236664001,
+      -3.128176532781906
+    ],
+    "revised": -3.47324213018729,
+    "rows": 12,
+    "scale": "B",
+    "simulation_percentiles": [
+      -3.702219662023538,
+      -2.311482691634521
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": -4.1948883250191145,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B05_U1_high_increase",
+    "original": 12.680109290345044,
+    "prior_envelope": [
+      7.515983990069258,
+      8.593260610233271
+    ],
+    "revised": 8.48522096532593,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      6.038145467836278,
+      8.398455651483834
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 64,
+    "difference": 3.0265855849609817,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B05_U2_high_decrease",
+    "original": -7.455400488640294,
+    "prior_envelope": [
+      -4.498986976252067,
+      -3.897045469206681
+    ],
+    "revised": -4.428814903679312,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -4.527690123475029,
+      -3.0861336229625196
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 64
+  },
+  {
+    "attempts": 72,
+    "difference": -3.500882429178727,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B05_U2_high_increase",
+    "original": 9.761439650307315,
+    "prior_envelope": [
+      5.481950151399335,
+      6.359771906193267
+    ],
+    "revised": 6.260557221128588,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      4.571085111510556,
+      6.459084562742126
+    ],
+    "unanimous_oriented_rows": 6,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 88,
+    "difference": 5.32684673410324,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B05_P1_high_decrease",
+    "original": -14.079652420386779,
+    "prior_envelope": [
+      -8.928880062661518,
+      -7.374722702061971
+    ],
+    "revised": -8.752805686283539,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -8.543385958471543,
+      -6.526445060267838
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 88
+  },
+  {
+    "attempts": 72,
+    "difference": -1.2223575518298775,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B05_P1_high_increase",
+    "original": 4.684831418780419,
+    "prior_envelope": [
+      3.1818456348715562,
+      3.4967202857471835
+    ],
+    "revised": 3.4624738669505417,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      2.37406474941855,
+      3.8479983359723104
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": 6.389735816821437,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B05_P2_high_decrease",
+    "original": -16.04270313069864,
+    "prior_envelope": [
+      -9.820709556851137,
+      -8.46465907044959
+    ],
+    "revised": -9.652967313877204,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -9.53880321877626,
+      -7.177255018891525
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 80,
+    "difference": -3.167174857718538,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B05_P2_high_increase",
+    "original": 8.646556707248516,
+    "prior_envelope": [
+      4.893854385007228,
+      5.558751799059983
+    ],
+    "revised": 5.479381849529978,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      4.0487273794883185,
+      5.851903165315815
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 80,
+    "difference": 5.067411778269169,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B05_H1_high_decrease",
+    "original": -12.86689084930727,
+    "prior_envelope": [
+      -7.98124215363306,
+      -6.289936521139076
+    ],
+    "revised": -7.799479071038101,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      -7.72223033980564,
+      -5.578901855292263
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 72,
+    "difference": -3.3416956032189686,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B05_H1_high_increase",
+    "original": 8.147997529262469,
+    "prior_envelope": [
+      4.191282933433508,
+      4.903971932250877
+    ],
+    "revised": 4.8063019260435,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      3.4029835773717063,
+      5.515148037158103
+    ],
+    "unanimous_oriented_rows": 4,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": 6.242601629693725,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B05_H2_high_decrease",
+    "original": -14.865528851170838,
+    "prior_envelope": [
+      -8.72629860496058,
+      -7.707605658215851
+    ],
+    "revised": -8.622927221477113,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      -8.326562441283782,
+      -6.185568965399
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 80,
+    "difference": -6.599472464413811,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B05_H2_high_increase",
+    "original": 15.456004916673487,
+    "prior_envelope": [
+      7.925652874823768,
+      8.966866861449637
+    ],
+    "revised": 8.856532452259676,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      6.474727474422084,
+      8.432394556535073
+    ],
+    "unanimous_oriented_rows": 10,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 72,
+    "difference": 4.393726572045064,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B05_T1_high_decrease",
+    "original": -9.566922067726495,
+    "prior_envelope": [
+      -5.244421425217145,
+      -4.66878178539388
+    ],
+    "revised": -5.173195495681431,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      -5.532962163514845,
+      -3.8828328217563373
+    ],
+    "unanimous_oriented_rows": 6,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 80,
+    "difference": -4.812579304261581,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B05_T1_high_increase",
+    "original": 12.002971658913866,
+    "prior_envelope": [
+      6.253942007811752,
+      7.315979138400384
+    ],
+    "revised": 7.190392354652285,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      5.167311241090579,
+      7.181638685484972
+    ],
+    "unanimous_oriented_rows": 10,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 72,
+    "difference": 1.558141894763013,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B05_T2_high_decrease",
+    "original": -5.886270112238323,
+    "prior_envelope": [
+      -4.3867693582165455,
+      -3.907901275987698
+    ],
+    "revised": -4.32812821747531,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -5.063086590686992,
+      -3.3577299454881944
+    ],
+    "unanimous_oriented_rows": 8,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": -2.626718379865517,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B05_T2_high_increase",
+    "original": 9.365155885442807,
+    "prior_envelope": [
+      5.896705072309422,
+      6.867643531531913
+    ],
+    "revised": 6.73843750557729,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      5.127633418911645,
+      7.5131706671308125
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 64,
+    "difference": 0.07240210417394133,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B05_R1_high_decrease",
+    "original": -2.3154795909372634,
+    "prior_envelope": [
+      -2.2675049671007783,
+      -2.0521188910429546
+    ],
+    "revised": -2.243077486763322,
+    "rows": 6,
+    "scale": "B",
+    "simulation_percentiles": [
+      -3.0889286505986657,
+      -1.4464300955645997
+    ],
+    "unanimous_oriented_rows": 3,
+    "upper_likelihood_unbounded": false,
+    "valid": 64
+  },
+  {
+    "attempts": 88,
+    "difference": -2.671301492154412,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B05_R1_high_increase",
+    "original": 5.981103853620938,
+    "prior_envelope": [
+      3.015044818728771,
+      3.3467201654209537
+    ],
+    "revised": 3.3098023614665264,
+    "rows": 12,
+    "scale": "B",
+    "simulation_percentiles": [
+      2.1504906783168396,
+      3.3563033003328373
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 88
+  },
+  {
+    "attempts": 72,
+    "difference": 5.898250042889972,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B05_R2_high_decrease",
+    "original": -9.752870377078649,
+    "prior_envelope": [
+      -3.8919032050910825,
+      -3.555746608088336
+    ],
+    "revised": -3.8546203341886778,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      -3.937486409012518,
+      -2.4846315444384004
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 80,
+    "difference": -2.866336779702166,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B05_R2_high_increase",
+    "original": 6.429256193672629,
+    "prior_envelope": [
+      3.2210182113987917,
+      3.6059553736052243
+    ],
+    "revised": 3.5629194139704627,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      2.2857452819092163,
+      3.7104274591570134
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 80,
+    "difference": 1.4666616969047093,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B06_U1_high_decrease",
+    "original": -6.338294035838343,
+    "prior_envelope": [
+      -4.918785274639805,
+      -4.481503835639725
+    ],
+    "revised": -4.871632338933634,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -5.129357088780997,
+      -3.5532829738367835
+    ],
+    "unanimous_oriented_rows": 6,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 72,
+    "difference": -2.9832309647020523,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B06_U1_high_increase",
+    "original": 8.416989284521744,
+    "prior_envelope": [
+      4.313072953746844,
+      5.6307382323937585
+    ],
+    "revised": 5.433758319819692,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      3.7378500467208786,
+      5.6113149327973595
+    ],
+    "unanimous_oriented_rows": 4,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 80,
+    "difference": 1.1003119348791204,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B06_U2_high_decrease",
+    "original": -5.107933759599887,
+    "prior_envelope": [
+      -4.036471835515568,
+      -3.7678263063047073
+    ],
+    "revised": -4.007621824720767,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -4.283304801382329,
+      -2.945456517048292
+    ],
+    "unanimous_oriented_rows": 6,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 72,
+    "difference": -3.495844583485402,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B06_U2_high_increase",
+    "original": 11.873613788516902,
+    "prior_envelope": [
+      7.505322986804635,
+      8.48447578545056
+    ],
+    "revised": 8.3777692050315,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      6.460418338524033,
+      8.473557214225535
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": 4.21496338238652,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B06_P1_high_decrease",
+    "original": -10.387151964805426,
+    "prior_envelope": [
+      -6.260386623770431,
+      -5.5540198398735425
+    ],
+    "revised": -6.172188582418906,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -6.171807608151485,
+      -4.353036479401724
+    ],
+    "unanimous_oriented_rows": 7,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 80,
+    "difference": -1.5369496652387955,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B06_P1_high_increase",
+    "original": 6.817385083445841,
+    "prior_envelope": [
+      4.773967119925601,
+      5.351143529866286
+    ],
+    "revised": 5.280435418207046,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      4.098468047401637,
+      5.766950230853391
+    ],
+    "unanimous_oriented_rows": 6,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 80,
+    "difference": 3.8725847703284,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B06_P2_high_decrease",
+    "original": -12.238058568342412,
+    "prior_envelope": [
+      -8.452997839180284,
+      -7.689560124369486
+    ],
+    "revised": -8.365473798014012,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -8.39985465144716,
+      -6.383764183794085
+    ],
+    "unanimous_oriented_rows": 8,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 72,
+    "difference": -0.0032236168472747906,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B06_P2_high_increase",
+    "original": 2.8242187039239064,
+    "prior_envelope": [
+      2.548392001469349,
+      2.856297003335414
+    ],
+    "revised": 2.8209950870766316,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      2.0326272932830034,
+      3.5918902203255874
+    ],
+    "unanimous_oriented_rows": 3,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": 2.9978434894737473,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B06_H1_high_decrease",
+    "original": -9.151183088500238,
+    "prior_envelope": [
+      -6.2388844709489115,
+      -5.485660252384481
+    ],
+    "revised": -6.1533395990264905,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      -6.613268725724999,
+      -4.4388160104648415
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": -2.324837705434523,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B06_H1_high_increase",
+    "original": 9.645033339476866,
+    "prior_envelope": [
+      5.844317030186813,
+      7.51108755500107
+    ],
+    "revised": 7.320195634042343,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      5.400484909550728,
+      7.874986915491882
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": 3.1504263117668962,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B06_H2_high_decrease",
+    "original": -8.652022217585408,
+    "prior_envelope": [
+      -5.565965564867161,
+      -5.001253160920086
+    ],
+    "revised": -5.501595905818512,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      -5.599912245741237,
+      -3.9554515661290823
+    ],
+    "unanimous_oriented_rows": 6,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": -5.533121306958948,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B06_H2_high_increase",
+    "original": 14.9992350099256,
+    "prior_envelope": [
+      7.211854458763453,
+      9.824377400298449
+    ],
+    "revised": 9.466113702966652,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      6.748311529257239,
+      9.13021265027249
+    ],
+    "unanimous_oriented_rows": 8,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": 1.5560899762619345,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B06_T1_high_decrease",
+    "original": -5.9656070739515865,
+    "prior_envelope": [
+      -4.531286690075874,
+      -3.6040886766686566
+    ],
+    "revised": -4.409517097689652,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      -4.747304008846582,
+      -3.0775602801269657
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": -2.498021079154685,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B06_T1_high_increase",
+    "original": 10.157047150699187,
+    "prior_envelope": [
+      6.331245018258186,
+      7.891228689323343
+    ],
+    "revised": 7.659026071544502,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      5.797168370857388,
+      8.214503690438573
+    ],
+    "unanimous_oriented_rows": 9,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 72,
+    "difference": 1.5586965549316378,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B06_T2_high_decrease",
+    "original": -6.494894052474605,
+    "prior_envelope": [
+      -5.100441155866472,
+      -3.926937352573735
+    ],
+    "revised": -4.936197497542967,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      -5.4180774552298265,
+      -3.6191504357011257
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 88,
+    "difference": -5.450952519981135,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B06_T2_high_increase",
+    "original": 15.493633335086487,
+    "prior_envelope": [
+      8.33676421787335,
+      10.339325109196032
+    ],
+    "revised": 10.042680815105353,
+    "rows": 12,
+    "scale": "B",
+    "simulation_percentiles": [
+      7.5167835319628615,
+      9.680584541565151
+    ],
+    "unanimous_oriented_rows": 10,
+    "upper_likelihood_unbounded": false,
+    "valid": 88
+  },
+  {
+    "attempts": 64,
+    "difference": 0.8558016080036386,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B06_R1_high_decrease",
+    "original": -3.237453080653329,
+    "prior_envelope": [
+      -2.410300985089053,
+      -2.1599653807528147
+    ],
+    "revised": -2.3816514726496902,
+    "rows": 10,
+    "scale": "B",
+    "simulation_percentiles": [
+      -2.9179864328210297,
+      -1.4401289900371088
+    ],
+    "unanimous_oriented_rows": 8,
+    "upper_likelihood_unbounded": false,
+    "valid": 64
+  },
+  {
+    "attempts": 72,
+    "difference": -3.106431919768009,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B06_R1_high_increase",
+    "original": 8.60323641643028,
+    "prior_envelope": [
+      4.908390567292278,
+      5.569344705910591
+    ],
+    "revised": 5.4968044966622704,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      4.032253983951963,
+      5.918656032624122
+    ],
+    "unanimous_oriented_rows": 6,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 80,
+    "difference": 1.5465914143756745,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B06_R2_high_decrease",
+    "original": -4.973923369753033,
+    "prior_envelope": [
+      -3.5003195129557305,
+      -2.915947388398634
+    ],
+    "revised": -3.4273319553773582,
+    "rows": 12,
+    "scale": "B",
+    "simulation_percentiles": [
+      -3.5234548891763526,
+      -2.2663946537171706
+    ],
+    "unanimous_oriented_rows": 8,
+    "upper_likelihood_unbounded": false,
+    "valid": 80
+  },
+  {
+    "attempts": 72,
+    "difference": -0.9982196659663378,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_B06_R2_high_increase",
+    "original": 3.809359011712508,
+    "prior_envelope": [
+      2.604644057711601,
+      2.8363380370993183
+    ],
+    "revised": 2.81113934574617,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      2.0766050685219013,
+      3.418577631963854
+    ],
+    "unanimous_oriented_rows": 4,
+    "upper_likelihood_unbounded": false,
+    "valid": 72
+  },
+  {
+    "attempts": 44,
+    "difference": -0.17036892591825914,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B01_U",
+    "original": 0.24499618208006038,
+    "prior_envelope": [
+      0.04810595859739605,
+      0.07777498513353365
+    ],
+    "revised": 0.07462725616180126,
+    "rows": 4,
+    "scale": "B",
+    "simulation_percentiles": [
+      -0.5657771025813834,
+      0.5691740426832007
+    ],
+    "unanimous_oriented_rows": 0,
+    "upper_likelihood_unbounded": false,
+    "valid": 44
+  },
+  {
+    "attempts": 52,
+    "difference": -0.4411814003909884,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B01_P",
+    "original": 1.4881022029909097,
+    "prior_envelope": [
+      0.9512260183824692,
+      1.0583485964669073
+    ],
+    "revised": 1.0469208025999213,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      0.2520567357832781,
+      1.6484636520897544
+    ],
+    "unanimous_oriented_rows": 3,
+    "upper_likelihood_unbounded": false,
+    "valid": 52
+  },
+  {
+    "attempts": 44,
+    "difference": -0.2910750967525628,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B01_H",
+    "original": 1.5832665004188,
+    "prior_envelope": [
+      1.1474410061698486,
+      1.3104773946536674
+    ],
+    "revised": 1.2921914036662372,
+    "rows": 4,
+    "scale": "B",
+    "simulation_percentiles": [
+      0.6104222205858663,
+      2.005352824944036
+    ],
+    "unanimous_oriented_rows": 2,
+    "upper_likelihood_unbounded": false,
+    "valid": 44
+  },
+  {
+    "attempts": 44,
+    "difference": -0.2910750967525628,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B01_T",
+    "original": 1.5832665004188,
+    "prior_envelope": [
+      1.1474410061698486,
+      1.3104773946536674
+    ],
+    "revised": 1.2921914036662372,
+    "rows": 4,
+    "scale": "B",
+    "simulation_percentiles": [
+      0.5641887376892061,
+      2.0675118837915423
+    ],
+    "unanimous_oriented_rows": 2,
+    "upper_likelihood_unbounded": false,
+    "valid": 44
+  },
+  {
+    "attempts": 52,
+    "difference": -0.23337096409366975,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B01_R",
+    "original": 0.9144457283693126,
+    "prior_envelope": [
+      0.613863268501015,
+      0.6891411391558112
+    ],
+    "revised": 0.6810747642756428,
+    "rows": 6,
+    "scale": "B",
+    "simulation_percentiles": [
+      0.04914431697539882,
+      1.2670960377627378
+    ],
+    "unanimous_oriented_rows": 3,
+    "upper_likelihood_unbounded": false,
+    "valid": 52
+  },
+  {
+    "attempts": 44,
+    "difference": 0.03367286259993224,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B02_U",
+    "original": -0.5161147703462889,
+    "prior_envelope": [
+      -0.48446470996568497,
+      -0.46606791487077043
+    ],
+    "revised": -0.4824419077463567,
+    "rows": 4,
+    "scale": "B",
+    "simulation_percentiles": [
+      -1.3010930595577166,
+      0.18107884239200486
+    ],
+    "unanimous_oriented_rows": 1,
+    "upper_likelihood_unbounded": false,
+    "valid": 44
+  },
+  {
+    "attempts": 44,
+    "difference": -0.06647074350512971,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B02_P",
+    "original": 0.7707737391402248,
+    "prior_envelope": [
+      0.6250444972913648,
+      0.7139184382719026
+    ],
+    "revised": 0.7043029956350951,
+    "rows": 4,
+    "scale": "B",
+    "simulation_percentiles": [
+      -0.018138223527134553,
+      1.3583546280018144
+    ],
+    "unanimous_oriented_rows": 0,
+    "upper_likelihood_unbounded": false,
+    "valid": 43
+  },
+  {
+    "attempts": 44,
+    "difference": -0.06341411047729087,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B02_H",
+    "original": 0.19516353204751413,
+    "prior_envelope": [
+      0.10089867724751234,
+      0.1354149277878036
+    ],
+    "revised": 0.13174942157022326,
+    "rows": 4,
+    "scale": "B",
+    "simulation_percentiles": [
+      -0.6134715440119112,
+      0.733158074835771
+    ],
+    "unanimous_oriented_rows": 1,
+    "upper_likelihood_unbounded": false,
+    "valid": 44
+  },
+  {
+    "attempts": 44,
+    "difference": -0.03248250454491153,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B02_T",
+    "original": 0.5913541170626192,
+    "prior_envelope": [
+      0.49341518731478684,
+      0.5667800367199523
+    ],
+    "revised": 0.5588716125177077,
+    "rows": 4,
+    "scale": "B",
+    "simulation_percentiles": [
+      -0.16968305490534366,
+      1.3275990874975192
+    ],
+    "unanimous_oriented_rows": 1,
+    "upper_likelihood_unbounded": false,
+    "valid": 44
+  },
+  {
+    "attempts": 44,
+    "difference": -0.06341411047729087,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B02_R",
+    "original": 0.19516353204751413,
+    "prior_envelope": [
+      0.10089867724751234,
+      0.1354149277878036
+    ],
+    "revised": 0.13174942157022326,
+    "rows": 4,
+    "scale": "B",
+    "simulation_percentiles": [
+      -0.5525576955147985,
+      0.7508603524391554
+    ],
+    "unanimous_oriented_rows": 1,
+    "upper_likelihood_unbounded": false,
+    "valid": 44
+  },
+  {
+    "attempts": 52,
+    "difference": -0.09437660144084623,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B03_U",
+    "original": 0.08113310125963563,
+    "prior_envelope": [
+      -0.03037797856113919,
+      -0.011243871351985445
+    ],
+    "revised": -0.01324350018121059,
+    "rows": 6,
+    "scale": "B",
+    "simulation_percentiles": [
+      -0.6264495090915472,
+      0.6108907234765856
+    ],
+    "unanimous_oriented_rows": 3,
+    "upper_likelihood_unbounded": false,
+    "valid": 52
+  },
+  {
+    "attempts": 44,
+    "difference": -0.0484047583871563,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B03_P",
+    "original": 0.3198099270116092,
+    "prior_envelope": [
+      0.22964517182995228,
+      0.27638398115237883
+    ],
+    "revised": 0.2714051686244529,
+    "rows": 4,
+    "scale": "B",
+    "simulation_percentiles": [
+      -0.35625527742400165,
+      0.8269133274057278
+    ],
+    "unanimous_oriented_rows": 1,
+    "upper_likelihood_unbounded": false,
+    "valid": 44
+  },
+  {
+    "attempts": 44,
+    "difference": -0.04608734036263702,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B03_H",
+    "original": 0.041899235339463874,
+    "prior_envelope": [
+      -0.025402790167559315,
+      -0.0016774937220123695
+    ],
+    "revised": -0.004188105023173146,
+    "rows": 4,
+    "scale": "B",
+    "simulation_percentiles": [
+      -0.6807712126048289,
+      0.6383686495394683
+    ],
+    "unanimous_oriented_rows": 0,
+    "upper_likelihood_unbounded": false,
+    "valid": 44
+  },
+  {
+    "attempts": 44,
+    "difference": -0.015920103407431774,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B03_T",
+    "original": 0.18188914064453468,
+    "prior_envelope": [
+      0.13258804617516368,
+      0.16994110594317952
+    ],
+    "revised": 0.1659690372371029,
+    "rows": 4,
+    "scale": "B",
+    "simulation_percentiles": [
+      -0.44308989277296834,
+      0.8482929762060157
+    ],
+    "unanimous_oriented_rows": 1,
+    "upper_likelihood_unbounded": false,
+    "valid": 44
+  },
+  {
+    "attempts": 44,
+    "difference": -0.3850064313577204,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B03_R",
+    "original": 1.8011791810292206,
+    "prior_envelope": [
+      1.26157593533373,
+      1.435616257059486
+    ],
+    "revised": 1.4161727496715002,
+    "rows": 4,
+    "scale": "B",
+    "simulation_percentiles": [
+      0.6290963782557482,
+      2.142321896772607
+    ],
+    "unanimous_oriented_rows": 2,
+    "upper_likelihood_unbounded": false,
+    "valid": 44
+  },
+  {
+    "attempts": 44,
+    "difference": -0.30823778685663206,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B04_U",
+    "original": 1.149707697448714,
+    "prior_envelope": [
+      0.7547863721727941,
+      0.851923250806206
+    ],
+    "revised": 0.8414699105920819,
+    "rows": 4,
+    "scale": "B",
+    "simulation_percentiles": [
+      0.07507672275870976,
+      1.3903816028395537
+    ],
+    "unanimous_oriented_rows": 1,
+    "upper_likelihood_unbounded": false,
+    "valid": 44
+  },
+  {
+    "attempts": 44,
+    "difference": -0.12252599984472856,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B04_P",
+    "original": 0.006479542980754422,
+    "prior_envelope": [
+      -0.12867228835339703,
+      -0.11456693136283659
+    ],
+    "revised": -0.11604645686397413,
+    "rows": 4,
+    "scale": "B",
+    "simulation_percentiles": [
+      -0.9500594232185232,
+      0.523230731720947
+    ],
+    "unanimous_oriented_rows": 0,
+    "upper_likelihood_unbounded": false,
+    "valid": 44
+  },
+  {
+    "attempts": 44,
+    "difference": -0.06799583213620392,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B04_H",
+    "original": 0.5284050411812844,
+    "prior_envelope": [
+      0.4046583866283666,
+      0.4670638070894043
+    ],
+    "revised": 0.4604092090450805,
+    "rows": 4,
+    "scale": "B",
+    "simulation_percentiles": [
+      -0.2548493533989567,
+      1.0601600001222105
+    ],
+    "unanimous_oriented_rows": 1,
+    "upper_likelihood_unbounded": false,
+    "valid": 44
+  },
+  {
+    "attempts": 44,
+    "difference": -0.1692403264738882,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B04_T",
+    "original": 0.8808173730145321,
+    "prior_envelope": [
+      0.6361468153962525,
+      0.7206508638192523
+    ],
+    "revised": 0.7115770465406439,
+    "rows": 4,
+    "scale": "B",
+    "simulation_percentiles": [
+      -0.0696872021237561,
+      1.3028378389473123
+    ],
+    "unanimous_oriented_rows": 1,
+    "upper_likelihood_unbounded": false,
+    "valid": 44
+  },
+  {
+    "attempts": 60,
+    "difference": -0.13220124321902438,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B04_R",
+    "original": 0.9041123740200782,
+    "prior_envelope": [
+      0.711241346969704,
+      0.7790339914398742
+    ],
+    "revised": 0.7719111308010538,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      0.16591921492891862,
+      1.3103272293794328
+    ],
+    "unanimous_oriented_rows": 4,
+    "upper_likelihood_unbounded": false,
+    "valid": 60
+  },
+  {
+    "attempts": 44,
+    "difference": -0.04571542816399188,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B05_U",
+    "original": 0.9493734313807439,
+    "prior_envelope": [
+      0.8067518360307651,
+      0.9154394860091956
+    ],
+    "revised": 0.903658003216752,
+    "rows": 4,
+    "scale": "B",
+    "simulation_percentiles": [
+      0.24044732175973577,
+      1.5908472808420748
+    ],
+    "unanimous_oriented_rows": 1,
+    "upper_likelihood_unbounded": false,
+    "valid": 44
+  },
+  {
+    "attempts": 44,
+    "difference": -0.13194410529081757,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B05_P",
+    "original": 0.6635164369722585,
+    "prior_envelope": [
+      0.4691489232077659,
+      0.5390643574820304
+    ],
+    "revised": 0.5315723316814409,
+    "rows": 4,
+    "scale": "B",
+    "simulation_percentiles": [
+      -0.20081806905858024,
+      1.120615538785521
+    ],
+    "unanimous_oriented_rows": 1,
+    "upper_likelihood_unbounded": false,
+    "valid": 44
+  },
+  {
+    "attempts": 52,
+    "difference": 0.0618823076942695,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B05_H",
+    "original": -0.4741977685336913,
+    "prior_envelope": [
+      -0.41345575514296345,
+      -0.40303154289679655
+    ],
+    "revised": -0.4123154608394218,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      -1.0356782285203776,
+      0.17049263850646623
+    ],
+    "unanimous_oriented_rows": 6,
+    "upper_likelihood_unbounded": false,
+    "valid": 52
+  },
+  {
+    "attempts": 52,
+    "difference": -0.06648085520861813,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B05_T",
+    "original": 0.5945778824150473,
+    "prior_envelope": [
+      0.4741987469666691,
+      0.5344703157955989
+    ],
+    "revised": 0.5280970272064291,
+    "rows": 6,
+    "scale": "B",
+    "simulation_percentiles": [
+      -0.11626107364783791,
+      1.1689555465212766
+    ],
+    "unanimous_oriented_rows": 1,
+    "upper_likelihood_unbounded": false,
+    "valid": 52
+  },
+  {
+    "attempts": 44,
+    "difference": -0.06763416988313639,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B05_R",
+    "original": -0.10100244944809536,
+    "prior_envelope": [
+      -0.17697917645395628,
+      -0.1676725272057728
+    ],
+    "revised": -0.16863661933123175,
+    "rows": 4,
+    "scale": "B",
+    "simulation_percentiles": [
+      -0.8951430958433364,
+      0.46527568807653225
+    ],
+    "unanimous_oriented_rows": 0,
+    "upper_likelihood_unbounded": false,
+    "valid": 44
+  },
+  {
+    "attempts": 60,
+    "difference": 0.26245583822144236,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B06_U",
+    "original": 0.5112375996056735,
+    "prior_envelope": [
+      0.7108541811604335,
+      0.7810915574117078
+    ],
+    "revised": 0.7736934378271159,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      0.2633403336417174,
+      1.3643543590718867
+    ],
+    "unanimous_oriented_rows": 2,
+    "upper_likelihood_unbounded": false,
+    "valid": 60
+  },
+  {
+    "attempts": 52,
+    "difference": -0.15243121237146662,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B06_P",
+    "original": 2.236657032999765,
+    "prior_envelope": [
+      1.8846839864377236,
+      2.108763615031715
+    ],
+    "revised": 2.084225820628298,
+    "rows": 6,
+    "scale": "B",
+    "simulation_percentiles": [
+      1.2939666464575907,
+      2.872923669294611
+    ],
+    "unanimous_oriented_rows": 2,
+    "upper_likelihood_unbounded": false,
+    "valid": 52
+  },
+  {
+    "attempts": 44,
+    "difference": 0.3415214852777724,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B06_H",
+    "original": 0.1798281964165671,
+    "prior_envelope": [
+      0.45884128514873623,
+      0.5288804028349278
+    ],
+    "revised": 0.5213496816943395,
+    "rows": 4,
+    "scale": "B",
+    "simulation_percentiles": [
+      -0.0563304834509387,
+      1.2450794883393888
+    ],
+    "unanimous_oriented_rows": 1,
+    "upper_likelihood_unbounded": false,
+    "valid": 43
+  },
+  {
+    "attempts": 60,
+    "difference": 0.27448269284818627,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B06_T",
+    "original": 0.20650102804833534,
+    "prior_envelope": [
+      0.43529398703331734,
+      0.4863354834641388
+    ],
+    "revised": 0.4809837208965216,
+    "rows": 8,
+    "scale": "B",
+    "simulation_percentiles": [
+      -0.05609253811445628,
+      1.0670649824583247
+    ],
+    "unanimous_oriented_rows": 5,
+    "upper_likelihood_unbounded": false,
+    "valid": 60
+  },
+  {
+    "attempts": 44,
+    "difference": 0.3146766896508601,
+    "interval_scope": "Conditional parametric simulation range;no validated95%coverage claim",
+    "lower_likelihood_unbounded": false,
+    "node": "B_neutral_B06_R",
+    "original": 0.48046197584177724,
+    "prior_envelope": [
+      0.7040905365934798,
+      0.8061946865094134
+    ],
+    "revised": 0.7951386654926373,
+    "rows": 4,
+    "scale": "B",
+    "simulation_percentiles": [
+      0.1697600956293364,
+      1.5735566025981638
+    ],
+    "unanimous_oriented_rows": 1,
+    "upper_likelihood_unbounded": false,
+    "valid": 42
+  }
+]

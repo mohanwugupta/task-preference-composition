@@ -1,0 +1,42 @@
+[
+  {
+    "alternative": "combined",
+    "baseline": "without_magnitude",
+    "heldout_scheme": "Primary pair holdout;both regimes linked. Other14fold scores retained but bundle refit uncertainty not asserted.",
+    "refitted_policy_percentiles": [
+      -0.01842353883157668,
+      -0.014948063097952734
+    ],
+    "replicates": 100
+  },
+  {
+    "alternative": "combined",
+    "baseline": "without_voi",
+    "heldout_scheme": "Primary pair holdout;both regimes linked. Other14fold scores retained but bundle refit uncertainty not asserted.",
+    "refitted_policy_percentiles": [
+      -0.0005320825788877714,
+      0.00011159571889620685
+    ],
+    "replicates": 100
+  },
+  {
+    "alternative": "category_behavior",
+    "baseline": "category_voi",
+    "heldout_scheme": "Primary pair holdout;both regimes linked. Other14fold scores retained but bundle refit uncertainty not asserted.",
+    "refitted_policy_percentiles": [
+      0.00859427148259708,
+      0.010428048270278736
+    ],
+    "replicates": 100
+  },
+  {
+    "alternative": "magnitude_likelihood",
+    "baseline": "category_magnitude_voi",
+    "heldout_scheme": "Primary pair holdout;both regimes linked. Other14fold scores retained but bundle refit uncertainty not asserted.",
+    "refitted_policy_percentiles": [
+      -0.0014456162133794,
+      -0.00027272290426544907
+    ],
+    "replicates": 100
+  }
+]

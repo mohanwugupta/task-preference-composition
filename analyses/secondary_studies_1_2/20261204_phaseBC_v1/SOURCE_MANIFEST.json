@@ -1,0 +1,13 @@
+{
+  "artifact_seal": "PACKAGE_SEAL.json",
+  "current_code": "SOURCE_CODE_MANIFEST.json",
+  "epochs": "See SCRATCHPAD.md,source snapshots and evidence/BOOTSTRAP_EQUIVALENT_GRADIENT_RESUME.json;completed historical outputs preserved",
+  "frozen_plan": "source/ANALYSIS_PLAN.md",
+  "main_models": "MAIN_MODEL_FREEZE.json",
+  "network_fallback": false,
+  "original_inputs": "source/INPUT_MANIFEST.json",
+  "predictions": "PREDICTION_BANK_SEAL.json",
+  "previous_commit": "10eaa2cc850c74efb190d3e26a312e453ad71f71",
+  "private_inputs": "Initial export regeneration requires exact original privatecalibration databases/source archives;downstream exported counts and fit parameters preserved",
+  "scientific_index": "FIT_ARTIFACT_INDEX.csv"
+}

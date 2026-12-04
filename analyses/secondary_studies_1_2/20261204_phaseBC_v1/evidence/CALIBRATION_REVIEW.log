@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261204_phaseBC_v1/calibration_review.py", line 48, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261204_phaseBC_v1/calibration_review.py", line 41, in run
+    neutral=f'{cat}_no_change';nv=bank.values['A'][neutral][0] if b is None else bank.increment(b,neutral,'singleton','measured')[0];ns=drawbank.values['A'][neutral] if b is None else drawbank.increment(b,neutral,'singleton','measured');vals=np.r_[vals,nv];ds=np.column_stack([ds,ns]);vv.append(float(np.ptp(vals)));dd.append(np.ptp(ds,1))
+                                  ~~~~~~~~~~~~~~~~^^^^^^^^^
+KeyError: 'U_no_change'

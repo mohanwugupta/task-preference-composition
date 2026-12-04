@@ -1,0 +1,12 @@
+{
+  "common_sensitivity": false,
+  "decline": -0.8437747028254682,
+  "gauge": "Fixed source B task values; decline is estimated on that gauge",
+  "lambda_forced": 0.5835610486168312,
+  "lambda_optional": 0.4901313024654427,
+  "objective": 0.5326325013056271,
+  "position_forced": -0.10521099222416395,
+  "position_forced_score_slope": -0.05260549611208198,
+  "position_model": "Single centered linear physical-position trend per regime; richer terms require an identified amendment",
+  "position_optional": -0.21058310887431347
+}

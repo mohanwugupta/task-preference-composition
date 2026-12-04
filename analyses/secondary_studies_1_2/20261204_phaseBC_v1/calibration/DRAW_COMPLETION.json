@@ -1,0 +1,9 @@
+{
+  "conditional_uncertainty_not_validated_coverage": true,
+  "draws": 400,
+  "new_main_labels_used": false,
+  "raw_new_count_and_link_simulations_saved": true,
+  "selected_hyperparameters_fixed": true,
+  "source_map_refit": true,
+  "unique_source_draws": 200
+}

@@ -1,0 +1,9 @@
+{"event": "information_setting_complete", "setting": "primary_mixture", "score_rows": 420, "seconds": 46.11962745792698}
+{"event": "information_setting_complete", "setting": "primary_point", "score_rows": 840, "seconds": 49.910715790931135}
+{"event": "information_setting_complete", "setting": "singleton_point", "score_rows": 924, "seconds": 52.474415957927704}
+{"event": "information_setting_complete", "setting": "weakened_point", "score_rows": 1008, "seconds": 55.07565091596916}
+{"event": "information_setting_complete", "setting": "mean_point", "score_rows": 1092, "seconds": 57.70532516599633}
+{"event": "information_setting_complete", "setting": "zero_neutral_point", "score_rows": 1176, "seconds": 60.55646162503399}
+{"event": "information_setting_complete", "setting": "common_link_point", "score_rows": 1260, "seconds": 63.44917049992364}
+{"event": "information_setting_complete", "setting": "OLS_bridge_point", "score_rows": 1344, "seconds": 66.13105695799459}
+INFORMATION_FITS_COMPLETE

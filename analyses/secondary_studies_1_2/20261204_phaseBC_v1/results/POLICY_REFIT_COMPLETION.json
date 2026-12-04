@@ -1,0 +1,16 @@
+{
+  "linked_blocks": 3840,
+  "paired_regimes": true,
+  "primary_models": [
+    "without_magnitude",
+    "combined",
+    "without_voi",
+    "category_voi",
+    "category_behavior",
+    "category_magnitude_voi",
+    "magnitude_likelihood"
+  ],
+  "replicates": 100,
+  "source_draws": 32,
+  "source_hyperparameters_not_retuned": true
+}

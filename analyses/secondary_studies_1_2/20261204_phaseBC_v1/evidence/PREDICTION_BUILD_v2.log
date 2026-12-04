@@ -1,0 +1,10 @@
+{"event": "predictors_built", "bridge": "GLS", "model": "transfer", "neutral": "measured", "banks": 4}
+{"event": "predictors_built", "bridge": "GLS", "model": "transfer", "neutral": "zero", "banks": 8}
+{"event": "predictors_built", "bridge": "GLS", "model": "singleton", "neutral": "measured", "banks": 12}
+{"event": "predictors_built", "bridge": "GLS", "model": "singleton", "neutral": "zero", "banks": 16}
+{"event": "predictors_built", "bridge": "GLS", "model": "weakened", "neutral": "measured", "banks": 20}
+{"event": "predictors_built", "bridge": "GLS", "model": "weakened", "neutral": "zero", "banks": 24}
+{"event": "predictors_built", "bridge": "GLS", "model": "mean", "neutral": "measured", "banks": 28}
+{"event": "predictors_built", "bridge": "GLS", "model": "mean", "neutral": "zero", "banks": 32}
+{"event": "predictors_built", "bridge": "OLS", "model": "transfer", "neutral": "measured", "banks": 36}
+PREDICTION_BANK_FROZEN

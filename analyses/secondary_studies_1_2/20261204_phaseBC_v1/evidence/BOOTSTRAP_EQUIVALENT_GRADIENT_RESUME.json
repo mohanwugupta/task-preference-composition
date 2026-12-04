@@ -1,0 +1,31 @@
+{
+  "stopped_task_pids": [
+    69170,
+    69284,
+    69285,
+    69286,
+    69287,
+    69283
+  ],
+  "completed_replicates": 16,
+  "preserved_sha256": {
+    "information/block_refits/rep000.json.gz": "d85720f93bdf42ea2fdc935e7c299bc3fe14226109b2554c703502e907438a3d",
+    "information/block_refits/rep001.json.gz": "2d83216db8edf9f0179fdfe5dac5445b344c249c5563d8e0b1150c88302ee5dc",
+    "information/block_refits/rep002.json.gz": "bee180d68a4df9b46b00dc4f331b5599c0ebb238fd7383bddf14882714e2fe3f",
+    "information/block_refits/rep003.json.gz": "cf1717629748c9bcc85f8f29152b3d44b171cf658a4e19338ec6f1cb9026944e",
+    "information/block_refits/rep004.json.gz": "09563757342a6948e68cdd35b36d7b232f02889e085b7f81e8db5261bd696c3d",
+    "information/block_refits/rep005.json.gz": "582befef476f463d7be5a1e81cef4bc82dee2dd2e4847766a86c114055198987",
+    "information/block_refits/rep006.json.gz": "a36f399238d6f702b5823110da42e2734df2abf58d638444a890de45574fc24a",
+    "information/block_refits/rep007.json.gz": "1c8fcdbfb2164608b1325425e2d1139a6e17e7b4d12cb1b25b8c952e17fa8a9f",
+    "information/block_refits/rep008.json.gz": "4ec336726ea23e087c4818e46bd7b609807172838036d4d406b4960a994dc534",
+    "information/block_refits/rep009.json.gz": "80e9ac9321ab7db60ddc52bbb30555b72abd43a7dc258728b33e79cdd603f1cd",
+    "information/block_refits/rep010.json.gz": "2c03dcf902a3b0248a411d6043d621f1cf504b7a52f9f08b8d2ce0bf39c91351",
+    "information/block_refits/rep011.json.gz": "d8dfcbec9d38ac1b6e4762fe691018edeb3e7d79de2454c171f058e319e13a1a",
+    "information/block_refits/rep012.json.gz": "21eefbfe2c7547869e387a6fbcaa4bee1b8c5a28d43beee5b834b53b3d9e5ed7",
+    "information/block_refits/rep013.json.gz": "b3941b3806fa457fce6c579cdc998eee02f78bba19d48edcc2aa3da268621f74",
+    "information/block_refits/rep014.json.gz": "5b22d4b7dfb8bf75953f928cbb0d2a2419a5bcb6320b4dfdb5ec438144c986ee",
+    "information/block_refits/rep015.json.gz": "a4660fdaa7513fa100e194044d6114677a8aedbdb1874c2e7f060105f6cc6d10"
+  },
+  "change": "Same mixture likelihood,analytic gradient,training-only feature transforms,alpha1,warm start and optimizer tolerances;contiguous flattened matrix products;completed outputs reused",
+  "incomplete_replicates": "No completed replicate outputs discarded;in-flight partial logical replicates restarted"
+}

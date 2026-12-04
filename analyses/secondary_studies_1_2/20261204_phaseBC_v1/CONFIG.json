@@ -1,0 +1,53 @@
+{
+  "all_menus": 640,
+  "bootstrap_interpretation": "Conditional parametric finite-inventory sensitivity;not fully joint Bayesian posterior or validated confidence coverage",
+  "calibration_folds": "SHA256 unordered endpoint key modulo5;deterministic anchored-component protection;both physical orders together;publish protected exclusions",
+  "checkpoint2_approval": {
+    "client_date": "2026-12-04",
+    "interpretation": "Proceed B/C using proposed source anchors;planned GLS primary bridge,OLS sensitivity;retain all unresolved A gates",
+    "user_instruction": "please continue"
+  },
+  "main_fit_draws": 32,
+  "main_responses_opened_before_bank_freeze": false,
+  "main_splits_source": "artifacts/information_seeking/main_20261202_v1/heldout_splits.json",
+  "measurement_alpha": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1,
+    10,
+    100,
+    1000,
+    10000
+  ],
+  "network_allowed": false,
+  "new_data_collection": false,
+  "paid_calls_allowed": false,
+  "policy_alpha": 1.0,
+  "policy_model_spec": "Unchanged frozen plan sections8-9",
+  "prediction_draw_sensitivity": 128,
+  "primary": {
+    "A": "selected alpha1/shared source",
+    "B": "selected alpha1/no-position source",
+    "D": "Dtrain alpha.1 source",
+    "bridge": "GLS as frozen plan;re-estimated for revised A bank;OLS sensitivity",
+    "new_calibration": "A/B existing independent original plus targeted response counts;9-alpha5-fold anchored-edge refits;one-SE-largest alpha",
+    "order": "Fixed independently selected source A/B position;retain original reference"
+  },
+  "retrospective": true,
+  "run_id": "20261204_phaseBC_v1",
+  "source_parent_commit": "10eaa2cc850c74efb190d3e26a312e453ad71f71",
+  "stop": "Checkpoint3 researcher review after B/C;no root README update or integrated PhaseD/Study3",
+  "unresolved_A_gates": "Marginal GLS not fit;cross-path numerical tolerance failures and conditional percentile coverage retained;not waived",
+  "utility_draws": {
+    "bridge": "re-estimate within source draw using covariance of corresponding source B;not fixed old map",
+    "link": "Fresh independent training-count multinomial refit with same source D draw;common and separate;no main labels",
+    "new_calibration": "Joint parametric count refits at fixed selected alphas;all shared anchors retained",
+    "pairing": "source ID draw%200;two fresh count/link simulations per source draw;not400unique source draws",
+    "source_A_position": "draw-specific selected-A refit",
+    "source_B_position": "independently selected no-position",
+    "source_draws": 200,
+    "total": 400
+  }
+}

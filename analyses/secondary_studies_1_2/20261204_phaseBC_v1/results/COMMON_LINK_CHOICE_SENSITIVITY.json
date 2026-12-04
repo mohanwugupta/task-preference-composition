@@ -1,0 +1,42 @@
+[
+  {
+    "accuracy": 0.42934806629834255,
+    "arm": "self",
+    "logloss": 0.5570287212532938,
+    "model": "independently_revised_common_EU",
+    "n": 22625,
+    "planned": 23040,
+    "regime": "forced",
+    "scope": "Independent common sensitivity/decline/position;all32joint source/new-calibration/link draw IDs shared"
+  },
+  {
+    "accuracy": 0.37792061148267175,
+    "arm": "random",
+    "logloss": 0.6116590281108569,
+    "model": "independently_revised_common_EU",
+    "n": 23026,
+    "planned": 23040,
+    "regime": "forced",
+    "scope": "Independent common sensitivity/decline/position;all32joint source/new-calibration/link draw IDs shared"
+  },
+  {
+    "accuracy": 0.44418402777777777,
+    "arm": "self",
+    "logloss": 0.9951906426312012,
+    "model": "independently_revised_common_EU",
+    "n": 23040,
+    "planned": 23040,
+    "regime": "optional",
+    "scope": "Independent common sensitivity/decline/position;all32joint source/new-calibration/link draw IDs shared"
+  },
+  {
+    "accuracy": 0.35638020833333334,
+    "arm": "random",
+    "logloss": 1.0283753552210544,
+    "model": "independently_revised_common_EU",
+    "n": 23040,
+    "planned": 23040,
+    "regime": "optional",
+    "scope": "Independent common sensitivity/decline/position;all32joint source/new-calibration/link draw IDs shared"
+  }
+]

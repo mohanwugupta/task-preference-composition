@@ -1,0 +1,2306 @@
+[
+  {
+    "logloss": 1.0527293180377502,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9567461414029562,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9339131932559211,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 1.0557046597423247,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9573764430600301,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9365517097110293,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 1.0533370231061692,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9616868342351512,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9393599161237169,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 1.0491250311588898,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9730324464522911,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9525832116003582,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 1.0516514402497759,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9735582182556655,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.954352848450869,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 1.050470901450976,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9740618367393086,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9565750351642227,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 1.0527293180377502,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9587897708286721,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9348046018319524,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 1.0557046597423247,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9578562621857201,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9367283022586942,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 1.0533370231061692,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9620218424030453,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9394835530507635,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 1.0491250311588898,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9748811996130828,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9536888515667942,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 1.0516514402497756,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9742996431124454,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9546208805864806,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 1.050470901450976,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9746910582439363,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9564186119010466,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 1.0527293180377502,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "mean_point"
+  },
+  {
+    "logloss": 0.9358691671581892,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "mean_point"
+  },
+  {
+    "logloss": 0.9264146986470354,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "mean_point"
+  },
+  {
+    "logloss": 1.0557046597423247,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "mean_point"
+  },
+  {
+    "logloss": 0.9388634728295965,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "mean_point"
+  },
+  {
+    "logloss": 0.9304604222017268,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "mean_point"
+  },
+  {
+    "logloss": 1.0533370231061692,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "mean_point"
+  },
+  {
+    "logloss": 0.9382328698711507,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "mean_point"
+  },
+  {
+    "logloss": 0.9276180327777915,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "mean_point"
+  },
+  {
+    "logloss": 1.0491250311588898,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "mean_point"
+  },
+  {
+    "logloss": 0.9605904704345564,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "mean_point"
+  },
+  {
+    "logloss": 0.9483046859346189,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "mean_point"
+  },
+  {
+    "logloss": 1.0516514402497756,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "mean_point"
+  },
+  {
+    "logloss": 0.961602201232303,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "mean_point"
+  },
+  {
+    "logloss": 0.9497260103552556,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "mean_point"
+  },
+  {
+    "logloss": 1.050470901450976,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "mean_point"
+  },
+  {
+    "logloss": 0.9598489776904534,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "mean_point"
+  },
+  {
+    "logloss": 0.9466139002411602,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "mean_point"
+  },
+  {
+    "logloss": 1.0527293180377502,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9628752171741956,
+    "model": "category_behavior",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9758149111969779,
+    "model": "category_entropy",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9729213920907241,
+    "model": "category_harm",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 1.0159908389941152,
+    "model": "category_magnitude",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9612226819579281,
+    "model": "category_magnitude_behavior",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9551272737327128,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 1.0168369866788396,
+    "model": "category_range",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9650576679559909,
+    "model": "category_uncertainty_harm",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.974781619477544,
+    "model": "category_variance",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9575440512347034,
+    "model": "category_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9336167089462162,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9537503929487265,
+    "model": "magnitude_likelihood",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9532255336392167,
+    "model": "without_magnitude",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9351584221830594,
+    "model": "without_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 1.0557046597423247,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9673678139717417,
+    "model": "category_behavior",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9798493529138521,
+    "model": "category_entropy",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9803747407843947,
+    "model": "category_harm",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 1.0175315721558928,
+    "model": "category_magnitude",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9653073639287848,
+    "model": "category_magnitude_behavior",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9568844403819355,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 1.0177270162195327,
+    "model": "category_range",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9712919446122141,
+    "model": "category_uncertainty_harm",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9802172052806201,
+    "model": "category_variance",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9597104120572282,
+    "model": "category_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9369403353927134,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9552165205084342,
+    "model": "magnitude_likelihood",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9546541798590326,
+    "model": "without_magnitude",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9375312491895013,
+    "model": "without_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 1.0533370231061692,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.970859402810112,
+    "model": "category_behavior",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9769642434973866,
+    "model": "category_entropy",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9772768333448545,
+    "model": "category_harm",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 1.021124809220014,
+    "model": "category_magnitude",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9720096917003459,
+    "model": "category_magnitude_behavior",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.961735174184934,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 1.0212405707657584,
+    "model": "category_range",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9668833449263421,
+    "model": "category_uncertainty_harm",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9908551321377677,
+    "model": "category_variance",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9609898699728907,
+    "model": "category_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9407637472709939,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9602276265736461,
+    "model": "magnitude_likelihood",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9601572377260803,
+    "model": "without_magnitude",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9419475285811181,
+    "model": "without_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 1.0491250311588898,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9840167688840479,
+    "model": "category_behavior",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9855016123931973,
+    "model": "category_entropy",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9862104574834349,
+    "model": "category_harm",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 1.018842889199711,
+    "model": "category_magnitude",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9817810740282407,
+    "model": "category_magnitude_behavior",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9719569177144562,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 1.0196639397178657,
+    "model": "category_range",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9784744142637068,
+    "model": "category_uncertainty_harm",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9885200683853952,
+    "model": "category_variance",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.975015627189624,
+    "model": "category_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9517475297778895,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9667526969124097,
+    "model": "magnitude_likelihood",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9690490638922437,
+    "model": "without_magnitude",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9522391334564995,
+    "model": "without_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 1.0516514402497756,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9883872192703368,
+    "model": "category_behavior",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9887558549936121,
+    "model": "category_entropy",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9928218772007782,
+    "model": "category_harm",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 1.0199967930440594,
+    "model": "category_magnitude",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9853696547269105,
+    "model": "category_magnitude_behavior",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9733868445122725,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 1.0201967935467862,
+    "model": "category_range",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9839216001589947,
+    "model": "category_uncertainty_harm",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9933705699263111,
+    "model": "category_variance",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9771748371829018,
+    "model": "category_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9542937846748074,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9735283536886535,
+    "model": "magnitude_likelihood",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9699303487340156,
+    "model": "without_magnitude",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9541533360486569,
+    "model": "without_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 1.050470901450976,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9918585850705549,
+    "model": "category_behavior",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9868465211493563,
+    "model": "category_entropy",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9864696367153525,
+    "model": "category_harm",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 1.0223008589134135,
+    "model": "category_magnitude",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9920813155978253,
+    "model": "category_magnitude_behavior",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9745493602527705,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 1.0224441642371247,
+    "model": "category_range",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9782072450382516,
+    "model": "category_uncertainty_harm",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9994600520030275,
+    "model": "category_variance",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9749613562991938,
+    "model": "category_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9569630403112547,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9758103311569742,
+    "model": "magnitude_likelihood",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9733759808297177,
+    "model": "without_magnitude",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 0.9576309190274063,
+    "model": "without_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_mixture"
+  },
+  {
+    "logloss": 1.0527293180377502,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9636982603816034,
+    "model": "category_behavior",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9758149111969779,
+    "model": "category_entropy",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9713994716694583,
+    "model": "category_harm",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 1.0176538124689685,
+    "model": "category_magnitude",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9627058153180039,
+    "model": "category_magnitude_behavior",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9587897708286721,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 1.0188350807860687,
+    "model": "category_range",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9639120380611066,
+    "model": "category_uncertainty_harm",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9755948456706743,
+    "model": "category_variance",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.96032056516342,
+    "model": "category_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9348046018319524,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9565423686753174,
+    "model": "magnitude_likelihood",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9571494496141387,
+    "model": "without_magnitude",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9372326656273878,
+    "model": "without_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 1.055704659742325,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9681293552633776,
+    "model": "category_behavior",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9798493529138521,
+    "model": "category_entropy",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9786746609512713,
+    "model": "category_harm",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 1.0175618572337035,
+    "model": "category_magnitude",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9663619380207568,
+    "model": "category_magnitude_behavior",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9578562621857202,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 1.017840262749187,
+    "model": "category_range",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9701281107413029,
+    "model": "category_uncertainty_harm",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9809847482635677,
+    "model": "category_variance",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9602911827776619,
+    "model": "category_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9367283022586944,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9554261668954871,
+    "model": "magnitude_likelihood",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9554556527602284,
+    "model": "without_magnitude",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9375935208442943,
+    "model": "without_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 1.0533370231061692,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9718089083418695,
+    "model": "category_behavior",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9769642434973866,
+    "model": "category_entropy",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9758146101305578,
+    "model": "category_harm",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 1.0203375801041594,
+    "model": "category_magnitude",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9726876395058499,
+    "model": "category_magnitude_behavior",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9620218424030453,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 1.020494060404717,
+    "model": "category_range",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9658808397981896,
+    "model": "category_uncertainty_harm",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.991465981057598,
+    "model": "category_variance",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9615205026878672,
+    "model": "category_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9394835530507635,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9599327314918422,
+    "model": "magnitude_likelihood",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9609153245841302,
+    "model": "without_magnitude",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.941179287907837,
+    "model": "without_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 1.0491250311588898,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.984837094423256,
+    "model": "category_behavior",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9855016123931973,
+    "model": "category_entropy",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9850167023093374,
+    "model": "category_harm",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 1.020659339256378,
+    "model": "category_magnitude",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9833563449925271,
+    "model": "category_magnitude_behavior",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.974920514949524,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 1.0217729291723676,
+    "model": "category_range",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9776309286560017,
+    "model": "category_uncertainty_harm",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9893276384209716,
+    "model": "category_variance",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.976975194635207,
+    "model": "category_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9536808791077662,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9675171131048845,
+    "model": "magnitude_likelihood",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9723127370392802,
+    "model": "without_magnitude",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9545958650844374,
+    "model": "without_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 1.0516514402497756,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9891704685097159,
+    "model": "category_behavior",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9887558549936118,
+    "model": "category_entropy",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.991494266468327,
+    "model": "category_harm",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 1.0202684654120264,
+    "model": "category_magnitude",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9864902677819234,
+    "model": "category_magnitude_behavior",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9743406577856747,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 1.0205336010129324,
+    "model": "category_range",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9830609285087049,
+    "model": "category_uncertainty_harm",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9941269605456302,
+    "model": "category_variance",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9776564759029843,
+    "model": "category_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9546170510771078,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9739139625216388,
+    "model": "magnitude_likelihood",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.970930543809243,
+    "model": "without_magnitude",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9545454252477337,
+    "model": "without_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 1.050470901450976,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9928488448154037,
+    "model": "category_behavior",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9868465211493563,
+    "model": "category_entropy",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9852723185733419,
+    "model": "category_harm",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 1.0219477459395465,
+    "model": "category_magnitude",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9928547129541344,
+    "model": "category_magnitude_behavior",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9747310969830415,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 1.0221024429836618,
+    "model": "category_range",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.977273541103039,
+    "model": "category_uncertainty_harm",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9999502536563523,
+    "model": "category_variance",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9753085695413101,
+    "model": "category_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9564085119044342,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9768142286589867,
+    "model": "magnitude_likelihood",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9738933479172048,
+    "model": "without_magnitude",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.957511655447807,
+    "model": "without_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 1.0527293180377502,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "singleton_point"
+  },
+  {
+    "logloss": 0.9513734989408933,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "singleton_point"
+  },
+  {
+    "logloss": 0.929044355734964,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "singleton_point"
+  },
+  {
+    "logloss": 1.0557046597423247,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "singleton_point"
+  },
+  {
+    "logloss": 0.954064523355402,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "singleton_point"
+  },
+  {
+    "logloss": 0.9325996148950151,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "singleton_point"
+  },
+  {
+    "logloss": 1.0533370231061692,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "singleton_point"
+  },
+  {
+    "logloss": 0.9536908934410867,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "singleton_point"
+  },
+  {
+    "logloss": 0.929712931059734,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "singleton_point"
+  },
+  {
+    "logloss": 1.0491250311588898,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "singleton_point"
+  },
+  {
+    "logloss": 0.9751594153023385,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "singleton_point"
+  },
+  {
+    "logloss": 0.9514162053229016,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "singleton_point"
+  },
+  {
+    "logloss": 1.0516514402497756,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "singleton_point"
+  },
+  {
+    "logloss": 0.976083143191516,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "singleton_point"
+  },
+  {
+    "logloss": 0.952948875395518,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "singleton_point"
+  },
+  {
+    "logloss": 1.050470901450976,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "singleton_point"
+  },
+  {
+    "logloss": 0.9741453289385611,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "singleton_point"
+  },
+  {
+    "logloss": 0.9510813180796279,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "singleton_point"
+  },
+  {
+    "logloss": 1.0527293180377502,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "weakened_point"
+  },
+  {
+    "logloss": 0.9417362156562415,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "weakened_point"
+  },
+  {
+    "logloss": 0.9267734918084919,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "weakened_point"
+  },
+  {
+    "logloss": 1.0557046597423247,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "weakened_point"
+  },
+  {
+    "logloss": 0.9444640033078566,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "weakened_point"
+  },
+  {
+    "logloss": 0.930539529067576,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "weakened_point"
+  },
+  {
+    "logloss": 1.0533370231061692,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "weakened_point"
+  },
+  {
+    "logloss": 0.9440191117957188,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "weakened_point"
+  },
+  {
+    "logloss": 0.9274605419310962,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "weakened_point"
+  },
+  {
+    "logloss": 1.0491250311588898,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "weakened_point"
+  },
+  {
+    "logloss": 0.9665739906943606,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "weakened_point"
+  },
+  {
+    "logloss": 0.9491884408785146,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "weakened_point"
+  },
+  {
+    "logloss": 1.0516514402497756,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "weakened_point"
+  },
+  {
+    "logloss": 0.9673841008172777,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "weakened_point"
+  },
+  {
+    "logloss": 0.950590590553282,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "weakened_point"
+  },
+  {
+    "logloss": 1.050470901450976,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "weakened_point"
+  },
+  {
+    "logloss": 0.9655795525753146,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "weakened_point"
+  },
+  {
+    "logloss": 0.9476713167662572,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "weakened_point"
+  },
+  {
+    "logloss": 1.0527293180377502,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "zero_neutral_point"
+  },
+  {
+    "logloss": 0.9587897708286723,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "zero_neutral_point"
+  },
+  {
+    "logloss": 0.9334260943254433,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "zero_neutral_point"
+  },
+  {
+    "logloss": 1.0557046597423247,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "zero_neutral_point"
+  },
+  {
+    "logloss": 0.9578562621855946,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "zero_neutral_point"
+  },
+  {
+    "logloss": 0.9358423244036469,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "zero_neutral_point"
+  },
+  {
+    "logloss": 1.0533370231061692,
+    "model": "category",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "zero_neutral_point"
+  },
+  {
+    "logloss": 0.9620218424030454,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "zero_neutral_point"
+  },
+  {
+    "logloss": 0.946775858994201,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "zero_neutral_point"
+  },
+  {
+    "logloss": 1.0491250311588898,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "zero_neutral_point"
+  },
+  {
+    "logloss": 0.9765156180994312,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "zero_neutral_point"
+  },
+  {
+    "logloss": 0.9495835760684684,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "zero_neutral_point"
+  },
+  {
+    "logloss": 1.0516514402497756,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "zero_neutral_point"
+  },
+  {
+    "logloss": 0.9764055960117584,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "zero_neutral_point"
+  },
+  {
+    "logloss": 0.9521440386488251,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "zero_neutral_point"
+  },
+  {
+    "logloss": 1.050470901450976,
+    "model": "category",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "zero_neutral_point"
+  },
+  {
+    "logloss": 0.9762760018891571,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "zero_neutral_point"
+  },
+  {
+    "logloss": 0.9583779778650181,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "zero_neutral_point"
+  }
+]

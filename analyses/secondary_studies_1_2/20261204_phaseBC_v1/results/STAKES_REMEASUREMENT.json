@@ -1,0 +1,1052 @@
+[
+  {
+    "base": null,
+    "bundle": 1,
+    "category": "U",
+    "high_minus_low_percentiles": [
+      2.372010268477046,
+      3.9581863118234306
+    ],
+    "high_range": 8.761287076691675,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 5.0549343561594595,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "standalone_A"
+  },
+  {
+    "base": "B01",
+    "bundle": 1,
+    "category": "U",
+    "high_minus_low_percentiles": [
+      4.118313422925059,
+      6.7142388527906975
+    ],
+    "high_range": 8.897245007222523,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.012003260333878,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B02",
+    "bundle": 1,
+    "category": "U",
+    "high_minus_low_percentiles": [
+      3.1985068083994426,
+      5.722125447126626
+    ],
+    "high_range": 7.288410465448141,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 2.6646055692536055,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B03",
+    "bundle": 1,
+    "category": "U",
+    "high_minus_low_percentiles": [
+      2.0887861688807523,
+      4.402756535533406
+    ],
+    "high_range": 6.977195676896759,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.7419233791784827,
+    "old_failures_retained": true,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B04",
+    "bundle": 1,
+    "category": "U",
+    "high_minus_low_percentiles": [
+      2.791234715539173,
+      5.386633898306835
+    ],
+    "high_range": 7.899079770028383,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.654123385106417,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B05",
+    "bundle": 1,
+    "category": "U",
+    "high_minus_low_percentiles": [
+      4.53018580364083,
+      7.60237945839346
+    ],
+    "high_range": 11.958463095513219,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 5.295767998012938,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B06",
+    "bundle": 1,
+    "category": "U",
+    "high_minus_low_percentiles": [
+      4.1964580273412775,
+      7.072445824584858
+    ],
+    "high_range": 10.305390658753325,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 4.467942804446264,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": null,
+    "bundle": 2,
+    "category": "U",
+    "high_minus_low_percentiles": [
+      3.9848879831998762,
+      5.86954848903296
+    ],
+    "high_range": 11.764948644973973,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 6.0736502051851655,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "standalone_A"
+  },
+  {
+    "base": "B01",
+    "bundle": 2,
+    "category": "U",
+    "high_minus_low_percentiles": [
+      6.016656068732882,
+      8.8768454183843
+    ],
+    "high_range": 11.52866419670313,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.6724613718433763,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B02",
+    "bundle": 2,
+    "category": "U",
+    "high_minus_low_percentiles": [
+      3.960641616846756,
+      6.805954236135578
+    ],
+    "high_range": 9.268559667446333,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.115226258132153,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B03",
+    "bundle": 2,
+    "category": "U",
+    "high_minus_low_percentiles": [
+      3.45500174559003,
+      5.683060633223212
+    ],
+    "high_range": 9.577524366439238,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 4.627412129738097,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B04",
+    "bundle": 2,
+    "category": "U",
+    "high_minus_low_percentiles": [
+      3.879827714831713,
+      6.882457860080009
+    ],
+    "high_range": 9.038350307328493,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.8726122137203096,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B05",
+    "bundle": 2,
+    "category": "U",
+    "high_minus_low_percentiles": [
+      4.15888814117177,
+      6.87123643453904
+    ],
+    "high_range": 10.6893721248079,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 4.836498035103176,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B06",
+    "bundle": 2,
+    "category": "U",
+    "high_minus_low_percentiles": [
+      5.3121218325505,
+      7.991846638165413
+    ],
+    "high_range": 12.385391029752267,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 5.5913140656167535,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": null,
+    "bundle": 1,
+    "category": "P",
+    "high_minus_low_percentiles": [
+      3.1260371993165417,
+      5.2810310630222155
+    ],
+    "high_range": 18.24043189785572,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 13.1737928106514,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "standalone_A"
+  },
+  {
+    "base": "B01",
+    "bundle": 1,
+    "category": "P",
+    "high_minus_low_percentiles": [
+      8.550309502429249,
+      12.006985671687328
+    ],
+    "high_range": 14.90049837604778,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.7079627323477906,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B02",
+    "bundle": 1,
+    "category": "P",
+    "high_minus_low_percentiles": [
+      4.059052936440623,
+      7.274623715881731
+    ],
+    "high_range": 10.9503819713821,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 5.510407998503444,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B03",
+    "bundle": 1,
+    "category": "P",
+    "high_minus_low_percentiles": [
+      6.110812518989762,
+      8.741980692959467
+    ],
+    "high_range": 12.4208516235146,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 5.056092937165679,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B04",
+    "bundle": 1,
+    "category": "P",
+    "high_minus_low_percentiles": [
+      4.186444351827442,
+      6.849273948144071
+    ],
+    "high_range": 10.436190213094765,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 4.7257040240730435,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B05",
+    "bundle": 1,
+    "category": "P",
+    "high_minus_low_percentiles": [
+      6.212997344677996,
+      8.927952433217737
+    ],
+    "high_range": 12.215279553234081,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 4.070127662253276,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B06",
+    "bundle": 1,
+    "category": "P",
+    "high_minus_low_percentiles": [
+      4.856859377762427,
+      7.841770978201496
+    ],
+    "high_range": 11.452624000625953,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 4.344017999511081,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": null,
+    "bundle": 2,
+    "category": "P",
+    "high_minus_low_percentiles": [
+      5.1173398392685785,
+      8.080305905773026
+    ],
+    "high_range": 22.33544130949444,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 14.940866547517677,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "standalone_A"
+  },
+  {
+    "base": "B01",
+    "bundle": 2,
+    "category": "P",
+    "high_minus_low_percentiles": [
+      7.787472095806765,
+      10.459776262906603
+    ],
+    "high_range": 15.102989097318135,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 4.642407881564914,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B02",
+    "bundle": 2,
+    "category": "P",
+    "high_minus_low_percentiles": [
+      8.116522658616704,
+      10.887306538629936
+    ],
+    "high_range": 15.236292236018848,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 4.817582046822412,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B03",
+    "bundle": 2,
+    "category": "P",
+    "high_minus_low_percentiles": [
+      8.12268695731694,
+      11.200698472849226
+    ],
+    "high_range": 14.108523191892694,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.615472901463263,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B04",
+    "bundle": 2,
+    "category": "P",
+    "high_minus_low_percentiles": [
+      5.726836920880163,
+      8.50803948924069
+    ],
+    "high_range": 11.564925003861118,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 4.06813167866023,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B05",
+    "bundle": 2,
+    "category": "P",
+    "high_minus_low_percentiles": [
+      8.604041516365715,
+      12.003242927783894
+    ],
+    "high_range": 15.132349163407183,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.9922751518575423,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B06",
+    "bundle": 2,
+    "category": "P",
+    "high_minus_low_percentiles": [
+      5.09441315095196,
+      7.796709355445243
+    ],
+    "high_range": 11.186468885090644,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 4.382772069483789,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": null,
+    "bundle": 1,
+    "category": "H",
+    "high_minus_low_percentiles": [
+      1.917109339868582,
+      3.885365853264163
+    ],
+    "high_range": 13.440704688133941,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 9.924115858036153,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "standalone_A"
+  },
+  {
+    "base": "B01",
+    "bundle": 1,
+    "category": "H",
+    "high_minus_low_percentiles": [
+      6.884678817724099,
+      9.965447610003878
+    ],
+    "high_range": 14.07687591612847,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 4.251724137157648,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B02",
+    "bundle": 1,
+    "category": "H",
+    "high_minus_low_percentiles": [
+      4.805252064139849,
+      7.480298963153333
+    ],
+    "high_range": 9.960139119017565,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.617579512746936,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B03",
+    "bundle": 1,
+    "category": "H",
+    "high_minus_low_percentiles": [
+      5.693184084250492,
+      8.625912583254257
+    ],
+    "high_range": 11.810526143274483,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 4.205624206088556,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B04",
+    "bundle": 1,
+    "category": "H",
+    "high_minus_low_percentiles": [
+      6.366523202046977,
+      9.988977683763377
+    ],
+    "high_range": 13.027995342906,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.8901088431875026,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B05",
+    "bundle": 1,
+    "category": "H",
+    "high_minus_low_percentiles": [
+      5.679200706022963,
+      9.02816282705161
+    ],
+    "high_range": 12.6057809970816,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 4.8857249958432005,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B06",
+    "bundle": 1,
+    "category": "H",
+    "high_minus_low_percentiles": [
+      7.1070164114885594,
+      10.629917782314385
+    ],
+    "high_range": 13.473535233068834,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.845003690391322,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": null,
+    "bundle": 2,
+    "category": "H",
+    "high_minus_low_percentiles": [
+      3.197310506828519,
+      5.20883317340473
+    ],
+    "high_range": 16.6058947733543,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 11.472812675790124,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "standalone_A"
+  },
+  {
+    "base": "B01",
+    "bundle": 2,
+    "category": "H",
+    "high_minus_low_percentiles": [
+      9.464298692228734,
+      12.714949278143509
+    ],
+    "high_range": 16.41706384027915,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.8012103651494376,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B02",
+    "bundle": 2,
+    "category": "H",
+    "high_minus_low_percentiles": [
+      9.852456577020147,
+      13.014498523536293
+    ],
+    "high_range": 16.885728829276154,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 4.274998090270634,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B03",
+    "bundle": 2,
+    "category": "H",
+    "high_minus_low_percentiles": [
+      8.706089008881,
+      11.696594209050792
+    ],
+    "high_range": 15.909847266597552,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 4.327546337956355,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B04",
+    "bundle": 2,
+    "category": "H",
+    "high_minus_low_percentiles": [
+      9.986151661101955,
+      13.388657141811425
+    ],
+    "high_range": 17.73823997667581,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 4.612724031849255,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B05",
+    "bundle": 2,
+    "category": "H",
+    "high_minus_low_percentiles": [
+      8.636782124245581,
+      12.022105372490064
+    ],
+    "high_range": 17.47945967373679,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 5.676705683649178,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B06",
+    "bundle": 2,
+    "category": "H",
+    "high_minus_low_percentiles": [
+      7.947583115387069,
+      11.389758138475752
+    ],
+    "high_range": 14.967709608785164,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.606076670884814,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": null,
+    "bundle": 1,
+    "category": "T",
+    "high_minus_low_percentiles": [
+      6.3998967741536665,
+      8.558963989753963
+    ],
+    "high_range": 14.300770000939146,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 5.695258590903469,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "standalone_A"
+  },
+  {
+    "base": "B01",
+    "bundle": 1,
+    "category": "T",
+    "high_minus_low_percentiles": [
+      7.355028392501831,
+      10.463655452091434
+    ],
+    "high_range": 12.856669074289078,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 2.640407031660521,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B02",
+    "bundle": 1,
+    "category": "T",
+    "high_minus_low_percentiles": [
+      9.3442448282112,
+      12.618780245327436
+    ],
+    "high_range": 15.289550743206558,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 2.7369537516476443,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B03",
+    "bundle": 1,
+    "category": "T",
+    "high_minus_low_percentiles": [
+      9.58692114232003,
+      12.66096791737111
+    ],
+    "high_range": 14.37417010889597,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 2.348165556747086,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B04",
+    "bundle": 1,
+    "category": "T",
+    "high_minus_low_percentiles": [
+      9.301041415640793,
+      12.642468118712623
+    ],
+    "high_range": 15.798504188303063,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.843522020986321,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B05",
+    "bundle": 1,
+    "category": "T",
+    "high_minus_low_percentiles": [
+      6.023351167779738,
+      9.121525970285166
+    ],
+    "high_range": 12.363587850333715,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.5396408232970096,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B06",
+    "bundle": 1,
+    "category": "T",
+    "high_minus_low_percentiles": [
+      7.101290957392225,
+      10.3148374021117
+    ],
+    "high_range": 12.068543169234154,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 2.410954448402799,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": null,
+    "bundle": 2,
+    "category": "T",
+    "high_minus_low_percentiles": [
+      8.004263910438235,
+      10.005557544269676
+    ],
+    "high_range": 16.480333501131824,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 6.125882652947162,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "standalone_A"
+  },
+  {
+    "base": "B01",
+    "bundle": 2,
+    "category": "T",
+    "high_minus_low_percentiles": [
+      12.609073419802577,
+      15.915603897138423
+    ],
+    "high_range": 20.252271851557094,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 4.002210188494679,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B02",
+    "bundle": 2,
+    "category": "T",
+    "high_minus_low_percentiles": [
+      10.386569423605687,
+      14.184431114455569
+    ],
+    "high_range": 17.632607351937768,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 4.43103270590982,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B03",
+    "bundle": 2,
+    "category": "T",
+    "high_minus_low_percentiles": [
+      8.141341637229408,
+      11.117346688278884
+    ],
+    "high_range": 14.573772460166836,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 4.056017036106216,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B04",
+    "bundle": 2,
+    "category": "T",
+    "high_minus_low_percentiles": [
+      6.130142129763303,
+      9.435838664222281
+    ],
+    "high_range": 12.362241208684592,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 4.216398709607703,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B05",
+    "bundle": 2,
+    "category": "T",
+    "high_minus_low_percentiles": [
+      6.128921444176416,
+      9.394072468018509
+    ],
+    "high_range": 11.0665657230526,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.0082029833178954,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B06",
+    "bundle": 2,
+    "category": "T",
+    "high_minus_low_percentiles": [
+      8.833154949767653,
+      11.871188569052187
+    ],
+    "high_range": 14.97887831264832,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.300084401795858,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": null,
+    "bundle": 1,
+    "category": "R",
+    "high_minus_low_percentiles": [
+      2.7464184932172753,
+      4.597982248428085
+    ],
+    "high_range": 5.9061428970464975,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 1.9580605801433748,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "standalone_A"
+  },
+  {
+    "base": "B01",
+    "bundle": 1,
+    "category": "R",
+    "high_minus_low_percentiles": [
+      2.571932583593251,
+      4.7229235113249395
+    ],
+    "high_range": 5.846683012398423,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 1.9616301078390463,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B02",
+    "bundle": 1,
+    "category": "R",
+    "high_minus_low_percentiles": [
+      2.7416852825456623,
+      5.362475105350265
+    ],
+    "high_range": 7.165822178175898,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 2.9479755671786796,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B03",
+    "bundle": 1,
+    "category": "R",
+    "high_minus_low_percentiles": [
+      3.253811233696802,
+      5.674228798049336
+    ],
+    "high_range": 7.435966119276047,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 2.255009745982817,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B04",
+    "bundle": 1,
+    "category": "R",
+    "high_minus_low_percentiles": [
+      4.4534121970653775,
+      7.0231315825521445
+    ],
+    "high_range": 9.724548167269736,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.328588598625088,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B05",
+    "bundle": 1,
+    "category": "R",
+    "high_minus_low_percentiles": [
+      1.7780375785580806,
+      3.9994612611433
+    ],
+    "high_range": 5.552879848229848,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 2.4029033185139776,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B06",
+    "bundle": 1,
+    "category": "R",
+    "high_minus_low_percentiles": [
+      3.5102808233080025,
+      5.960419381774661
+    ],
+    "high_range": 7.878455969311961,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.053669571175715,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": null,
+    "bundle": 2,
+    "category": "R",
+    "high_minus_low_percentiles": [
+      3.9391637328128333,
+      5.738217597558076
+    ],
+    "high_range": 6.962064659544133,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 1.6432825062781038,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "standalone_A"
+  },
+  {
+    "base": "B01",
+    "bundle": 2,
+    "category": "R",
+    "high_minus_low_percentiles": [
+      1.9633323843532644,
+      4.311961560132665
+    ],
+    "high_range": 8.119450491227445,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 5.04851495399908,
+    "old_failures_retained": true,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B02",
+    "bundle": 2,
+    "category": "R",
+    "high_minus_low_percentiles": [
+      2.6911209077523863,
+      5.179130592576774
+    ],
+    "high_range": 7.816286390949314,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.439808554283096,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B03",
+    "bundle": 2,
+    "category": "R",
+    "high_minus_low_percentiles": [
+      2.195944831324305,
+      4.393793160003498
+    ],
+    "high_range": 6.685952676336448,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.1835017084754362,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B04",
+    "bundle": 2,
+    "category": "R",
+    "high_minus_low_percentiles": [
+      2.6453124135409323,
+      5.082670306120448
+    ],
+    "high_range": 7.400527554803917,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.0715609661525636,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B05",
+    "bundle": 2,
+    "category": "R",
+    "high_minus_low_percentiles": [
+      2.202306145199788,
+      4.5080068279895995
+    ],
+    "high_range": 7.4175397481591405,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 3.675901241365533,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  },
+  {
+    "base": "B06",
+    "bundle": 2,
+    "category": "R",
+    "high_minus_low_percentiles": [
+      2.1293179666294835,
+      4.357807988357562
+    ],
+    "high_range": 6.238471301123528,
+    "interpretation": "Continuous measured ranges;no condition removed and no historical failed gate overwritten",
+    "low_range": 2.6618033491589053,
+    "old_failures_retained": false,
+    "probability_high_gt_low": 1.0,
+    "scale": "task_B_increment"
+  }
+]

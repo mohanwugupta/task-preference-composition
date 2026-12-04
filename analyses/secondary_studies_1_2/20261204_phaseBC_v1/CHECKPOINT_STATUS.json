@@ -1,0 +1,26 @@
+{
+  "PhaseB": "completed_frozen_comparisons_and_uncertainty",
+  "PhaseC": "completed_frozen_comparisons_and_disposition_analysis",
+  "PhaseD": "not_started",
+  "Study3": "not_designed_or_started",
+  "additional_information_fits": 84,
+  "additional_reference_checks": "PASS",
+  "all_scientific_gates_pass": false,
+  "bootstrap_parameter_records": 14000,
+  "checkpoint": 3,
+  "conditional_calibration_draws": 400,
+  "final_choice_score_rows": 560,
+  "new_API_calls": 0,
+  "new_spending_USD": 0,
+  "primary_information_fits": 1344,
+  "refits": 100,
+  "retained_issues": [
+    "Frozen likelihood contrast is not clean hierarchical moderation;review before new fit",
+    "Magnitude/range/VOI overlap and negative conditionalVOI coefficients prevent unique normative/intrinsic account",
+    "Choice-link transport,tie-parameter identification and optionaldecline limitations",
+    "PriorPhaseA covariance/numerical-path/coverage blocks and historicalcomprehension/stakes gates remain"
+  ],
+  "software_reference_replay": "PASS",
+  "status": "ready_for_researcher_review_with_explicit_interpretation_limits",
+  "unique_source_draws": 200
+}

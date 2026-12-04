@@ -1,0 +1,20 @@
+{
+  "new_raw_acquisition": false,
+  "parent_commit": "10eaa2cc850c74efb190d3e26a312e453ad71f71",
+  "sha256": {
+    "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261203_phaseA_v1/PACKAGE_SEAL.json": "bedfcd5c958bb0f02fe22a6b0f457408d3e74d4169c0d070785f3c14e462833a",
+    "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261203_phaseA_v1/study1/PROPOSED_SOURCE_BANK_DRAWS.npz": "398189e57f3c4c15169fbc6fbfd1316f781944428be2aa76ee7e5f1f2225b9dc",
+    "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261203_phaseA_v1/study1/PROPOSED_STUDY2_SOURCE_ANCHORS.json": "0661158b84bc194af57e6d0a291fc861b14a29c0d2789ad2d375ce6c3bb3b082",
+    "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261203_plan_v1/PLAN_SEAL.json": "c27df6cd37b5a766d503c367cdd4de8e36535b9342caa95099e9b77b375f27ef",
+    "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/artifacts/information_seeking/main_20261202_v1/heldout_splits.json": "71b3b15206b87d27a2cac9994df3c85b048c6de299278ea0d0bb54a01ac26767",
+    "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/experiments/information_seeking/calibration.py": "f7dfb4075fc580fa9d59ac76c6ca3f698161d6f51bffab587ab5034c148fd97b",
+    "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/experiments/information_seeking/calibration_results.py": "3093b2d20273728120d508a572142edbef14d2a263465b5a246b294d582eeef6",
+    "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/experiments/information_seeking/main_live/policy.py": "8905b876cb122038fd469a845b1f8ac172ed243bb9418fcc6e130432e9119327",
+    "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/experiments/information_seeking/round2/predictions.py": "077a8a7b9b424992d6025ebd235f22cc4be393e7fe7b8ec93a6b590f478f058f",
+    "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/experiments/information_seeking/source/study2_stimuli/atomic_outcomes.csv": "da0be1a28eaaf723a92843544b2aa541eb95774bca1628cb93f1d10626639cfd",
+    "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/experiments/information_seeking/source/study2_stimuli/menu_manifest.jsonl": "44d21389629a229e1a3bdce6becb5e4b5c6e5b29e06916c5d174d5c1cbdb399f",
+    "/Users/mg9965/Desktop/task-preferences/study2_private_runs/calibration_20261202_round2_v1/jobs.sqlite": "33138e34cbef89a7f044c88ff88d8d60eb7810631a4efe439063e57a4a7145fd",
+    "/Users/mg9965/Desktop/task-preferences/study2_private_runs/calibration_20261202_v1/calibration_plan.json": "fd8c711cf48ab31e4032421e6808f3e890f148a782cf2a123665d0f381508b0f",
+    "/Users/mg9965/Desktop/task-preferences/study2_private_runs/calibration_20261202_v1/jobs.sqlite": "4f3f3b12a749882aba73b11bd5e76898405934beddecc84d82c329e5b9660cae"
+  }
+}

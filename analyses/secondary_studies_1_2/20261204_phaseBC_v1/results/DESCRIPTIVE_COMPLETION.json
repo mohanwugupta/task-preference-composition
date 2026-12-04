@@ -1,0 +1,8 @@
+{
+  "all_640_menus_retained": true,
+  "main_outcomes_original_sha256": "63c4f5314d09ed0ee48e78113a53b34ceae5c69cb0b7211a182bf73f0876cb48",
+  "matched_menu_count": 160,
+  "no_fabricated_invalid_choices": true,
+  "standalone_task_scales_not_pooled": true,
+  "trials": 92160
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "Holm4_p": 0.003996003996003996,
+    "alternative": "combined",
+    "approximate_centered_p": 0.000999000999000999,
+    "baseline": "without_magnitude",
+    "family_resampling_percentiles": [
+      -0.019784163461361613,
+      -0.013971026373341874
+    ],
+    "interpretation": "Finite-inventory conditional prediction uncertainty;20families overlap semantic categories;not20independent populations",
+    "linked_block_percentiles": [
+      -0.01886423720276367,
+      -0.014554883497442946
+    ],
+    "loss_difference": -0.016675181722339505
+  },
+  {
+    "Holm4_p": 0.26973026973026976,
+    "alternative": "combined",
+    "approximate_centered_p": 0.26973026973026976,
+    "baseline": "without_voi",
+    "family_resampling_percentiles": [
+      -0.0008572666059918326,
+      0.00043249989900150646
+    ],
+    "interpretation": "Finite-inventory conditional prediction uncertainty;20families overlap semantic categories;not20independent populations",
+    "linked_block_percentiles": [
+      -0.0006229891063315007,
+      0.00016077119494852223
+    ],
+    "loss_difference": -0.00022522464935614828
+  },
+  {
+    "Holm4_p": 0.003996003996003996,
+    "alternative": "category_behavior",
+    "approximate_centered_p": 0.000999000999000999,
+    "baseline": "category_voi",
+    "family_resampling_percentiles": [
+      0.006314032187493287,
+      0.012808669581107346
+    ],
+    "interpretation": "Finite-inventory conditional prediction uncertainty;20families overlap semantic categories;not20independent populations",
+    "linked_block_percentiles": [
+      0.008384737813013918,
+      0.010415539685843309
+    ],
+    "loss_difference": 0.009434930575815015
+  },
+  {
+    "Holm4_p": 0.13186813186813187,
+    "alternative": "magnitude_likelihood",
+    "approximate_centered_p": 0.06593406593406594,
+    "baseline": "category_magnitude_voi",
+    "family_resampling_percentiles": [
+      -0.00311928426808781,
+      0.001828092668116696
+    ],
+    "interpretation": "Finite-inventory conditional prediction uncertainty;20families overlap semantic categories;not20independent populations",
+    "linked_block_percentiles": [
+      -0.0015661061302510355,
+      4.1696995500697937e-05
+    ],
+    "loss_difference": -0.0007631857145723453
+  }
+]

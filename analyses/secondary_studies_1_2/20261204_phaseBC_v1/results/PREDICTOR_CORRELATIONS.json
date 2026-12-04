@@ -1,0 +1,3026 @@
+[
+  {
+    "Pearson": 0.9999578545867694,
+    "Spearman": 0.997986011938258,
+    "first": "magnitude",
+    "n": 1920,
+    "regime": "forced",
+    "second": "range",
+    "subset": "all"
+  },
+  {
+    "Pearson": -0.4153971997573791,
+    "Spearman": -0.7072728618484106,
+    "first": "magnitude",
+    "n": 1920,
+    "regime": "forced",
+    "second": "entropy",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.7649430623880356,
+    "Spearman": 0.9486368974965653,
+    "first": "magnitude",
+    "n": 1920,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.7265971320875864,
+    "Spearman": 0.8743766038993946,
+    "first": "magnitude",
+    "n": 1920,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.8240574875575475,
+    "Spearman": 0.9110928921071152,
+    "first": "magnitude",
+    "n": 1920,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.8077452409590185,
+    "Spearman": 0.9357988577708423,
+    "first": "magnitude",
+    "n": 1920,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "all"
+  },
+  {
+    "Pearson": -0.4129831088912446,
+    "Spearman": -0.7073056633170693,
+    "first": "range",
+    "n": 1920,
+    "regime": "forced",
+    "second": "entropy",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.7657966850361524,
+    "Spearman": 0.9486763344339141,
+    "first": "range",
+    "n": 1920,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.7266060700722607,
+    "Spearman": 0.8744037526933552,
+    "first": "range",
+    "n": 1920,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.8242294299631903,
+    "Spearman": 0.9115525631631973,
+    "first": "range",
+    "n": 1920,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.8082868872476259,
+    "Spearman": 0.9357678978864173,
+    "first": "range",
+    "n": 1920,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.1133716872710002,
+    "Spearman": -0.5315337378225958,
+    "first": "entropy",
+    "n": 1920,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.14030444712972123,
+    "Spearman": -0.532037349183002,
+    "first": "entropy",
+    "n": 1920,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.07469473645549815,
+    "Spearman": -0.49265186133620636,
+    "first": "entropy",
+    "n": 1920,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.09471685585956574,
+    "Spearman": -0.5244717100216607,
+    "first": "entropy",
+    "n": 1920,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.9355600157035079,
+    "Spearman": 0.937094266501422,
+    "first": "variance",
+    "n": 1920,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.9535133309852621,
+    "Spearman": 0.9852075630592076,
+    "first": "variance",
+    "n": 1920,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.9863785840312035,
+    "Spearman": 0.9908082743422235,
+    "first": "variance",
+    "n": 1920,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.9436545222358201,
+    "Spearman": 0.945033204497305,
+    "first": "harm",
+    "n": 1920,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.945085433122142,
+    "Spearman": 0.9403885540874278,
+    "first": "harm",
+    "n": 1920,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.986242126437248,
+    "Spearman": 0.9918421321866622,
+    "first": "voi",
+    "n": 1920,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.9999999999999998,
+    "Spearman": 0.9997423954166543,
+    "first": "magnitude",
+    "n": 1280,
+    "regime": "forced",
+    "second": "range",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.0,
+    "Spearman": 0.0,
+    "first": "magnitude",
+    "n": 1280,
+    "regime": "forced",
+    "second": "entropy",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.7280486023439917,
+    "Spearman": 0.8552800103581175,
+    "first": "magnitude",
+    "n": 1280,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.6090963447420417,
+    "Spearman": 0.6454236029209374,
+    "first": "magnitude",
+    "n": 1280,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.7133080749239171,
+    "Spearman": 0.7489866175319533,
+    "first": "magnitude",
+    "n": 1280,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.7469832264955724,
+    "Spearman": 0.8382882152180453,
+    "first": "magnitude",
+    "n": 1280,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.0,
+    "Spearman": 0.0,
+    "first": "range",
+    "n": 1280,
+    "regime": "forced",
+    "second": "entropy",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.7280486023439917,
+    "Spearman": 0.8553322469346498,
+    "first": "range",
+    "n": 1280,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.6090963447420417,
+    "Spearman": 0.645391670138348,
+    "first": "range",
+    "n": 1280,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.7133080749239171,
+    "Spearman": 0.7490140790084974,
+    "first": "range",
+    "n": 1280,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.7469832264955724,
+    "Spearman": 0.8383123978535514,
+    "first": "range",
+    "n": 1280,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.4880447546241605,
+    "Spearman": 0.4720125976821773,
+    "first": "entropy",
+    "n": 1280,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.6040998186958624,
+    "Spearman": 0.6798779453400267,
+    "first": "entropy",
+    "n": 1280,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.6213420038547127,
+    "Spearman": 0.6148899337813554,
+    "first": "entropy",
+    "n": 1280,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.5370784518782112,
+    "Spearman": 0.4979714802515218,
+    "first": "entropy",
+    "n": 1280,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.9214403474600392,
+    "Spearman": 0.8984761275239994,
+    "first": "variance",
+    "n": 1280,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.9601718216541388,
+    "Spearman": 0.9719790145247797,
+    "first": "variance",
+    "n": 1280,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.9863671333795765,
+    "Spearman": 0.9976774708782504,
+    "first": "variance",
+    "n": 1280,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.9283186623818435,
+    "Spearman": 0.9246635374672155,
+    "first": "harm",
+    "n": 1280,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.9266654736111533,
+    "Spearman": 0.9092886806369477,
+    "first": "harm",
+    "n": 1280,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.9893974689759537,
+    "Spearman": 0.9802785940073739,
+    "first": "voi",
+    "n": 1280,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.9999999999999996,
+    "Spearman": 0.9473291436986627,
+    "first": "magnitude",
+    "n": 640,
+    "regime": "forced",
+    "second": "range",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "magnitude",
+    "n": 640,
+    "regime": "forced",
+    "second": "entropy",
+    "subset": "activity"
+  },
+  {
+    "Pearson": 0.999999999999999,
+    "Spearman": 0.9807314818476704,
+    "first": "magnitude",
+    "n": 640,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "magnitude",
+    "n": 640,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "activity"
+  },
+  {
+    "Pearson": 0.9999999999999997,
+    "Spearman": 0.8166085433083189,
+    "first": "magnitude",
+    "n": 640,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "activity"
+  },
+  {
+    "Pearson": 0.9999999999999996,
+    "Spearman": 0.7691485567721564,
+    "first": "magnitude",
+    "n": 640,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "range",
+    "n": 640,
+    "regime": "forced",
+    "second": "entropy",
+    "subset": "activity"
+  },
+  {
+    "Pearson": 0.9999999999999996,
+    "Spearman": 0.9814052412742559,
+    "first": "range",
+    "n": 640,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "range",
+    "n": 640,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "activity"
+  },
+  {
+    "Pearson": 1.0,
+    "Spearman": 0.8287399503600683,
+    "first": "range",
+    "n": 640,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "activity"
+  },
+  {
+    "Pearson": 0.9999999999999998,
+    "Spearman": 0.7679159880625929,
+    "first": "range",
+    "n": 640,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "entropy",
+    "n": 640,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "entropy",
+    "n": 640,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "entropy",
+    "n": 640,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "entropy",
+    "n": 640,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "variance",
+    "n": 640,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "activity"
+  },
+  {
+    "Pearson": 0.9999999999999999,
+    "Spearman": 0.8243609029577785,
+    "first": "variance",
+    "n": 640,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "activity"
+  },
+  {
+    "Pearson": 0.9999999999999998,
+    "Spearman": 0.7698691924159857,
+    "first": "variance",
+    "n": 640,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "harm",
+    "n": 640,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "harm",
+    "n": 640,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "activity"
+  },
+  {
+    "Pearson": 0.9999999999999998,
+    "Spearman": 0.9373222816905168,
+    "first": "voi",
+    "n": 640,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "activity"
+  },
+  {
+    "Pearson": 1.0,
+    "Spearman": 0.9968984707664976,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "range",
+    "subset": "U"
+  },
+  {
+    "Pearson": -7.806255641895632e-18,
+    "Spearman": 0.0,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "entropy",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.6632165259927145,
+    "Spearman": 0.6339078990504138,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.4690868543193316,
+    "Spearman": 0.4861595291017055,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.5665141398459912,
+    "Spearman": 0.47749186484114875,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.6570234494984575,
+    "Spearman": 0.6194559948808305,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "U"
+  },
+  {
+    "Pearson": -1.474514954580286e-17,
+    "Spearman": 0.0,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "entropy",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.6632165259927147,
+    "Spearman": 0.6347678284510386,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.4690868543193317,
+    "Spearman": 0.48687843716032386,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.5665141398459914,
+    "Spearman": 0.47750302773452813,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.6570234494984577,
+    "Spearman": 0.6188230431842978,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.6287248260075323,
+    "Spearman": 0.758924525647596,
+    "first": "entropy",
+    "n": 256,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.8367146672906309,
+    "Spearman": 0.8675085061253346,
+    "first": "entropy",
+    "n": 256,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.782784880605039,
+    "Spearman": 0.8665293880616223,
+    "first": "entropy",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.6623951417141556,
+    "Spearman": 0.7579397169462805,
+    "first": "entropy",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.9493291687060603,
+    "Spearman": 0.971139167589397,
+    "first": "variance",
+    "n": 256,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.9702979654690757,
+    "Spearman": 0.9653733931432751,
+    "first": "variance",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.9977508784813383,
+    "Spearman": 0.9886450073574207,
+    "first": "variance",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.9931876546654808,
+    "Spearman": 0.9865156146220918,
+    "first": "harm",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.9632690830318693,
+    "Spearman": 0.9631927393772811,
+    "first": "harm",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.9827835531571077,
+    "Spearman": 0.9715411631514895,
+    "first": "voi",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.9999999999999996,
+    "Spearman": 0.9933898121345246,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "range",
+    "subset": "P"
+  },
+  {
+    "Pearson": -2.6020852139652106e-18,
+    "Spearman": 0.0,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "entropy",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.5357536468473407,
+    "Spearman": 0.4879072679424442,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.2767844444960347,
+    "Spearman": 0.4874362248625996,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.4014706428078879,
+    "Spearman": 0.47902115582357285,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.46287327823026264,
+    "Spearman": 0.4787977461865844,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "P"
+  },
+  {
+    "Pearson": 6.938893903907228e-18,
+    "Spearman": 0.0,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "entropy",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.5357536468473407,
+    "Spearman": 0.4889288335467597,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.2767844444960346,
+    "Spearman": 0.48467358781223707,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.4014706428078879,
+    "Spearman": 0.48053029879960396,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.46287327823026264,
+    "Spearman": 0.48143243231189337,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.7812777284745928,
+    "Spearman": 0.868278306498704,
+    "first": "entropy",
+    "n": 256,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.9446056708252608,
+    "Spearman": 0.86902793969168,
+    "first": "entropy",
+    "n": 256,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.8975076286084753,
+    "Spearman": 0.866499915259552,
+    "first": "entropy",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.8592991722948118,
+    "Spearman": 0.8665227176378583,
+    "first": "entropy",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.9402091976010947,
+    "Spearman": 0.9938662991602524,
+    "first": "variance",
+    "n": 256,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.97408766498256,
+    "Spearman": 0.9884706503887971,
+    "first": "variance",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.9883968731122166,
+    "Spearman": 0.989187104024071,
+    "first": "variance",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.9892173050392854,
+    "Spearman": 0.9871574577274819,
+    "first": "harm",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.97635223106299,
+    "Spearman": 0.9869577573517964,
+    "first": "harm",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.9967272560851419,
+    "Spearman": 0.9940287876899889,
+    "first": "voi",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "P"
+  },
+  {
+    "Pearson": 1.0,
+    "Spearman": 0.9928775979139913,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "range",
+    "subset": "H"
+  },
+  {
+    "Pearson": -3.903127820947816e-18,
+    "Spearman": 0.0,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "entropy",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.5179280719042032,
+    "Spearman": 0.49076138528760527,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.300971729975249,
+    "Spearman": 0.39366847172768443,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.3865175444681418,
+    "Spearman": 0.47679917114033,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.4709562304703271,
+    "Spearman": 0.4809914779603989,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "H"
+  },
+  {
+    "Pearson": -1.0842021724855044e-17,
+    "Spearman": 0.0,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "entropy",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.5179280719042032,
+    "Spearman": 0.49158702743785976,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.300971729975249,
+    "Spearman": 0.3914799085535175,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.3865175444681418,
+    "Spearman": 0.47856566270158846,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.4709562304703271,
+    "Spearman": 0.48219080333615816,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.7962555200416546,
+    "Spearman": 0.8671763748784712,
+    "first": "entropy",
+    "n": 256,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.9159397726060121,
+    "Spearman": 0.8680210629053162,
+    "first": "entropy",
+    "n": 256,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.9053934418113458,
+    "Spearman": 0.8665352829829363,
+    "first": "entropy",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.8506366325903938,
+    "Spearman": 0.8663688752691983,
+    "first": "entropy",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.936888766034281,
+    "Spearman": 0.9478749212763425,
+    "first": "variance",
+    "n": 256,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.9754530611547567,
+    "Spearman": 0.9886318659839581,
+    "first": "variance",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.9938065447832328,
+    "Spearman": 0.989979062080656,
+    "first": "variance",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.9773433137881198,
+    "Spearman": 0.9401759371072758,
+    "first": "harm",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.9616820013903857,
+    "Spearman": 0.9408631854237197,
+    "first": "harm",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.9932156733710061,
+    "Spearman": 0.992985751544023,
+    "first": "voi",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "H"
+  },
+  {
+    "Pearson": 1.0,
+    "Spearman": 0.9918370697243725,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "range",
+    "subset": "T"
+  },
+  {
+    "Pearson": -1.214306433183765e-17,
+    "Spearman": 0.0,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "entropy",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.7212078472453736,
+    "Spearman": 0.8675469022571047,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.5745725693953839,
+    "Spearman": 0.4400471837999119,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.6708726792011575,
+    "Spearman": 0.7181591347367227,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.7259678750101655,
+    "Spearman": 0.8604929943835969,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "T"
+  },
+  {
+    "Pearson": -1.214306433183765e-17,
+    "Spearman": 0.0,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "entropy",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.7212078472453738,
+    "Spearman": 0.8700863398998633,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.5745725693953839,
+    "Spearman": 0.44011663383397753,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.6708726792011576,
+    "Spearman": 0.7202173719859362,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.7259678750101655,
+    "Spearman": 0.8616243220636693,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.5470668614502538,
+    "Spearman": 0.4335484688664593,
+    "first": "entropy",
+    "n": 256,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.6639411562244202,
+    "Spearman": 0.6498808695636227,
+    "first": "entropy",
+    "n": 256,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.6759734813861413,
+    "Spearman": 0.6498151489828233,
+    "first": "entropy",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.5757117023360643,
+    "Spearman": 0.433188391252973,
+    "first": "entropy",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.9005609517449582,
+    "Spearman": 0.7796413585822358,
+    "first": "variance",
+    "n": 256,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.9807677429231332,
+    "Spearman": 0.9196839744814858,
+    "first": "variance",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.9971573532647009,
+    "Spearman": 0.9898483347122844,
+    "first": "variance",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.9393984826595467,
+    "Spearman": 0.7535343069226117,
+    "first": "harm",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.919781318863221,
+    "Spearman": 0.7753290972465224,
+    "first": "harm",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.990499041611278,
+    "Spearman": 0.9240210907533505,
+    "first": "voi",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "T"
+  },
+  {
+    "Pearson": 1.0,
+    "Spearman": 0.9921502996650189,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "range",
+    "subset": "R"
+  },
+  {
+    "Pearson": 2.7755575615628914e-17,
+    "Spearman": 0.0,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "entropy",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.736535008798161,
+    "Spearman": 0.868794647500074,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.5789599366324544,
+    "Spearman": 0.3903966922218187,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.736954567159531,
+    "Spearman": 0.8519998304541948,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.7436494143478485,
+    "Spearman": 0.8494000434726636,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "R"
+  },
+  {
+    "Pearson": 4.163336342344337e-17,
+    "Spearman": 0.0,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "entropy",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.7365350087981613,
+    "Spearman": 0.8704053249273401,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.5789599366324546,
+    "Spearman": 0.38991925005574524,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.7369545671595312,
+    "Spearman": 0.8504569952696418,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.7436494143478485,
+    "Spearman": 0.8484358257831286,
+    "first": "range",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.5049757973066078,
+    "Spearman": 0.43342215711056004,
+    "first": "entropy",
+    "n": 256,
+    "regime": "forced",
+    "second": "variance",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.7187612685914879,
+    "Spearman": 0.8667322114482403,
+    "first": "entropy",
+    "n": 256,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.5871003337431213,
+    "Spearman": 0.43311917981334846,
+    "first": "entropy",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.5049146711062875,
+    "Spearman": 0.4330684355086055,
+    "first": "entropy",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.9552628135360163,
+    "Spearman": 0.7581499323782172,
+    "first": "variance",
+    "n": 256,
+    "regime": "forced",
+    "second": "harm",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.9877151670317676,
+    "Spearman": 0.9867816045545539,
+    "first": "variance",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.9997988748705512,
+    "Spearman": 0.9863223014514041,
+    "first": "variance",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.9650159236763753,
+    "Spearman": 0.751581800097367,
+    "first": "harm",
+    "n": 256,
+    "regime": "forced",
+    "second": "voi",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.9539775918158004,
+    "Spearman": 0.7527865382089187,
+    "first": "harm",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.9897356601035368,
+    "Spearman": 0.9959759015585682,
+    "first": "voi",
+    "n": 256,
+    "regime": "forced",
+    "second": "behavior_value",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.9999578545867694,
+    "Spearman": 0.997986011938258,
+    "first": "magnitude",
+    "n": 1920,
+    "regime": "optional",
+    "second": "range",
+    "subset": "all"
+  },
+  {
+    "Pearson": -0.4153971997573791,
+    "Spearman": -0.7072728618484106,
+    "first": "magnitude",
+    "n": 1920,
+    "regime": "optional",
+    "second": "entropy",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.7649430623880356,
+    "Spearman": 0.9486368974965653,
+    "first": "magnitude",
+    "n": 1920,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.7265971320875864,
+    "Spearman": 0.8743766038993946,
+    "first": "magnitude",
+    "n": 1920,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.7954488429005149,
+    "Spearman": 0.9056197563977156,
+    "first": "magnitude",
+    "n": 1920,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.7817746506712946,
+    "Spearman": 0.9397868229516295,
+    "first": "magnitude",
+    "n": 1920,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "all"
+  },
+  {
+    "Pearson": -0.4129831088912446,
+    "Spearman": -0.7073056633170693,
+    "first": "range",
+    "n": 1920,
+    "regime": "optional",
+    "second": "entropy",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.7657966850361524,
+    "Spearman": 0.9486763344339141,
+    "first": "range",
+    "n": 1920,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.7266060700722607,
+    "Spearman": 0.8744037526933552,
+    "first": "range",
+    "n": 1920,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.7956957003315104,
+    "Spearman": 0.906099369924168,
+    "first": "range",
+    "n": 1920,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.7824674675921381,
+    "Spearman": 0.9397939680483667,
+    "first": "range",
+    "n": 1920,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.1133716872710002,
+    "Spearman": -0.5315337378225958,
+    "first": "entropy",
+    "n": 1920,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.14030444712972123,
+    "Spearman": -0.532037349183002,
+    "first": "entropy",
+    "n": 1920,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.10950133041318783,
+    "Spearman": -0.4893620135354922,
+    "first": "entropy",
+    "n": 1920,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.11212127284545811,
+    "Spearman": -0.5297811832431154,
+    "first": "entropy",
+    "n": 1920,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.9355600157035079,
+    "Spearman": 0.937094266501422,
+    "first": "variance",
+    "n": 1920,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.9638540347525155,
+    "Spearman": 0.9825600587562836,
+    "first": "variance",
+    "n": 1920,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.9951652248122793,
+    "Spearman": 0.9917713062479897,
+    "first": "variance",
+    "n": 1920,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.9567173483846415,
+    "Spearman": 0.9472219690790807,
+    "first": "harm",
+    "n": 1920,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.9364891768756343,
+    "Spearman": 0.9356151918114177,
+    "first": "harm",
+    "n": 1920,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.9788842004431174,
+    "Spearman": 0.9808422508560314,
+    "first": "voi",
+    "n": 1920,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "all"
+  },
+  {
+    "Pearson": 0.9999999999999998,
+    "Spearman": 0.9997423954166543,
+    "first": "magnitude",
+    "n": 1280,
+    "regime": "optional",
+    "second": "range",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.0,
+    "Spearman": 0.0,
+    "first": "magnitude",
+    "n": 1280,
+    "regime": "optional",
+    "second": "entropy",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.7280486023439917,
+    "Spearman": 0.8552800103581175,
+    "first": "magnitude",
+    "n": 1280,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.6090963447420417,
+    "Spearman": 0.6454236029209374,
+    "first": "magnitude",
+    "n": 1280,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.6872053410286444,
+    "Spearman": 0.7305157245867497,
+    "first": "magnitude",
+    "n": 1280,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.7312176725793789,
+    "Spearman": 0.8495876677149184,
+    "first": "magnitude",
+    "n": 1280,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.0,
+    "Spearman": 0.0,
+    "first": "range",
+    "n": 1280,
+    "regime": "optional",
+    "second": "entropy",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.7280486023439917,
+    "Spearman": 0.8553322469346498,
+    "first": "range",
+    "n": 1280,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.6090963447420417,
+    "Spearman": 0.645391670138348,
+    "first": "range",
+    "n": 1280,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.6872053410286445,
+    "Spearman": 0.7306110051025747,
+    "first": "range",
+    "n": 1280,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.731217672579379,
+    "Spearman": 0.84957185097219,
+    "first": "range",
+    "n": 1280,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.4880447546241605,
+    "Spearman": 0.4720125976821773,
+    "first": "entropy",
+    "n": 1280,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.6040998186958624,
+    "Spearman": 0.6798779453400267,
+    "first": "entropy",
+    "n": 1280,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.6240049106264856,
+    "Spearman": 0.6269555825512949,
+    "first": "entropy",
+    "n": 1280,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.5196768652052419,
+    "Spearman": 0.4783311791776738,
+    "first": "entropy",
+    "n": 1280,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.9214403474600392,
+    "Spearman": 0.8984761275239994,
+    "first": "variance",
+    "n": 1280,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.9654923448186599,
+    "Spearman": 0.9630443738322363,
+    "first": "variance",
+    "n": 1280,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.994719451984347,
+    "Spearman": 0.9981601398641105,
+    "first": "variance",
+    "n": 1280,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.9432792156297376,
+    "Spearman": 0.9319124793142226,
+    "first": "harm",
+    "n": 1280,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.9184181290847175,
+    "Spearman": 0.8936692479183225,
+    "first": "harm",
+    "n": 1280,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.9794551890405847,
+    "Spearman": 0.962191346703265,
+    "first": "voi",
+    "n": 1280,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "consequences"
+  },
+  {
+    "Pearson": 0.9999999999999996,
+    "Spearman": 0.9473291436986627,
+    "first": "magnitude",
+    "n": 640,
+    "regime": "optional",
+    "second": "range",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "magnitude",
+    "n": 640,
+    "regime": "optional",
+    "second": "entropy",
+    "subset": "activity"
+  },
+  {
+    "Pearson": 0.999999999999999,
+    "Spearman": 0.9807314818476704,
+    "first": "magnitude",
+    "n": 640,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "magnitude",
+    "n": 640,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "activity"
+  },
+  {
+    "Pearson": 0.9999999999999997,
+    "Spearman": 0.8166085433083189,
+    "first": "magnitude",
+    "n": 640,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "activity"
+  },
+  {
+    "Pearson": 0.9988946830901078,
+    "Spearman": 0.7867816068386151,
+    "first": "magnitude",
+    "n": 640,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "range",
+    "n": 640,
+    "regime": "optional",
+    "second": "entropy",
+    "subset": "activity"
+  },
+  {
+    "Pearson": 0.9999999999999996,
+    "Spearman": 0.9814052412742559,
+    "first": "range",
+    "n": 640,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "range",
+    "n": 640,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "activity"
+  },
+  {
+    "Pearson": 1.0,
+    "Spearman": 0.8287399503600683,
+    "first": "range",
+    "n": 640,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "activity"
+  },
+  {
+    "Pearson": 0.9988946830901081,
+    "Spearman": 0.7869226337901527,
+    "first": "range",
+    "n": 640,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "entropy",
+    "n": 640,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "entropy",
+    "n": 640,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "entropy",
+    "n": 640,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "entropy",
+    "n": 640,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "variance",
+    "n": 640,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "activity"
+  },
+  {
+    "Pearson": 0.9999999999999999,
+    "Spearman": 0.8243609029577785,
+    "first": "variance",
+    "n": 640,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "activity"
+  },
+  {
+    "Pearson": 0.9988946830901079,
+    "Spearman": 0.7923898114298635,
+    "first": "variance",
+    "n": 640,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "harm",
+    "n": 640,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "activity"
+  },
+  {
+    "Pearson": null,
+    "Spearman": null,
+    "first": "harm",
+    "n": 640,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "activity"
+  },
+  {
+    "Pearson": 0.9988946830901078,
+    "Spearman": 0.7848743954282162,
+    "first": "voi",
+    "n": 640,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "activity"
+  },
+  {
+    "Pearson": 1.0,
+    "Spearman": 0.9968984707664976,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "range",
+    "subset": "U"
+  },
+  {
+    "Pearson": -7.806255641895632e-18,
+    "Spearman": 0.0,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "entropy",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.6632165259927145,
+    "Spearman": 0.6339078990504138,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.4690868543193316,
+    "Spearman": 0.4861595291017055,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.5604665480748953,
+    "Spearman": 0.4735043482906253,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.6572577180814843,
+    "Spearman": 0.6126641420591186,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "U"
+  },
+  {
+    "Pearson": -1.474514954580286e-17,
+    "Spearman": 0.0,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "entropy",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.6632165259927147,
+    "Spearman": 0.6347678284510386,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.4690868543193317,
+    "Spearman": 0.48687843716032386,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.5604665480748954,
+    "Spearman": 0.4742798668979191,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.6572577180814845,
+    "Spearman": 0.6105257491368105,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.6287248260075323,
+    "Spearman": 0.758924525647596,
+    "first": "entropy",
+    "n": 256,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.8367146672906309,
+    "Spearman": 0.8675085061253346,
+    "first": "entropy",
+    "n": 256,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.7647449356493872,
+    "Spearman": 0.8660416126483638,
+    "first": "entropy",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.6432505300012291,
+    "Spearman": 0.7577780097208414,
+    "first": "entropy",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.9493291687060603,
+    "Spearman": 0.971139167589397,
+    "first": "variance",
+    "n": 256,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.9716636034885643,
+    "Spearman": 0.9617199147498555,
+    "first": "variance",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.9991326083300165,
+    "Spearman": 0.9839363035908203,
+    "first": "variance",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.9876714650260643,
+    "Spearman": 0.9861625285740178,
+    "first": "harm",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.9550538993107848,
+    "Spearman": 0.961611050516262,
+    "first": "harm",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.9724180002495121,
+    "Spearman": 0.9414959038591536,
+    "first": "voi",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "U"
+  },
+  {
+    "Pearson": 0.9999999999999996,
+    "Spearman": 0.9933898121345246,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "range",
+    "subset": "P"
+  },
+  {
+    "Pearson": -2.6020852139652106e-18,
+    "Spearman": 0.0,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "entropy",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.5357536468473407,
+    "Spearman": 0.4879072679424442,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.2767844444960347,
+    "Spearman": 0.4874362248625996,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.3812542745083742,
+    "Spearman": 0.47515973242381176,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.4783396616442043,
+    "Spearman": 0.48038631594156783,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "P"
+  },
+  {
+    "Pearson": 6.938893903907228e-18,
+    "Spearman": 0.0,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "entropy",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.5357536468473407,
+    "Spearman": 0.4889288335467597,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.2767844444960346,
+    "Spearman": 0.48467358781223707,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.3812542745083741,
+    "Spearman": 0.4757106211331244,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.4783396616442043,
+    "Spearman": 0.4803798867843911,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.7812777284745928,
+    "Spearman": 0.868278306498704,
+    "first": "entropy",
+    "n": 256,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.9446056708252608,
+    "Spearman": 0.86902793969168,
+    "first": "entropy",
+    "n": 256,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.8993144222944782,
+    "Spearman": 0.866032011109533,
+    "first": "entropy",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.8344666889761359,
+    "Spearman": 0.866032011109533,
+    "first": "entropy",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.9402091976010947,
+    "Spearman": 0.9938662991602524,
+    "first": "variance",
+    "n": 256,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.9736786892178135,
+    "Spearman": 0.9868956218675505,
+    "first": "variance",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.9953234269688186,
+    "Spearman": 0.9869070958178676,
+    "first": "variance",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.9915260316355227,
+    "Spearman": 0.986826443411635,
+    "first": "harm",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.9660377028504308,
+    "Spearman": 0.9886674491439184,
+    "first": "harm",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "P"
+  },
+  {
+    "Pearson": 0.9894389861763861,
+    "Spearman": 0.9686026550698098,
+    "first": "voi",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "P"
+  },
+  {
+    "Pearson": 1.0,
+    "Spearman": 0.9928775979139913,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "range",
+    "subset": "H"
+  },
+  {
+    "Pearson": -3.903127820947816e-18,
+    "Spearman": 0.0,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "entropy",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.5179280719042032,
+    "Spearman": 0.49076138528760527,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.300971729975249,
+    "Spearman": 0.39366847172768443,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.37172909164814527,
+    "Spearman": 0.4638959394428525,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.49802728980522654,
+    "Spearman": 0.47830355447880313,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "H"
+  },
+  {
+    "Pearson": -1.0842021724855044e-17,
+    "Spearman": 0.0,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "entropy",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.5179280719042032,
+    "Spearman": 0.49158702743785976,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.300971729975249,
+    "Spearman": 0.3914799085535175,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.37172909164814527,
+    "Spearman": 0.4626963056239297,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.49802728980522654,
+    "Spearman": 0.47897260786170515,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.7962555200416546,
+    "Spearman": 0.8671763748784712,
+    "first": "entropy",
+    "n": 256,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.9159397726060121,
+    "Spearman": 0.8680210629053162,
+    "first": "entropy",
+    "n": 256,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.9009329501965068,
+    "Spearman": 0.8660332499998247,
+    "first": "entropy",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.8196826332148972,
+    "Spearman": 0.866032011109533,
+    "first": "entropy",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.936888766034281,
+    "Spearman": 0.9478749212763425,
+    "first": "variance",
+    "n": 256,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.9697520190051774,
+    "Spearman": 0.9813816643560512,
+    "first": "variance",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.9984711139451254,
+    "Spearman": 0.9875504250761346,
+    "first": "variance",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.9839292855288215,
+    "Spearman": 0.9398785740297002,
+    "first": "harm",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.9431552427037728,
+    "Spearman": 0.9415038970071593,
+    "first": "harm",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "H"
+  },
+  {
+    "Pearson": 0.9746313771105983,
+    "Spearman": 0.965181127234232,
+    "first": "voi",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "H"
+  },
+  {
+    "Pearson": 1.0,
+    "Spearman": 0.9918370697243725,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "range",
+    "subset": "T"
+  },
+  {
+    "Pearson": -1.214306433183765e-17,
+    "Spearman": 0.0,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "entropy",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.7212078472453736,
+    "Spearman": 0.8675469022571047,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.5745725693953839,
+    "Spearman": 0.4400471837999119,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.645715045293674,
+    "Spearman": 0.5408724387357218,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.7320124193769815,
+    "Spearman": 0.8476923828646017,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "T"
+  },
+  {
+    "Pearson": -1.214306433183765e-17,
+    "Spearman": 0.0,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "entropy",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.7212078472453738,
+    "Spearman": 0.8700863398998633,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.5745725693953839,
+    "Spearman": 0.44011663383397753,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.6457150452936741,
+    "Spearman": 0.5442200863132959,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.7320124193769815,
+    "Spearman": 0.8500954242626751,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.5470668614502538,
+    "Spearman": 0.4335484688664593,
+    "first": "entropy",
+    "n": 256,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.6639411562244202,
+    "Spearman": 0.6498808695636227,
+    "first": "entropy",
+    "n": 256,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.6817270721952096,
+    "Spearman": 0.7517543030438751,
+    "first": "entropy",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.5483116169695172,
+    "Spearman": 0.4330160055547665,
+    "first": "entropy",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.9005609517449582,
+    "Spearman": 0.7796413585822358,
+    "first": "variance",
+    "n": 256,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.9734436106072546,
+    "Spearman": 0.8329892536436773,
+    "first": "variance",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.99957723018063,
+    "Spearman": 0.9836779931248115,
+    "first": "variance",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.9596128115104351,
+    "Spearman": 0.8427855593790381,
+    "first": "harm",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.9000097911202953,
+    "Spearman": 0.7716814690031513,
+    "first": "harm",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "T"
+  },
+  {
+    "Pearson": 0.9742688966659904,
+    "Spearman": 0.8149514046480043,
+    "first": "voi",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "T"
+  },
+  {
+    "Pearson": 1.0,
+    "Spearman": 0.9921502996650189,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "range",
+    "subset": "R"
+  },
+  {
+    "Pearson": 2.7755575615628914e-17,
+    "Spearman": 0.0,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "entropy",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.736535008798161,
+    "Spearman": 0.868794647500074,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.5789599366324544,
+    "Spearman": 0.3903966922218187,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.7257267389531875,
+    "Spearman": 0.8469149963511128,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.7381473884048586,
+    "Spearman": 0.8469118696929495,
+    "first": "magnitude",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "R"
+  },
+  {
+    "Pearson": 4.163336342344337e-17,
+    "Spearman": 0.0,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "entropy",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.7365350087981613,
+    "Spearman": 0.8704053249273401,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.5789599366324546,
+    "Spearman": 0.38991925005574524,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.7257267389531876,
+    "Spearman": 0.8461044220813112,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.7381473884048587,
+    "Spearman": 0.8479147473996754,
+    "first": "range",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.5049757973066078,
+    "Spearman": 0.43342215711056004,
+    "first": "entropy",
+    "n": 256,
+    "regime": "optional",
+    "second": "variance",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.7187612685914879,
+    "Spearman": 0.8667322114482403,
+    "first": "entropy",
+    "n": 256,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.5819285798339002,
+    "Spearman": 0.43304039821602175,
+    "first": "entropy",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.5050665854424423,
+    "Spearman": 0.4330160055547665,
+    "first": "entropy",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.9552628135360163,
+    "Spearman": 0.7581499323782172,
+    "first": "variance",
+    "n": 256,
+    "regime": "optional",
+    "second": "harm",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.9868374444055719,
+    "Spearman": 0.9830616047363342,
+    "first": "variance",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.9994426137529449,
+    "Spearman": 0.9863077759992585,
+    "first": "variance",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.9639706542033986,
+    "Spearman": 0.7470264692714221,
+    "first": "harm",
+    "n": 256,
+    "regime": "optional",
+    "second": "voi",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.9542425115791608,
+    "Spearman": 0.7553195098423806,
+    "first": "harm",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "R"
+  },
+  {
+    "Pearson": 0.984249532541881,
+    "Spearman": 0.9742759544463597,
+    "first": "voi",
+    "n": 256,
+    "regime": "optional",
+    "second": "behavior_value",
+    "subset": "R"
+  }
+]
