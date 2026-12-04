@@ -1,0 +1,8 @@
+Initial graph-only preparation failed before fitting:
+prepare_plan.py, nested split_graph(parent,3,seed,min_degree=1):
+ValueError: No legal split under64 predetermined graph-only attempts; researcher review needed
+The proposed complete edge-partition heuristic could not find fully covering nested folds.
+No utility/model comparisons or new fits ran. The checkpoint1 proposal now explicitly protects
+assignment-infeasible edges, reports their IDs/coverage separately from mandatory bridges,
+and retains the original connectivity/minimum-degree criteria. This is a proposed plan choice
+for researcher review, not a post-results relaxation. All experimental conditions are retained.

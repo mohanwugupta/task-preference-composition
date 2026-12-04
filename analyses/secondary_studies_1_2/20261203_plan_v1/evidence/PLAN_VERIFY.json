@@ -1,0 +1,68 @@
+{
+  "status": "PASS:plan/structural checks only;not scientific findings",
+  "original_files_unchanged": 6145,
+  "external_counts_and_splits_unchanged": 97,
+  "plan_seal_files": 30,
+  "graph_only_checks": {
+    "all_inner_training_min_degree": 1,
+    "all_outer_training_min_degree": 2,
+    "all_training_graphs_connected": true,
+    "edges": 879,
+    "inner_protected_counts": {
+      "0": 26,
+      "1": 30,
+      "2": 22,
+      "3": 32,
+      "4": 32
+    },
+    "inner_test_counts": {
+      "0": [
+        226,
+        226,
+        226
+      ],
+      "1": [
+        224,
+        225,
+        224
+      ],
+      "2": [
+        228,
+        228,
+        225
+      ],
+      "3": [
+        224,
+        224,
+        224
+      ],
+      "4": [
+        225,
+        220,
+        225
+      ]
+    },
+    "no_fits": true,
+    "nodes": 438,
+    "outer_protected_counts": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "outer_test_counts": [
+      175,
+      176,
+      176,
+      175,
+      177
+    ],
+    "response_orders_grouped": true
+  },
+  "adopted_Study2_folds": 14,
+  "tests": ".......                                                                  [100%]\n7 passed in 0.13s",
+  "new_scientific_fits": 0,
+  "new_API_calls": 0,
+  "review": "checkpoint1 pending;PhaseA/B/C blocked"
+}

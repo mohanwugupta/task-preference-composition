@@ -1,0 +1,9 @@
+claim,status,evidence_or_planned_test,limitation
+Original archived computations,verified by completed audit;fresh read-only replay logged,audits/studies_1_2/20261203_v1/AUDIT_RESULTS.json,Original numerical correctness does not confirm theories
+B graph connectivity and fold boundaries,structurally checked;no fitted utilities,study1/B_SPLITS.json;evidence/B_GRAPH_CHECKS.json,Nested protected edges are not independently validated
+Collaborator numerical targets,not estimated,source/PRD_Secondary_Analysis.md,Implementation unavailable;independent reconstruction only
+Measurement/calibration explains additive deviations,not estimated,ANALYSIS_PLAN.md sections3–4,PhaseA requires checkpoint1 review
+Context-dependent behavioral marginals,not estimated,ANALYSIS_PLAN.md sections5–6,Does not uniquely identify intrinsic representations
+Evaluative importance and instrumental value,not estimated,ANALYSIS_PLAN.md section8,PhaseB requires checkpoint2 utility-bank approval
+Evaluation-guided decisions,not estimated,ANALYSIS_PLAN.md section9,Original invalid/tie/position limitations preserved
+Shared internal evaluative representation,not identified by behavioral prediction alone,Completed audit;ANALYSIS_PLAN.md,No predictive winner proves an internal mechanism

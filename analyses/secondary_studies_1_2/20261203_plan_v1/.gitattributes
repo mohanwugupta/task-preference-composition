@@ -1,0 +1,3 @@
+*.csv whitespace=cr-at-eol
+source/** -whitespace
+evidence/TDD_RED.txt -whitespace

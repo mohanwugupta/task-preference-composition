@@ -1,0 +1,12 @@
+{
+  "checkpoint": 1,
+  "status": "awaiting researcher review",
+  "new_fits": 0,
+  "new_scientific_results": 0,
+  "paid_calls": 0,
+  "source_commit": "7100d4d54f94161714e59666c5ab4b889c11c90f",
+  "phaseA": "planned;blocked pending checkpoint1",
+  "phaseB": "planned;blocked pending checkpoint2",
+  "phaseC": "planned;blocked pending checkpoint2",
+  "phaseD": "planned;no integrated result yet"
+}
