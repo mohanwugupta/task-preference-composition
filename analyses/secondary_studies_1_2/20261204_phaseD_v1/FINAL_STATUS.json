@@ -1,0 +1,25 @@
+{
+  "Study3": "recommendations_only;not_designed_or_initiated",
+  "all_scientific_acceptance_criteria_pass": false,
+  "delivery_complete": true,
+  "final_handoff": "INTEGRATED_RESEARCHER_HANDOFF.md",
+  "historical_failed_gates_retained": true,
+  "interim_review_deferred_by_user": true,
+  "new_API_calls": 0,
+  "new_data": 0,
+  "new_fits": 0,
+  "new_spending_USD": 0,
+  "phase": "D",
+  "phase_status": {
+    "A": "delivered_with_explicit_unrun_marginal_GLS_panel",
+    "B": "delivered_with_predictor_overlap_and_likelihood_limitations",
+    "C": "delivered_with_choice_link_transport_and_tie_identification_limits",
+    "D": "final_integrated_handoff_complete"
+  },
+  "previous_tracked_files_unchanged": 42087,
+  "root_README": "unchanged",
+  "unrun_panels": [
+    "Additional full-covariance marginal-targetGLS;no approved contrast-space replacement fitted"
+  ],
+  "verification": "PASS:final integration arithmetic,source preservation,and review boundaries"
+}

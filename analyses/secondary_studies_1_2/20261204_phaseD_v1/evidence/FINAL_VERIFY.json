@@ -1,0 +1,14 @@
+{
+  "status": "PASS:final integration arithmetic,source preservation,and review boundaries",
+  "source_manifest_files": 21,
+  "upstream_sealed_artifacts_checked": 35903,
+  "previous_tracked_files_unchanged": true,
+  "hypotheses": 7,
+  "scientific_gaps_retained": true,
+  "prior_failures_not_waived": true,
+  "new_fits": 0,
+  "new_data": 0,
+  "new_spending_USD": 0,
+  "Study3_designed": false,
+  "tests": ".....                                                                    [100%]\n5 passed in 0.13s"
+}

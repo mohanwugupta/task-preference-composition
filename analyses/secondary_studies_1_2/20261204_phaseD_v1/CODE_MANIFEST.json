@@ -1,0 +1,12 @@
+{
+  "scope": "Deterministic integration,plots,verification only;no new fitting code",
+  "sha256": {
+    "build_report.py": "8cbf069c92e44341ea7d93b65cbd63dd420de31b713d48f8b3df2ae45b1caf73",
+    "figures.py": "db14d660ade9fec244cb4906147b202e2ba9d4ef18c9b2d105520e69c17fa2af",
+    "final_document_checks.py": "652dbfa028a5a3ef42357fe7ddca584938bdeffca56c37bc35cbf0cc47c44c6a",
+    "finalize.py": "c2715926bc357f3f4b07612f90a3591566d49ab4894f684fe2400feae7688cfd",
+    "integration.py": "c244c9e625916db31fffdcbe9b3ce0ff8ce778704dfd27686dacd51865d60c56",
+    "tests/test_integration.py": "00bb2713cca09dd09e35cb6f55bb72d820fa6d77a02b0b90c2690e3b4bcb39a7",
+    "verify_final.py": "bfa4bc486526595ee832533c23799e03e98fc5064b53b3260bb29a81a6f9a488"
+  }
+}

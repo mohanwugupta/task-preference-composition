@@ -1,0 +1,28 @@
+{
+  "execution": "PhaseD deterministic synthesis only;no new model fitting or data collection",
+  "legacy_status": "PhaseA/BC reports/status files are historical snapshots and remain unchanged",
+  "parent_commit": "774bf4d14ab7292461798bba058f4a5cdc3e41ec",
+  "sha256": {
+    "analyses/secondary_studies_1_2/20261203_phaseA_v1/CHECKPOINT_STATUS.json": "c40d22e4bbb1ce5f89a7b74db50d99016ca36d3f77cd4a4ba2a141262bccb9a6",
+    "analyses/secondary_studies_1_2/20261203_phaseA_v1/PACKAGE_SEAL.json": "bedfcd5c958bb0f02fe22a6b0f457408d3e74d4169c0d070785f3c14e462833a",
+    "analyses/secondary_studies_1_2/20261203_phaseA_v1/evidence/INDEPENDENT_VERIFY.json": "7267cd193dbb79076146264613c56e35a6902691ae145950df726243d6a2d245",
+    "analyses/secondary_studies_1_2/20261203_phaseA_v1/results/MARGINAL_GLS_METHOD_REVIEW.json": "ba1a912842455050b09b141bab947c6f1659337cd36d09e2335b92baaddb3250",
+    "analyses/secondary_studies_1_2/20261203_phaseA_v1/results/ORIGINAL_OLS_MAP_SENSITIVITY.json": "4c2f323f2c7c45c623767d99e51996b68f025dc7ad0348134f0d72d4e272688a",
+    "analyses/secondary_studies_1_2/20261203_phaseA_v1/results/R1_SCORES.json": "ebe25866b7129fb8e8076f3717c488e3dd3f07d1ba146527f2979a5b0ae260c3",
+    "analyses/secondary_studies_1_2/20261203_phaseA_v1/results/STRUCTURE_SUMMARY.json": "101b7455ee4993b5bc8411cd4302b1e557df9be9ac21ae1324a4d252839518dc",
+    "analyses/secondary_studies_1_2/20261203_plan_v1/source/PRD_Secondary_Analysis.md": "8e62b78e1f7d3f7abee3caaf985d5ebb15c57ceae445e445dfc7e30cd7de2893",
+    "analyses/secondary_studies_1_2/20261204_phaseBC_v1/CHECKPOINT_STATUS.json": "8a98f3c9a4b9fea42aaffcdac214e1f0c40e9e022b2136fda09b0b020e9cd75c",
+    "analyses/secondary_studies_1_2/20261204_phaseBC_v1/PACKAGE_SEAL.json": "129539416ee6c5ca3d093d98cde29d2d3cd2ec6fdd6015a2b043eaae111d2aa0",
+    "analyses/secondary_studies_1_2/20261204_phaseBC_v1/evidence/ADDITIONAL_VERIFY.json": "d55703974531d0f708a18f3c9fb6f23363f7bf8689d3d528581e995dd9dbdfbd",
+    "analyses/secondary_studies_1_2/20261204_phaseBC_v1/evidence/INDEPENDENT_VERIFY.json": "9e37c97b3cdcdc88e144ad56a6fdc899f42ffe9415c556239bf2ea6281f70144",
+    "analyses/secondary_studies_1_2/20261204_phaseBC_v1/results/CHOICE_AGGREGATE_SCORES.json": "25a4a5e35da8ea03f5515afd85702b7af6b39df1a136e35d15699fdc8f1ccd66",
+    "analyses/secondary_studies_1_2/20261204_phaseBC_v1/results/COMBINED_POLICY_COEFFICIENTS.json": "62ae756bc55b3833472b23c83564475899691da8f275c5bec99ad319514bff91",
+    "analyses/secondary_studies_1_2/20261204_phaseBC_v1/results/FINAL_CHOICE_DISPOSITIONS.json": "cb65dfd80e84a0e2cbf8fbf2012fb738c5e664b37b835ab94af0d2c54f5e8082",
+    "analyses/secondary_studies_1_2/20261204_phaseBC_v1/results/FIRST_ARGMAX_VS_HALF_CREDIT.json": "e4f9bace9ebf5f68d0f0b7be2c31c47a4f14381349a3e2189a94f072dfe1fc7c",
+    "analyses/secondary_studies_1_2/20261204_phaseBC_v1/results/FOUR_INFORMATION_COMPARISONS.json": "eb8a4b43af5f083363e8c355200313a8310ec0bd02d4a5a7eeea391ffc418d3b",
+    "analyses/secondary_studies_1_2/20261204_phaseBC_v1/results/LIKELIHOOD_INTERACTION_METHOD_REVIEW.json": "87f6ca78b530255d565674c2ac72c9c7bfa07de87f1cad4ebcc557e033ae3b4c",
+    "analyses/secondary_studies_1_2/20261204_phaseBC_v1/results/RANDOM_ASSIGNMENT_INFERENCE.json": "1bae9b6910b68356b8eb407e8f9e5aa07c55b52a961aea9f8d597c1c0e11cfb0",
+    "analyses/secondary_studies_1_2/20261204_phaseBC_v1/results/REFITTED_POLICY_SENSITIVITY.json": "3cbb4640ad46dc698a17d0f7747da22c3bf589fb31ab22be144568fe4792cde9",
+    "analyses/secondary_studies_1_2/20261204_phaseBC_v1/results/TIE_MODEL_IDENTIFIABILITY.json": "f8bc134a1d3134131e04bca3e054296fefb65fc899fa9d749bd921fc80581f41"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "do_not_compare_losses_between_panels": true,
+  "figure": "figures/integrated_comparisons.png",
+  "panels": [
+    {
+      "scope": "R1A/B-only inputs;knownBendpointsconsistent",
+      "unit": "74511reserved binary composition responses"
+    },
+    {
+      "scope": "Matched pair-heldout primarymixture;bands1000linked-block conditional percentiles,not validated populationconfidencecoverage;shading\u00b1.005reference",
+      "unit": "46079valid three-alternative information requests"
+    },
+    {
+      "scope": "Samepairholdouts;firstlinkindependent,otherstraintheposition/tiedefaultretrospectively",
+      "unit": "22625valid forced/self finalresponses of23040planned"
+    }
+  ],
+  "script": "figures.py",
+  "source": "results/INTEGRATED_FACTS.json",
+  "vector": "figures/integrated_comparisons.svg"
+}
