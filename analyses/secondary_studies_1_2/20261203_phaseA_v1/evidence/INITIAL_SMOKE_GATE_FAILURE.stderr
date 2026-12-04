@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261203_phaseA_v1/verify_phaseA.py", line 146, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261203_phaseA_v1/verify_phaseA.py", line 141, in main
+    p=argparse.ArgumentParser();p.add_argument('--refit-smoke',action='store_true');args=p.parse_args();out=dict(preservation=original_preservation());data=D.load();out['measurement']=measurement_replay(data);out['joint_graph_draws']=raw_simulations(data);out['D_banks']=D_banks(data,args.refit_smoke)
+                                                                                                                                                                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261203_phaseA_v1/verify_phaseA.py", line 116, in D_banks
+    A=np.array([X[ix[r['i']]]-X[ix[r['j']]] for r in tr]);o=np.array([offset[ix[r['i']]]-offset[ix[r['j']]] for r in tr]);pre=preconditioner(A,n) if A.shape[1]>100 else None;new=fit_logistic(A,o,n,w,m['fit']['alpha'],precondition=pre);unew=offset+X@np.array(new['coefficients']);qnew=expit(np.array([unew[ix[r['i']]]-unew[ix[r['j']]] for r in rr]));diff=float(max(abs(qnew-p)));assert diff<=1e-5;assert np.isclose(new['objective'],objective,atol=1e-9,rtol=1e-7);smoke.append(dict(model=family,max_probability_error=diff,objective_error=abs(new['objective']-objective)))
+                                                                                                                                                                                                                                                                                                                                                                                                 ^^^^^^^^^^
+AssertionError

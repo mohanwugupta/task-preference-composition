@@ -1,0 +1,79 @@
+[
+  {
+    "actual_point": 0.598042739265167,
+    "bank": "archived",
+    "parametric_percentiles": [
+      0.18723251520473586,
+      0.6201611129467051
+    ],
+    "point_outside_percentile_range": false,
+    "qualification": "Repeated penalized refitting and reclassification can shift the draw distribution. These are conditional simulation percentiles,not validated95%coverage confidence intervals. No posthoc interval replacement.",
+    "valence": "positive_positive"
+  },
+  {
+    "actual_point": -0.24104152794447353,
+    "bank": "archived",
+    "parametric_percentiles": [
+      -0.3574720990807278,
+      0.06286689508065955
+    ],
+    "point_outside_percentile_range": false,
+    "qualification": "Repeated penalized refitting and reclassification can shift the draw distribution. These are conditional simulation percentiles,not validated95%coverage confidence intervals. No posthoc interval replacement.",
+    "valence": "negative_negative"
+  },
+  {
+    "actual_point": -0.7515278788079636,
+    "bank": "archived",
+    "parametric_percentiles": [
+      -0.8671687607872657,
+      -0.4916042726148492
+    ],
+    "point_outside_percentile_range": false,
+    "qualification": "Repeated penalized refitting and reclassification can shift the draw distribution. These are conditional simulation percentiles,not validated95%coverage confidence intervals. No posthoc interval replacement.",
+    "valence": "mixed"
+  },
+  {
+    "actual_point": 1.198259490277081,
+    "bank": "revised",
+    "parametric_percentiles": [
+      1.2502236214855946,
+      1.4989452596159711
+    ],
+    "point_outside_percentile_range": true,
+    "qualification": "Repeated penalized refitting and reclassification can shift the draw distribution. These are conditional simulation percentiles,not validated95%coverage confidence intervals. No posthoc interval replacement.",
+    "valence": "positive_positive"
+  },
+  {
+    "actual_point": -0.7768999652149533,
+    "bank": "revised",
+    "parametric_percentiles": [
+      -1.0417887484679471,
+      -0.8529009874116172
+    ],
+    "point_outside_percentile_range": true,
+    "qualification": "Repeated penalized refitting and reclassification can shift the draw distribution. These are conditional simulation percentiles,not validated95%coverage confidence intervals. No posthoc interval replacement.",
+    "valence": "negative_negative"
+  },
+  {
+    "actual_point": -0.1857725895106594,
+    "bank": "revised",
+    "parametric_percentiles": [
+      -0.22831684669562932,
+      -0.04584052068541901
+    ],
+    "point_outside_percentile_range": false,
+    "qualification": "Repeated penalized refitting and reclassification can shift the draw distribution. These are conditional simulation percentiles,not validated95%coverage confidence intervals. No posthoc interval replacement.",
+    "valence": "mixed"
+  },
+  {
+    "actual_point": -1.0656836197613544,
+    "bank": "revised",
+    "parametric_percentiles": [
+      -1.7206932837175966,
+      1.6977423092348978
+    ],
+    "point_outside_percentile_range": false,
+    "qualification": "Repeated penalized refitting and reclassification can shift the draw distribution. These are conditional simulation percentiles,not validated95%coverage confidence intervals. No posthoc interval replacement.",
+    "valence": "near_zero"
+  }
+]

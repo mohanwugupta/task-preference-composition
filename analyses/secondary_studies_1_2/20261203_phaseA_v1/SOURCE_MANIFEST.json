@@ -1,0 +1,12 @@
+{
+  "frozen_parent_commit": "134e33facbf0aaf82aa190909e048b93b65a6610",
+  "audit_commit": "7100d4d54f94161714e59666c5ab4b889c11c90f",
+  "original_inputs": "source/SOURCE_MANIFEST.json",
+  "frozen_plan_seal": "source/PLAN_SEAL.json",
+  "code": "SOURCE_CODE_MANIFEST.json",
+  "fit_index": "FIT_ARTIFACT_INDEX.csv",
+  "dependencies": "DEPENDENCIES.json",
+  "artifact_seal": "PACKAGE_SEAL.json",
+  "private_input_availability": "Exact local files/arrays required,all paths and hashes in original/audit manifests;no network fallback",
+  "source_epoch_note": "Fit specs and saved v1 solver/resume hashes retained;current code hash seal does not claim prospective git commits"
+}

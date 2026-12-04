@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "optimizer_records_by_directory": {
+    "A_regularization": 46,
+    "B_INNER_CALIBRATIONS.json": 405,
+    "B_original.json": 1,
+    "B_original_CROSSFIT_CALIBRATION.json": 1,
+    "B_selected.json": 1,
+    "B_selected_CROSSFIT_CALIBRATION.json": 1,
+    "B_selected_covariance.json.gz": 1,
+    "B_similarity": 1220,
+    "D_bank": 13897,
+    "D_measurement": 98,
+    "D_original.json": 1,
+    "D_selected.json": 1,
+    "D_target_bank": 2812,
+    "base_transfer": 2436,
+    "graph_refits": 800,
+    "measurement_cv": 1701,
+    "order_covariances": 4,
+    "proposed_source_A": 200,
+    "selection_refits": 20300
+  },
+  "total_optimizer_records": 43926,
+  "nonconverged_records": []
+}

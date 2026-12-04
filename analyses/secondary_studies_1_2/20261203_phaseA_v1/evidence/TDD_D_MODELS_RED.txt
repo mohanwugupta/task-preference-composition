@@ -1,0 +1,16 @@
+
+==================================== ERRORS ====================================
+_ ERROR collecting analyses/secondary_studies_1_2/20261203_phaseA_v1/tests/test_D_models.py _
+ImportError while importing test module '/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261203_phaseA_v1/tests/test_D_models.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+../../../.pyenv/versions/3.11.8/lib/python3.11/importlib/__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+analyses/secondary_studies_1_2/20261203_phaseA_v1/tests/test_D_models.py:7: in <module>
+    from direct_models import fit_logistic,objective
+E   ModuleNotFoundError: No module named 'direct_models'
+=========================== short test summary info ============================
+ERROR analyses/secondary_studies_1_2/20261203_phaseA_v1/tests/test_D_models.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.80s

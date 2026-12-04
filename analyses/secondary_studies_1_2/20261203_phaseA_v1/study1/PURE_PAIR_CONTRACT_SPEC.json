@@ -1,0 +1,8 @@
+{
+  "controlled_model": "Existing pair_only folder contains shared count/length controls and can have nonzero extra triple;retain and label pair_with_controls in reports",
+  "correction": "Dedicated pure pair indicators with no nuisance intercept/length/count. Independent metamorphic8subset test verifies extraI3=0 before fits.",
+  "data_and_grid": "Same independently measured B source and permitted D counts;same4 ridge penalties and3 training-only group folds",
+  "no_selection_on_Dheldout": true,
+  "scope": "Prespecified A7 pure-pair prediction:global Dpair benchmark and double\u2192triple extrapolation",
+  "source_sha256": "3aee096e4bdedce20f78f054afa8064a37703e85faf5d2ac89ab2f11d94adb39"
+}

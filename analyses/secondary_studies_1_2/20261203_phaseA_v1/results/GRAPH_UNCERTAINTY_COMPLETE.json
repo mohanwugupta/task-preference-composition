@@ -1,0 +1,7 @@
+{
+  "draws": 200,
+  "original_measurement_graph_intervals": "Original100 archived shared B/D draws retained separately;not falsely paired with revised generative truth",
+  "parameters_and_raw_simulated_wins_preserved": true,
+  "selection_conditional": true,
+  "selection_sensitivity": "50 separate B-only pipeline refits"
+}

@@ -1,0 +1,13 @@
+claim,status,numerical_evidence,artifact,limitation
+Calibration improves addition,strengthened,.693534 to .454602 reserved log loss,results/R1_SCORES.json,Retrospective finite inventory;not internal arithmetic
+Collaborator70–75%gap closure,approximately reconstructed,71.02%method-matched OLS,results/ORIGINAL_OLS_MAP_SENSITIVITY.json,GLS gives80.12%;not exact collaborator code replay
+Uniform3x B scale,not replicated as universal,centered slope .497;median pair ratio .572,results/B_SCALE_DIAGNOSTICS.json,Extreme-span ratio≈2.7;shrinkage is nonuniform
+Pooled .401 and A+B .394,not exactly reconstructed,Main pooled .428765;A_pool .406605,results/R1_COLLABORATOR_RECONSTRUCTIONS.json,All-node/calibration sensitivities change endpoint policy
+Standalone evaluative reuse,strengthened,A_pool .406605 versus pooled .428765,results/FOUR_PRIMARY_SCORE_CONTRASTS.json,Dependent on measurement bridge and conditional uncertainty
+Context-dependent behavioral contribution,measurement-sensitive,9396marginals;132interval candidates;0FDR discoveries,results/REVERSAL_STABILITY.json,"Limited MC resolution,penalty bias;symmetric/nonlinear explanations overlap"
+Positive extra triples imply separate mechanism,not identified,Mean revised extra .155318;exact factorial decomposition,results/STRUCTURE_SUMMARY.json,Pair compensation and nonlinear aggregation alternatives remain
+Similarity generally inadequate,not established,B-only kernel collapse;Dtrained raw kernel R3 .419529,results/D_TARGET_MODEL_SCORES.json,Different input regime;no broad similarity theory rejection
+General probability comprehension,preserved failed generalization,Original restricted main-distribution evidence only,source/ANALYSIS_PLAN.md,Not revalidated;no Study2 analysis/acquisition here
+Evaluative importance and instrumental VOI,pending Phase B,No secondary Study2 analyses run,STUDY2_SECONDARY_RESULTS.md,Requires checkpoint2 source-bank approval
+Evaluation-guided final choice,pending Phase C,Original/audit evidence unchanged,STUDY2_SECONDARY_RESULTS.md,Original invalids/ties/frozen scores must remain
+Shared internal evaluative representation,not identified,Behavioral predictive reuse only,RESEARCHER_TEACHBACK.md,Requires evidence beyond successful behavioral prediction

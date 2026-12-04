@@ -1,0 +1,30 @@
+{
+  "B_primary": "alpha1/no-position/unit sensitivity",
+  "coalesced_orders": "Exact only because independently selected position is identically zero;original oriented counts preserved",
+  "families": [
+    "numeric",
+    "additive",
+    "nonlinear",
+    "valence",
+    "context",
+    "context_base",
+    "pair_only",
+    "linear_main",
+    "linear_semantic",
+    "linear_semantic_raw",
+    "linear_generated"
+  ],
+  "folds": 97,
+  "inner_groups": "Original unordered signed-feature identities;seed42;all parameters/transforms estimated on inner training nodes only",
+  "jobs": 1067,
+  "numeric_controls": "Identical intercept+train-standardized log1p character length+effect count for every controlled family;semantic_raw is named sensitivity",
+  "parameterization": "Learn standardized departures from independent additive prediction;known B nodes fixed in every model. Nonlinear and valence constrain actual slopes,not correction signs.",
+  "retrospective": true,
+  "ridge_alpha": [
+    0.1,
+    1,
+    10,
+    100
+  ],
+  "source_sha256": "b89e4c897b8f1286a0a987a3e268adcdf824cbbc80997783b320d159dfd2827a"
+}

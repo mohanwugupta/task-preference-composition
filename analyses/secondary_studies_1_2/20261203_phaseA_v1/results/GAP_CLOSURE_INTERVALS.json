@@ -1,0 +1,162 @@
+[
+  {
+    "clipped": false,
+    "interval": [
+      0.0,
+      0.0
+    ],
+    "model": "archived_addition",
+    "nonpositive_denominator_replicates": 0,
+    "point": 0.0
+  },
+  {
+    "clipped": false,
+    "interval": [
+      1.163893874824681,
+      1.730100489942018
+    ],
+    "model": "archived_addition_lambda",
+    "nonpositive_denominator_replicates": 0,
+    "point": 1.3731399177462416
+  },
+  {
+    "clipped": false,
+    "interval": [
+      1.0,
+      1.0
+    ],
+    "model": "archived_transfer",
+    "nonpositive_denominator_replicates": 0,
+    "point": 1.0
+  },
+  {
+    "clipped": false,
+    "interval": [
+      1.1980266864647244,
+      1.8257607295699247
+    ],
+    "model": "revised_addition",
+    "nonpositive_denominator_replicates": 0,
+    "point": 1.4475231433903766
+  },
+  {
+    "clipped": false,
+    "interval": [
+      1.0098929919281958,
+      1.585546692922668
+    ],
+    "model": "revised_addition_lambda",
+    "nonpositive_denominator_replicates": 0,
+    "point": 1.2839904045512367
+  },
+  {
+    "clipped": false,
+    "interval": [
+      1.3814694581008753,
+      2.0358103322399277
+    ],
+    "model": "pooled",
+    "nonpositive_denominator_replicates": 0,
+    "point": 1.6040503588136743
+  },
+  {
+    "clipped": false,
+    "interval": [
+      1.4492138090636357,
+      2.0156639880601515
+    ],
+    "model": "transfer",
+    "nonpositive_denominator_replicates": 0,
+    "point": 1.6463372944628816
+  },
+  {
+    "clipped": false,
+    "interval": [
+      1.4090467646969933,
+      2.0788784745297115
+    ],
+    "model": "partial",
+    "nonpositive_denominator_replicates": 0,
+    "point": 1.6551288888522981
+  },
+  {
+    "clipped": false,
+    "interval": [
+      1.466256892521361,
+      2.1363662630934654
+    ],
+    "model": "A_pool",
+    "nonpositive_denominator_replicates": 0,
+    "point": 1.7383043844476238
+  },
+  {
+    "clipped": false,
+    "interval": [
+      1.464829260927183,
+      2.140880980425367
+    ],
+    "model": "A_context",
+    "nonpositive_denominator_replicates": 0,
+    "point": 1.7392364821510327
+  },
+  {
+    "clipped": false,
+    "interval": [
+      1.2019407590912,
+      1.7740723727118322
+    ],
+    "model": "revised_weakened",
+    "nonpositive_denominator_replicates": 0,
+    "point": 1.4624424772762485
+  },
+  {
+    "clipped": false,
+    "interval": [
+      0.9678614146044663,
+      1.4455852565981393
+    ],
+    "model": "revised_mean",
+    "nonpositive_denominator_replicates": 0,
+    "point": 1.1708860751959775
+  },
+  {
+    "clipped": false,
+    "interval": [
+      0.46460301117533703,
+      0.7791917121781203
+    ],
+    "model": "archived_pooled_B",
+    "nonpositive_denominator_replicates": 0,
+    "point": 0.6019485061822596
+  },
+  {
+    "clipped": false,
+    "interval": [
+      0.690311239210835,
+      1.1580626019332823
+    ],
+    "model": "archived_pooled_B_all_nodes",
+    "nonpositive_denominator_replicates": 0,
+    "point": 0.8763716297699461
+  },
+  {
+    "clipped": false,
+    "interval": [
+      -0.27910597717823604,
+      0.3927317489780089
+    ],
+    "model": "calibrated_similarity",
+    "nonpositive_denominator_replicates": 0,
+    "point": -0.15374297380777463
+  },
+  {
+    "clipped": false,
+    "interval": [
+      -2.9765395009772244,
+      -1.1803159750661825
+    ],
+    "model": "archived_similarity",
+    "nonpositive_denominator_replicates": 0,
+    "point": -1.9030891742219782
+  }
+]

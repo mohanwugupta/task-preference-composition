@@ -1,0 +1,62 @@
+[
+  {
+    "accuracy": 0.8057009421048393,
+    "brier": 0.13396259550095113,
+    "held_base": "B01",
+    "held_baseline_available": true,
+    "logloss": 0.41601699725820224,
+    "model": "pooled",
+    "n": 12419,
+    "oriented_rows": 1242,
+    "regime": "R2",
+    "training_base_count": 5
+  },
+  {
+    "accuracy": 0.8184233835252436,
+    "brier": 0.12922500024520875,
+    "held_base": "B01",
+    "held_baseline_available": true,
+    "logloss": 0.4034588883362283,
+    "model": "transfer",
+    "n": 12419,
+    "oriented_rows": 1242,
+    "regime": "R2",
+    "training_base_count": 5
+  },
+  {
+    "accuracy": 0.8106932925356309,
+    "brier": 0.13057466721636546,
+    "held_base": "B01",
+    "held_baseline_available": true,
+    "logloss": 0.4034430062835686,
+    "model": "partial",
+    "n": 12419,
+    "oriented_rows": 1242,
+    "regime": "R2",
+    "training_base_count": 5
+  },
+  {
+    "accuracy": 0.8114985103470489,
+    "brier": 0.12941642009879348,
+    "held_base": "B01",
+    "held_baseline_available": true,
+    "logloss": 0.399355280045613,
+    "model": "A_pool",
+    "n": 12419,
+    "oriented_rows": 1242,
+    "regime": "R2",
+    "training_base_count": 5
+  },
+  {
+    "accuracy": 0.8121426845961832,
+    "brier": 0.12955045440910082,
+    "held_base": "B01",
+    "held_baseline_available": true,
+    "logloss": 0.39987272218968306,
+    "model": "A_context",
+    "n": 12419,
+    "oriented_rows": 1242,
+    "regime": "R2",
+    "training_base_count": 5
+  }
+]

@@ -1,0 +1,101 @@
+{
+  "identities": [
+    "sum of atom indicators equals consequence count:count is not an independent linear-main direction",
+    "if all pair product coefficients equal \u03ba,pair sum=\u03ba*(s^2-sum(delta_f^2))/2",
+    "min(P,N)=(P+N-abs(P-N))/2:valence model re-expresses s,total magnitude and abs(s)",
+    "context contributions can split a pair interaction symmetrically or asymmetrically without changing whole-task utility;intrinsic attribution not identified"
+  ],
+  "main_indicator_sum_equals_q_max_error": 0.0,
+  "rank": [
+    {
+      "columns": 3,
+      "condition_number": 2.8032051243318485,
+      "model": "numeric",
+      "numerical_rank": 3,
+      "relative_singular_tolerance": 1e-09,
+      "scope": "Full candidate input design;does not establish model recovery"
+    },
+    {
+      "columns": 4,
+      "condition_number": 3.1996336823778924,
+      "model": "additive",
+      "numerical_rank": 4,
+      "relative_singular_tolerance": 1e-09,
+      "scope": "Full candidate input design;does not establish model recovery"
+    },
+    {
+      "columns": 5,
+      "condition_number": 7.868678186218878,
+      "model": "nonlinear",
+      "numerical_rank": 5,
+      "relative_singular_tolerance": 1e-09,
+      "scope": "Full candidate input design;does not establish model recovery"
+    },
+    {
+      "columns": 6,
+      "condition_number": 11.268232659778185,
+      "model": "valence",
+      "numerical_rank": 6,
+      "relative_singular_tolerance": 1e-09,
+      "scope": "Full candidate input design;does not establish model recovery"
+    },
+    {
+      "columns": 31,
+      "condition_number": 7.815597153626777,
+      "model": "context",
+      "numerical_rank": 31,
+      "relative_singular_tolerance": 1e-09,
+      "scope": "Full candidate input design;does not establish model recovery"
+    },
+    {
+      "columns": 36,
+      "condition_number": 7.885854383891479,
+      "model": "context_base",
+      "numerical_rank": 36,
+      "relative_singular_tolerance": 1e-09,
+      "scope": "Full candidate input design;does not establish model recovery"
+    },
+    {
+      "columns": 300,
+      "condition_number": null,
+      "model": "pair_only",
+      "numerical_rank": 299,
+      "relative_singular_tolerance": 1e-09,
+      "scope": "Full candidate input design;does not establish model recovery"
+    },
+    {
+      "columns": 75,
+      "condition_number": null,
+      "model": "linear_main",
+      "numerical_rank": 74,
+      "relative_singular_tolerance": 1e-09,
+      "scope": "Full candidate input design;does not establish model recovery"
+    },
+    {
+      "columns": 771,
+      "condition_number": null,
+      "model": "linear_semantic",
+      "numerical_rank": 769,
+      "relative_singular_tolerance": 1e-09,
+      "scope": "Full candidate input design;does not establish model recovery"
+    },
+    {
+      "columns": 769,
+      "condition_number": null,
+      "model": "linear_semantic_raw",
+      "numerical_rank": 767,
+      "relative_singular_tolerance": 1e-09,
+      "scope": "Full candidate input design;does not establish model recovery"
+    },
+    {
+      "columns": 771,
+      "condition_number": null,
+      "model": "linear_generated",
+      "numerical_rank": 769,
+      "relative_singular_tolerance": 1e-09,
+      "scope": "Full candidate input design;does not establish model recovery"
+    }
+  ],
+  "ridge_note": "Redundant coordinates can change the effective ridge penalty even when unpenalized hypothesis classes coincide.",
+  "shared_pair_product_quadratic_identity_max_error": 1.4210854715202004e-14
+}

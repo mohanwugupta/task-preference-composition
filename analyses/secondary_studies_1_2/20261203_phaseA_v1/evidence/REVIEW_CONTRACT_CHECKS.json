@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "proposed_A_draw_objectives": 200,
+  "max_objective_error": 1.8189894035458565e-12,
+  "source_A_anchors": 73,
+  "source_task_anchors": 4164,
+  "paired_draws": 200,
+  "source_raw_wins_seed_verified": true,
+  "all_preexisting_tracked_files_unchanged": true,
+  "local_report_links_valid": true,
+  "pure_pair_actual_triples_verified": 3888,
+  "PhaseB_not_started": true,
+  "paid_calls": 0
+}

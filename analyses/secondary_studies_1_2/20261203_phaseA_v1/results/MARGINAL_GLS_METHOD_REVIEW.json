@@ -1,0 +1,20 @@
+{
+  "panel": "Additional marginal-target full-covariance GLS fitting",
+  "status": "blocked_pending_methodological_review",
+  "bootstrap_draws": 200,
+  "contextual_targets": 9396,
+  "maximum_empirical_covariance_rank": 199,
+  "numerical_empirical_covariance_rank": 199,
+  "relative_rank_tolerance": 1e-09,
+  "conditional_identifiable_task_contrast_dimension_at_least": 3726,
+  "issue": "The200draw empirical covariance cannot identify thousands of covariance directions. Flooring at1e-8 would assign artificial near-zero variance to unsampled directions,not merely fix roundoff.",
+  "affected_work": "Dedicated GLS fitting on full marginal target vector;not the direct count-likelihood context bank or graph-refit descriptive marginal estimates",
+  "unaffected_work": "All raw conditions,all marginals,direct-count alternative bank,prediction intervals and covariance-rank evidence preserved",
+  "proposed_solutions": [
+    "Researcher-approved analytical graph-Hessian covariance with bootstrap validation",
+    "Researcher-approved statistical covariance shrinkage/model on identifiable contrast space",
+    "Additional predeclared simulations or lower-dimensional target estimands after review"
+  ],
+  "no_affected_GLS_fit_executed": true,
+  "approval_required_by": "Frozen analysis plan section10:methodological amendments reviewed before affected analyses"
+}

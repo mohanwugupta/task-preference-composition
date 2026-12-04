@@ -1,0 +1,49 @@
+{"jobs_finished": 9, "jobs_total": 189, "seconds": 2.1}
+{"jobs_finished": 18, "jobs_total": 189, "seconds": 3.7}
+{"jobs_finished": 27, "jobs_total": 189, "seconds": 5.5}
+{"jobs_finished": 36, "jobs_total": 189, "seconds": 7.3}
+{"jobs_finished": 45, "jobs_total": 189, "seconds": 9.1}
+{"jobs_finished": 54, "jobs_total": 189, "seconds": 10.9}
+{"jobs_finished": 63, "jobs_total": 189, "seconds": 12.6}
+{"jobs_finished": 72, "jobs_total": 189, "seconds": 14.2}
+{"jobs_finished": 81, "jobs_total": 189, "seconds": 16.0}
+{"jobs_finished": 90, "jobs_total": 189, "seconds": 17.6}
+{"jobs_finished": 99, "jobs_total": 189, "seconds": 19.2}
+{"jobs_finished": 108, "jobs_total": 189, "seconds": 20.7}
+{"jobs_finished": 117, "jobs_total": 189, "seconds": 22.5}
+{"jobs_finished": 126, "jobs_total": 189, "seconds": 24.2}
+{"jobs_finished": 135, "jobs_total": 189, "seconds": 26.1}
+{"jobs_finished": 144, "jobs_total": 189, "seconds": 28.2}
+{"jobs_finished": 153, "jobs_total": 189, "seconds": 29.8}
+{"jobs_finished": 162, "jobs_total": 189, "seconds": 31.6}
+{"jobs_finished": 171, "jobs_total": 189, "seconds": 33.1}
+{"jobs_finished": 180, "jobs_total": 189, "seconds": 34.7}
+{"jobs_finished": 189, "jobs_total": 189, "seconds": 37.3}
+Traceback (most recent call last):
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261203_phaseA_v1/run_measurement.py", line 84, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261203_phaseA_v1/run_measurement.py", line 78, in main
+    save(HERE/'study1/B_GRID_SCORES.json',out);save(HERE/'study1/B_OUTER_SELECTIONS.json',outer_selections);save(HERE/'study1/B_NESTED_PIPELINES.json',pipeline);save(HERE/'study1/B_INNER_CALIBRATIONS.json',inner_calibrations);save(HERE/'study1/B_SELECTION.json',choice)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261203_phaseA_v1/run_measurement.py", line 17, in save
+    else:p.write_text(json.dumps(x,indent=2,sort_keys=True)+'\n')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mg9965/.pyenv/versions/3.11.8/lib/python3.11/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/Users/mg9965/.pyenv/versions/3.11.8/lib/python3.11/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/Users/mg9965/.pyenv/versions/3.11.8/lib/python3.11/json/encoder.py", line 430, in _iterencode
+    yield from _iterencode_list(o, _current_indent_level)
+  File "/Users/mg9965/.pyenv/versions/3.11.8/lib/python3.11/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/Users/mg9965/.pyenv/versions/3.11.8/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/Users/mg9965/.pyenv/versions/3.11.8/lib/python3.11/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/Users/mg9965/.pyenv/versions/3.11.8/lib/python3.11/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable

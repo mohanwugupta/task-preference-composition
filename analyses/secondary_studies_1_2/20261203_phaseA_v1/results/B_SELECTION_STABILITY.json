@@ -1,0 +1,407 @@
+{
+  "D_used": false,
+  "draws": [
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 0
+    },
+    {
+      "configuration": {
+        "alpha": 0.1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 1
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 2
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 3
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 4
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 5
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 6
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 7
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 8
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 9
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 10
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 11
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 12
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 13
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 14
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 15
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 16
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 17
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 18
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 19
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 20
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 21
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 22
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 23
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 24
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 25
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 26
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 27
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 28
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 29
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 30
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 31
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 32
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 33
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 34
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 35
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 36
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 37
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 38
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 39
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 40
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 41
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 42
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 43
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 44
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 45
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 46
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 47
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 48
+    },
+    {
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "draw": 49
+    }
+  ],
+  "refits": 50,
+  "simulation": "Conditional parametric bootstrap of B only;repeats final5-fold selection;not all nested outer-estimator performance evaluation"
+}

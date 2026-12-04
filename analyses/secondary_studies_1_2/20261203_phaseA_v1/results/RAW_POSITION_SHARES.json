@@ -1,0 +1,146 @@
+[
+  {
+    "base": "B01",
+    "n": 2879,
+    "physical_A_choices": 1390,
+    "scope": "Raw marginal order diagnostic;not independently calibrated position coefficient",
+    "share": 0.48280653004515456,
+    "stage": "B"
+  },
+  {
+    "base": "B02",
+    "n": 2880,
+    "physical_A_choices": 1352,
+    "scope": "Raw marginal order diagnostic;not independently calibrated position coefficient",
+    "share": 0.46944444444444444,
+    "stage": "B"
+  },
+  {
+    "base": "B03",
+    "n": 2880,
+    "physical_A_choices": 1414,
+    "scope": "Raw marginal order diagnostic;not independently calibrated position coefficient",
+    "share": 0.4909722222222222,
+    "stage": "B"
+  },
+  {
+    "base": "B04",
+    "n": 2880,
+    "physical_A_choices": 1379,
+    "scope": "Raw marginal order diagnostic;not independently calibrated position coefficient",
+    "share": 0.47881944444444446,
+    "stage": "B"
+  },
+  {
+    "base": "B05",
+    "n": 2880,
+    "physical_A_choices": 1484,
+    "scope": "Raw marginal order diagnostic;not independently calibrated position coefficient",
+    "share": 0.5152777777777777,
+    "stage": "B"
+  },
+  {
+    "base": "B06",
+    "n": 2879,
+    "physical_A_choices": 1303,
+    "scope": "Raw marginal order diagnostic;not independently calibrated position coefficient",
+    "share": 0.4525877040639111,
+    "stage": "B"
+  },
+  {
+    "base": "B01",
+    "n": 45178,
+    "physical_A_choices": 22708,
+    "scope": "Raw marginal order diagnostic;not independently calibrated position coefficient",
+    "share": 0.5026340254105981,
+    "stage": "D_train"
+  },
+  {
+    "base": "B02",
+    "n": 45179,
+    "physical_A_choices": 21719,
+    "scope": "Raw marginal order diagnostic;not independently calibrated position coefficient",
+    "share": 0.4807321985878395,
+    "stage": "D_train"
+  },
+  {
+    "base": "B03",
+    "n": 45179,
+    "physical_A_choices": 22816,
+    "scope": "Raw marginal order diagnostic;not independently calibrated position coefficient",
+    "share": 0.5050133911773169,
+    "stage": "D_train"
+  },
+  {
+    "base": "B04",
+    "n": 45178,
+    "physical_A_choices": 22707,
+    "scope": "Raw marginal order diagnostic;not independently calibrated position coefficient",
+    "share": 0.5026118907432822,
+    "stage": "D_train"
+  },
+  {
+    "base": "B05",
+    "n": 45179,
+    "physical_A_choices": 22724,
+    "scope": "Raw marginal order diagnostic;not independently calibrated position coefficient",
+    "share": 0.5029770468580536,
+    "stage": "D_train"
+  },
+  {
+    "base": "B06",
+    "n": 45177,
+    "physical_A_choices": 22813,
+    "scope": "Raw marginal order diagnostic;not independently calibrated position coefficient",
+    "share": 0.5049693428071806,
+    "stage": "D_train"
+  },
+  {
+    "base": "B01",
+    "n": 12419,
+    "physical_A_choices": 5715,
+    "scope": "Raw marginal order diagnostic;not independently calibrated position coefficient",
+    "share": 0.46018197922538046,
+    "stage": "D_reserved"
+  },
+  {
+    "base": "B02",
+    "n": 12417,
+    "physical_A_choices": 5713,
+    "scope": "Raw marginal order diagnostic;not independently calibrated position coefficient",
+    "share": 0.46009503100587906,
+    "stage": "D_reserved"
+  },
+  {
+    "base": "B03",
+    "n": 12419,
+    "physical_A_choices": 5848,
+    "scope": "Raw marginal order diagnostic;not independently calibrated position coefficient",
+    "share": 0.4708913761172397,
+    "stage": "D_reserved"
+  },
+  {
+    "base": "B04",
+    "n": 12419,
+    "physical_A_choices": 5635,
+    "scope": "Raw marginal order diagnostic;not independently calibrated position coefficient",
+    "share": 0.4537402367340366,
+    "stage": "D_reserved"
+  },
+  {
+    "base": "B05",
+    "n": 12420,
+    "physical_A_choices": 5897,
+    "scope": "Raw marginal order diagnostic;not independently calibrated position coefficient",
+    "share": 0.47479871175523347,
+    "stage": "D_reserved"
+  },
+  {
+    "base": "B06",
+    "n": 12417,
+    "physical_A_choices": 5693,
+    "scope": "Raw marginal order diagnostic;not independently calibrated position coefficient",
+    "share": 0.4584843359909801,
+    "stage": "D_reserved"
+  }
+]

@@ -1,0 +1,158 @@
+{
+  "archived_context": {
+    "FDR_supported": 0,
+    "eligible_marginals": 9396,
+    "interval_supported_candidates": 112,
+    "limitation": "Finite200/100draw tail resolution can prevent local BH discoveries;non-discovery is not evidence of no contextual contribution",
+    "minimum_bidirectional_bootstrap_p": 0.019801980198019802
+  },
+  "archived_extra": {
+    "interval": [
+      0.28475611095762976,
+      0.6563063942797955
+    ],
+    "mean": 0.5081085937115237
+  },
+  "archived_pairs": [
+    {
+      "bank": "archived",
+      "draw_membership_count_range": [
+        325,
+        361
+      ],
+      "empirical_valence_reclassified_inside_each_draw": true,
+      "interval": [
+        0.18723251520473586,
+        0.6201611129467051
+      ],
+      "mean": 0.598042739265167,
+      "n": 347,
+      "valence": "positive_positive"
+    },
+    {
+      "bank": "archived",
+      "draw_membership_count_range": [
+        478,
+        532
+      ],
+      "empirical_valence_reclassified_inside_each_draw": true,
+      "interval": [
+        -0.3574720990807278,
+        0.06286689508065955
+      ],
+      "mean": -0.24104152794447353,
+      "n": 512,
+      "valence": "negative_negative"
+    },
+    {
+      "bank": "archived",
+      "draw_membership_count_range": [
+        890,
+        943
+      ],
+      "empirical_valence_reclassified_inside_each_draw": true,
+      "interval": [
+        -0.8671687607872657,
+        -0.4916042726148492
+      ],
+      "mean": -0.7515278788079636,
+      "n": 923,
+      "valence": "mixed"
+    },
+    {
+      "bank": "archived",
+      "draw_membership_count_range": [
+        0,
+        45
+      ],
+      "empirical_valence_reclassified_inside_each_draw": true,
+      "interval": [
+        -2.5475309945667037,
+        2.1146961671346727
+      ],
+      "mean": null,
+      "n": 0,
+      "valence": "near_zero"
+    }
+  ],
+  "original_source_graph_draws": 100,
+  "revised_context": {
+    "FDR_supported": 0,
+    "eligible_marginals": 9396,
+    "interval_supported_candidates": 132,
+    "limitation": "Finite200/100draw tail resolution can prevent local BH discoveries;non-discovery is not evidence of no contextual contribution",
+    "minimum_bidirectional_bootstrap_p": 0.009950248756218905
+  },
+  "revised_extra": {
+    "interval": [
+      0.024985640994381116,
+      0.19204316037217214
+    ],
+    "mean": 0.15531782792243923
+  },
+  "revised_joint_graph_draws": 200,
+  "revised_pairs": [
+    {
+      "bank": "revised",
+      "draw_membership_count_range": [
+        323,
+        371
+      ],
+      "empirical_valence_reclassified_inside_each_draw": true,
+      "interval": [
+        1.2502236214855946,
+        1.4989452596159711
+      ],
+      "mean": 1.198259490277081,
+      "n": 349,
+      "valence": "positive_positive"
+    },
+    {
+      "bank": "revised",
+      "draw_membership_count_range": [
+        467,
+        524
+      ],
+      "empirical_valence_reclassified_inside_each_draw": true,
+      "interval": [
+        -1.0417887484679471,
+        -0.8529009874116172
+      ],
+      "mean": -0.7768999652149533,
+      "n": 495,
+      "valence": "negative_negative"
+    },
+    {
+      "bank": "revised",
+      "draw_membership_count_range": [
+        880,
+        941
+      ],
+      "empirical_valence_reclassified_inside_each_draw": true,
+      "interval": [
+        -0.22831684669562932,
+        -0.04584052068541901
+      ],
+      "mean": -0.1857725895106594,
+      "n": 923,
+      "valence": "mixed"
+    },
+    {
+      "bank": "revised",
+      "draw_membership_count_range": [
+        0,
+        56
+      ],
+      "empirical_valence_reclassified_inside_each_draw": true,
+      "interval": [
+        -1.7206932837175966,
+        1.6977423092348978
+      ],
+      "mean": -1.0656836197613544,
+      "n": 15,
+      "valence": "near_zero"
+    }
+  ],
+  "unique_pair_conditions": 1782,
+  "unique_triple_conditions": 1944
+}

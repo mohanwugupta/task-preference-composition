@@ -1,0 +1,355 @@
+{
+  "interpretation": "Hyperparameters selected on inner folds;outer edge responses excluded from all measurement/pooling fits and hyperparameter selection. Full-data final pooling choice is separately sealed.",
+  "rows": [
+    {
+      "accuracy": 0.8622463561017434,
+      "brier": 0.10824763304459686,
+      "configuration": {
+        "kind": "pooled",
+        "rhod": 1.0,
+        "rhoe": 1.0
+      },
+      "kind": "pooled",
+      "logloss": 0.358590350743457,
+      "n": 3499,
+      "oriented_rows": 350,
+      "outer": 0
+    },
+    {
+      "accuracy": 0.825664475564447,
+      "brier": 0.13588002719495126,
+      "configuration": {
+        "kind": "transfer",
+        "rhod": 1.0,
+        "rhoe": 1.0
+      },
+      "kind": "transfer",
+      "logloss": 0.43681222715299045,
+      "n": 3499,
+      "oriented_rows": 350,
+      "outer": 0
+    },
+    {
+      "accuracy": 0.8645327236353244,
+      "brier": 0.10807813618498445,
+      "configuration": {
+        "kind": "partial",
+        "rhod": 100,
+        "rhoe": 1.0
+      },
+      "kind": "partial",
+      "logloss": 0.3578224511064203,
+      "n": 3499,
+      "oriented_rows": 350,
+      "outer": 0
+    },
+    {
+      "accuracy": 0.8645327236353244,
+      "brier": 0.10780620876329924,
+      "configuration": {
+        "kind": "A_pool",
+        "rhod": 1.0,
+        "rhoe": 1
+      },
+      "kind": "A_pool",
+      "logloss": 0.35742522335746263,
+      "n": 3499,
+      "oriented_rows": 350,
+      "outer": 0
+    },
+    {
+      "accuracy": 0.8645327236353244,
+      "brier": 0.10810814094244031,
+      "configuration": {
+        "kind": "A_context",
+        "rhod": 100,
+        "rhoe": 1
+      },
+      "kind": "A_context",
+      "logloss": 0.35814944012074823,
+      "n": 3499,
+      "oriented_rows": 350,
+      "outer": 0
+    },
+    {
+      "accuracy": 0.8409090909090909,
+      "brier": 0.10956109026862616,
+      "configuration": {
+        "kind": "pooled",
+        "rhod": 1.0,
+        "rhoe": 1.0
+      },
+      "kind": "pooled",
+      "logloss": 0.3558866519203347,
+      "n": 3520,
+      "oriented_rows": 352,
+      "outer": 1
+    },
+    {
+      "accuracy": 0.8403409090909091,
+      "brier": 0.13661721578352679,
+      "configuration": {
+        "kind": "transfer",
+        "rhod": 1.0,
+        "rhoe": 1.0
+      },
+      "kind": "transfer",
+      "logloss": 0.4404630168601197,
+      "n": 3520,
+      "oriented_rows": 352,
+      "outer": 1
+    },
+    {
+      "accuracy": 0.8511363636363637,
+      "brier": 0.10938454404264736,
+      "configuration": {
+        "kind": "partial",
+        "rhod": 100,
+        "rhoe": 1.0
+      },
+      "kind": "partial",
+      "logloss": 0.35688282762403356,
+      "n": 3520,
+      "oriented_rows": 352,
+      "outer": 1
+    },
+    {
+      "accuracy": 0.85,
+      "brier": 0.10999183747179202,
+      "configuration": {
+        "kind": "A_pool",
+        "rhod": 1.0,
+        "rhoe": 10
+      },
+      "kind": "A_pool",
+      "logloss": 0.36052025329429005,
+      "n": 3520,
+      "oriented_rows": 352,
+      "outer": 1
+    },
+    {
+      "accuracy": 0.85,
+      "brier": 0.1101885752402415,
+      "configuration": {
+        "kind": "A_context",
+        "rhod": 100,
+        "rhoe": 10
+      },
+      "kind": "A_context",
+      "logloss": 0.3608404753768879,
+      "n": 3520,
+      "oriented_rows": 352,
+      "outer": 1
+    },
+    {
+      "accuracy": 0.8396360534546489,
+      "brier": 0.11830219287742455,
+      "configuration": {
+        "kind": "pooled",
+        "rhod": 1.0,
+        "rhoe": 1.0
+      },
+      "kind": "pooled",
+      "logloss": 0.37849495124158955,
+      "n": 3517,
+      "oriented_rows": 352,
+      "outer": 2
+    },
+    {
+      "accuracy": 0.8117713960762013,
+      "brier": 0.14392882128233592,
+      "configuration": {
+        "kind": "transfer",
+        "rhod": 1.0,
+        "rhoe": 1.0
+      },
+      "kind": "transfer",
+      "logloss": 0.4574480565870431,
+      "n": 3517,
+      "oriented_rows": 352,
+      "outer": 2
+    },
+    {
+      "accuracy": 0.836792721069093,
+      "brier": 0.11720879487570919,
+      "configuration": {
+        "kind": "partial",
+        "rhod": 100,
+        "rhoe": 1.0
+      },
+      "kind": "partial",
+      "logloss": 0.37805155410284824,
+      "n": 3517,
+      "oriented_rows": 352,
+      "outer": 2
+    },
+    {
+      "accuracy": 0.8379300540233153,
+      "brier": 0.11675455771975113,
+      "configuration": {
+        "kind": "A_pool",
+        "rhod": 1.0,
+        "rhoe": 1
+      },
+      "kind": "A_pool",
+      "logloss": 0.37736839780072673,
+      "n": 3517,
+      "oriented_rows": 352,
+      "outer": 2
+    },
+    {
+      "accuracy": 0.8379300540233153,
+      "brier": 0.11726535576201409,
+      "configuration": {
+        "kind": "A_context",
+        "rhod": 100,
+        "rhoe": 1
+      },
+      "kind": "A_context",
+      "logloss": 0.3784693036310982,
+      "n": 3517,
+      "oriented_rows": 352,
+      "outer": 2
+    },
+    {
+      "accuracy": 0.84938553872535,
+      "brier": 0.11343547498109775,
+      "configuration": {
+        "kind": "pooled",
+        "rhod": 1.0,
+        "rhoe": 1.0
+      },
+      "kind": "pooled",
+      "logloss": 0.3733224058011459,
+      "n": 3499,
+      "oriented_rows": 350,
+      "outer": 3
+    },
+    {
+      "accuracy": 0.8310945984567019,
+      "brier": 0.1430916371095916,
+      "configuration": {
+        "kind": "transfer",
+        "rhod": 1.0,
+        "rhoe": 1.0
+      },
+      "kind": "transfer",
+      "logloss": 0.45643430829348836,
+      "n": 3499,
+      "oriented_rows": 350,
+      "outer": 3
+    },
+    {
+      "accuracy": 0.8482423549585596,
+      "brier": 0.11325117790122366,
+      "configuration": {
+        "kind": "partial",
+        "rhod": 100,
+        "rhoe": 1.0
+      },
+      "kind": "partial",
+      "logloss": 0.37417171896408324,
+      "n": 3499,
+      "oriented_rows": 350,
+      "outer": 3
+    },
+    {
+      "accuracy": 0.8573878250928837,
+      "brier": 0.11471015075496106,
+      "configuration": {
+        "kind": "A_pool",
+        "rhod": 1.0,
+        "rhoe": 10
+      },
+      "kind": "A_pool",
+      "logloss": 0.37978505039971494,
+      "n": 3499,
+      "oriented_rows": 350,
+      "outer": 3
+    },
+    {
+      "accuracy": 0.8573878250928837,
+      "brier": 0.11492840642258739,
+      "configuration": {
+        "kind": "A_context",
+        "rhod": 100,
+        "rhoe": 10
+      },
+      "kind": "A_context",
+      "logloss": 0.38026320343334874,
+      "n": 3499,
+      "oriented_rows": 350,
+      "outer": 3
+    },
+    {
+      "accuracy": 0.8711864406779661,
+      "brier": 0.10486519544257317,
+      "configuration": {
+        "kind": "pooled",
+        "rhod": 1.0,
+        "rhoe": 1.0
+      },
+      "kind": "pooled",
+      "logloss": 0.346497798240118,
+      "n": 3540,
+      "oriented_rows": 354,
+      "outer": 4
+    },
+    {
+      "accuracy": 0.8570621468926554,
+      "brier": 0.12650010357397437,
+      "configuration": {
+        "kind": "transfer",
+        "rhod": 1.0,
+        "rhoe": 1.0
+      },
+      "kind": "transfer",
+      "logloss": 0.41729396498527105,
+      "n": 3540,
+      "oriented_rows": 354,
+      "outer": 4
+    },
+    {
+      "accuracy": 0.867231638418079,
+      "brier": 0.10407558022597636,
+      "configuration": {
+        "kind": "partial",
+        "rhod": 100,
+        "rhoe": 1.0
+      },
+      "kind": "partial",
+      "logloss": 0.34564754634557127,
+      "n": 3540,
+      "oriented_rows": 354,
+      "outer": 4
+    },
+    {
+      "accuracy": 0.8717514124293785,
+      "brier": 0.10536105770188858,
+      "configuration": {
+        "kind": "A_pool",
+        "rhod": 1.0,
+        "rhoe": 10
+      },
+      "kind": "A_pool",
+      "logloss": 0.351181231514906,
+      "n": 3540,
+      "oriented_rows": 354,
+      "outer": 4
+    },
+    {
+      "accuracy": 0.8717514124293785,
+      "brier": 0.10547592001414981,
+      "configuration": {
+        "kind": "A_context",
+        "rhod": 100,
+        "rhoe": 10
+      },
+      "kind": "A_context",
+      "logloss": 0.3514501479394787,
+      "n": 3540,
+      "oriented_rows": 354,
+      "outer": 4
+    }
+  ]
+}

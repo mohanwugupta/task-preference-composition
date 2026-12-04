@@ -1,0 +1,6 @@
+{"B_pool_outer": 0, "seconds": 0.3650528750149533}
+{"B_pool_outer": 1, "seconds": 0.49742191698169336}
+{"B_pool_outer": 2, "seconds": 0.6291003340156749}
+{"B_pool_outer": 3, "seconds": 0.7627019169740379}
+{"B_pool_outer": 4, "seconds": 0.8957378750201315}
+{"status": "R1_complete", "scores": [["archived_addition", 0.6935339723663813], ["archived_addition_lambda", 0.46687961919207344], ["archived_transfer", 0.528471147926524], ["revised_addition", 0.45460171387630527], ["revised_addition_lambda", 0.48159488963747926], ["pooled", 0.4287648895968298], ["transfer", 0.42178488856166513], ["partial", 0.42033372316041845], ["A_pool", 0.4066045409332691], ["A_context", 0.4064506862536905], ["revised_weakened", 0.452139086486342], ["revised_mean", 0.5002642096972342], ["archived_pooled_B", 0.5941746517685846], ["archived_pooled_B_all_nodes", 0.5488775958975931]], "seconds": 3.633844959025737}

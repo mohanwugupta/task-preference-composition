@@ -1,0 +1,1744 @@
+[
+  {
+    "draw_percentiles": [
+      -0.08375363083616578,
+      0.02413806605463326
+    ],
+    "group": "context_count",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "2",
+    "mean_absolute_change_descriptive": 1.3901667233925556,
+    "mean_contextual_change": -0.03335215325764589,
+    "n": 5832,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.020075157124077744,
+      0.28969442169146287
+    ],
+    "group": "base",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "B06",
+    "mean_absolute_change_descriptive": 1.1550503651108774,
+    "mean_contextual_change": 0.17644070907160614,
+    "n": 1566,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.4161579539014804,
+      -0.20335633002271236
+    ],
+    "group": "atom_category",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "A",
+    "mean_absolute_change_descriptive": 1.1179661447521576,
+    "mean_contextual_change": -0.2642234378958452,
+    "n": 810,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.04379644027862036,
+      0.15445199200949644
+    ],
+    "group": "companion_valence_counts",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "(1, 1)",
+    "mean_absolute_change_descriptive": 1.2220691618617847,
+    "mean_contextual_change": 0.07778804889467662,
+    "n": 3012,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.7587360069309902,
+      0.8923926477819313
+    ],
+    "group": "focal_and_companion_valence",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('positive', 1, 1)",
+    "mean_absolute_change_descriptive": 1.1913977469148396,
+    "mean_contextual_change": 0.5757947068161764,
+    "n": 1446,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.5230722354226548,
+      -0.23785650045215523
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('A', ['S', 'T'])",
+    "mean_absolute_change_descriptive": 0.8201252672341559,
+    "mean_contextual_change": -0.4702043955348771,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.3121213999394073,
+      -0.12524610314718573
+    ],
+    "group": "atom_category",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "S",
+    "mean_absolute_change_descriptive": 1.2635062574951426,
+    "mean_contextual_change": -0.2183688152041576,
+    "n": 810,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.09518351297690876,
+      0.2828915680927009
+    ],
+    "group": "companion_valence_counts",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "(2, 0)",
+    "mean_absolute_change_descriptive": 1.7554986814434914,
+    "mean_contextual_change": 0.2854216232744835,
+    "n": 1209,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.2057138414294157,
+      -1.0191400977242975
+    ],
+    "group": "focal_and_companion_valence",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('negative', 2, 0)",
+    "mean_absolute_change_descriptive": 1.4272440580662145,
+    "mean_contextual_change": -1.0279470805301993,
+    "n": 723,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.3119345750211164,
+      -0.01513315967892685
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('S', ['A', 'T'])",
+    "mean_absolute_change_descriptive": 0.6926504204771783,
+    "mean_contextual_change": 0.13376041341867234,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.5258780419807044,
+      -0.336821780655802
+    ],
+    "group": "atom_category",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "T",
+    "mean_absolute_change_descriptive": 1.1438200714376328,
+    "mean_contextual_change": -0.4038971271442548,
+    "n": 810,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.7935039350880887,
+      1.0978534174058587
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('T', ['A', 'S'])",
+    "mean_absolute_change_descriptive": 0.973047182858829,
+    "mean_contextual_change": 0.830826329950581,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.12976535111319415,
+      -0.0004440574889868039
+    ],
+    "group": "context_count",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "1",
+    "mean_absolute_change_descriptive": 1.0438638117102856,
+    "mean_contextual_change": -0.08632226435996611,
+    "n": 3564,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.3330890380609537,
+      -0.04323548514561295
+    ],
+    "group": "base",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "B02",
+    "mean_absolute_change_descriptive": 1.368922454136934,
+    "mean_contextual_change": -0.23853998257322115,
+    "n": 1566,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.6774974844972326,
+      -0.46636852439756715
+    ],
+    "group": "atom_category",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "O",
+    "mean_absolute_change_descriptive": 0.9734529196649091,
+    "mean_contextual_change": -0.5280946100473303,
+    "n": 756,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.6441362837835275,
+      -0.5123174065890874
+    ],
+    "group": "companion_valence_counts",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "(0, 1)",
+    "mean_absolute_change_descriptive": 0.994724874465066,
+    "mean_contextual_change": -0.49065492632091084,
+    "n": 1974,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.0592336732548957,
+      -0.9081970208192948
+    ],
+    "group": "focal_and_companion_valence",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('negative', 0, 1)",
+    "mean_absolute_change_descriptive": 1.0901383254239152,
+    "mean_contextual_change": -0.7605902762294989,
+    "n": 1032,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.2567651053609608,
+      -0.9387756507912425
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('O', ['U'])",
+    "mean_absolute_change_descriptive": 1.1546255994094534,
+    "mean_contextual_change": -1.1109139366384635,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.9469794351797335,
+      1.150232685780563
+    ],
+    "group": "atom_category",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "U",
+    "mean_absolute_change_descriptive": 1.5449903698394454,
+    "mean_contextual_change": 1.1449608456975735,
+    "n": 810,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.2567651053609605,
+      -0.9387756507912425
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('U', ['O'])",
+    "mean_absolute_change_descriptive": 1.1546255994094534,
+    "mean_contextual_change": -1.1109139366384637,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.038422406373329984,
+      0.22066147980614664
+    ],
+    "group": "base",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "B04",
+    "mean_absolute_change_descriptive": 1.2519331199433756,
+    "mean_contextual_change": 0.09097844264676969,
+    "n": 1566,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.7212884761286629,
+      -0.5118996455544482
+    ],
+    "group": "atom_category",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "E",
+    "mean_absolute_change_descriptive": 1.1152456330778384,
+    "mean_contextual_change": -0.8009586428352382,
+    "n": 810,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -2.6656757074655153,
+      -2.2745775680625533
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('E', ['S', 'W'])",
+    "mean_absolute_change_descriptive": 2.544873724797922,
+    "mean_contextual_change": -2.5359348015440166,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.7926775721387472,
+      1.0855181598127468
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('S', ['E', 'W'])",
+    "mean_absolute_change_descriptive": 1.1185588107748603,
+    "mean_contextual_change": 0.5131135581124595,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.156672658482006,
+      0.3955508419602612
+    ],
+    "group": "atom_category",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "W",
+    "mean_absolute_change_descriptive": 1.1241714655803943,
+    "mean_contextual_change": 0.27789607470916317,
+    "n": 756,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      1.1805373560053705,
+      1.4960014184473938
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('W', ['E', 'S'])",
+    "mean_absolute_change_descriptive": 1.2081417186475425,
+    "mean_contextual_change": 1.1365784808314359,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.49702088004747946,
+      -0.36377548879511296
+    ],
+    "group": "companion_valence_counts",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "(0, 2)",
+    "mean_absolute_change_descriptive": 1.4334787415903933,
+    "mean_contextual_change": -0.4919450929984693,
+    "n": 1557,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.41829668262090197,
+      0.6010088947079815
+    ],
+    "group": "focal_and_companion_valence",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('positive', 0, 2)",
+    "mean_absolute_change_descriptive": 1.2863810778042748,
+    "mean_contextual_change": 0.2805785062203331,
+    "n": 780,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.6414605356264803,
+      -0.5030674585284934
+    ],
+    "group": "focal_and_companion_valence",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('negative', 1, 1)",
+    "mean_absolute_change_descriptive": 1.2534377313007095,
+    "mean_contextual_change": -0.3829139193851869,
+    "n": 1560,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.712031372218906,
+      -0.5063314659551451
+    ],
+    "group": "atom_category",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "F",
+    "mean_absolute_change_descriptive": 1.146169445935298,
+    "mean_contextual_change": -0.7028809774248554,
+    "n": 810,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.4811081782217678,
+      0.6311697645325492
+    ],
+    "group": "companion_valence_counts",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "(1, 0)",
+    "mean_absolute_change_descriptive": 1.111243658619849,
+    "mean_contextual_change": 0.4106580324526634,
+    "n": 1629,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      1.3529978387762076,
+      1.5518079626822059
+    ],
+    "group": "focal_and_companion_valence",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('positive', 1, 0)",
+    "mean_absolute_change_descriptive": 1.4165631535475842,
+    "mean_contextual_change": 1.198259490277081,
+    "n": 698,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.3371099130909937,
+      0.5891071362693342
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('F', ['P'])",
+    "mean_absolute_change_descriptive": 1.0359328266665417,
+    "mean_contextual_change": 0.2970097902535258,
+    "n": 108,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.6736278280248484,
+      0.8776920834962919
+    ],
+    "group": "atom_category",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "P",
+    "mean_absolute_change_descriptive": 1.7790255649848168,
+    "mean_contextual_change": 0.7335305565960967,
+    "n": 756,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.3371099130909936,
+      0.5891071362693341
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('P', ['F'])",
+    "mean_absolute_change_descriptive": 1.0359328266665417,
+    "mean_contextual_change": 0.29700979025352586,
+    "n": 108,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.14585347727013329,
+      0.1486142278650433
+    ],
+    "group": "base",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "B05",
+    "mean_absolute_change_descriptive": 1.3239796398551036,
+    "mean_contextual_change": -0.013411929635069568,
+    "n": 1566,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.033289537910227505,
+      0.16630964013147895
+    ],
+    "group": "atom_category",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "H",
+    "mean_absolute_change_descriptive": 1.5041226901918274,
+    "mean_contextual_change": 0.16272495081165408,
+    "n": 756,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.3990149286646829,
+      -0.12071238164464942
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('H', ['O', 'U'])",
+    "mean_absolute_change_descriptive": 0.7187376752405346,
+    "mean_contextual_change": 0.08937306319927485,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.202826295078432,
+      -0.8680283589480827
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('O', ['H', 'U'])",
+    "mean_absolute_change_descriptive": 1.1897389976985684,
+    "mean_contextual_change": -1.0787855364472934,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.1465056832237228,
+      0.12527614993889882
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('U', ['H', 'O'])",
+    "mean_absolute_change_descriptive": 0.8826093659804646,
+    "mean_contextual_change": 0.3543925233837539,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.18399831765977642,
+      -0.046451239100392075
+    ],
+    "group": "focal_and_companion_valence",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('positive', 0, 1)",
+    "mean_absolute_change_descriptive": 0.8833755778664848,
+    "mean_contextual_change": -0.1804749060025589,
+    "n": 929,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.6875733019280655,
+      -0.2929755682181111
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('F', ['W'])",
+    "mean_absolute_change_descriptive": 0.8232344015363375,
+    "mean_contextual_change": -0.6364233944676452,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.1868040778928564,
+      -0.047031755443944945
+    ],
+    "group": "focal_and_companion_valence",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('negative', 1, 0)",
+    "mean_absolute_change_descriptive": 0.8832933967795118,
+    "mean_contextual_change": -0.18019419468660036,
+    "n": 929,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.6875733019280653,
+      -0.2929755682181111
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('W', ['F'])",
+    "mean_absolute_change_descriptive": 0.8232344015363373,
+    "mean_contextual_change": -0.6364233944676455,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.3040642057400463,
+      0.005854844939494897
+    ],
+    "group": "base",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "B01",
+    "mean_absolute_change_descriptive": 1.2229210353633533,
+    "mean_contextual_change": -0.18921220970838806,
+    "n": 1566,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.4624954918068904,
+      -1.2554249331260658
+    ],
+    "group": "focal_and_companion_valence",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('negative', 0, 2)",
+    "mean_absolute_change_descriptive": 1.5754405394183943,
+    "mean_contextual_change": -1.2539602457051933,
+    "n": 756,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.6474729013983302,
+      -1.3073134555495258
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('F', ['P', 'T'])",
+    "mean_absolute_change_descriptive": 1.5519392661177664,
+    "mean_contextual_change": -1.341162296696186,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.9279055318288347,
+      -1.5982294879761625
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('P', ['F', 'T'])",
+    "mean_absolute_change_descriptive": 1.7674833804042374,
+    "mean_contextual_change": -1.7440594478690865,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.920538715622168,
+      -1.5826046833738305
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('T', ['F', 'P'])",
+    "mean_absolute_change_descriptive": 1.782408780449737,
+    "mean_contextual_change": -1.7497783486244,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.7744246967103702,
+      1.0816498066316511
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('A', ['H', 'O'])",
+    "mean_absolute_change_descriptive": 1.1794912736624217,
+    "mean_contextual_change": 1.0670110617232031,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      2.5620564501388152,
+      2.9249699671641096
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('H', ['A', 'O'])",
+    "mean_absolute_change_descriptive": 2.584557741897589,
+    "mean_contextual_change": 2.583515138537359,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.29014610778107025,
+      0.06687706042840685
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('O', ['A', 'H'])",
+    "mean_absolute_change_descriptive": 0.6848818896754102,
+    "mean_contextual_change": 0.12403412994611807,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.28343468562939794,
+      0.012461770335744289
+    ],
+    "group": "base",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "B03",
+    "mean_absolute_change_descriptive": 1.2300560648756969,
+    "mean_contextual_change": -0.1469206159942322,
+    "n": 1566,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.026479249769384126,
+      0.24098852814961755
+    ],
+    "group": "atom_category",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "K",
+    "mean_absolute_change_descriptive": 1.2211719683042965,
+    "mean_contextual_change": 0.10104630640038417,
+    "n": 756,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      2.0204628712388084,
+      2.267573881360771
+    ],
+    "group": "focal_and_companion_valence",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('positive', 2, 0)",
+    "mean_absolute_change_descriptive": 2.243828090294873,
+    "mean_contextual_change": 2.2392602505394743,
+    "n": 486,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      1.8717436285598836,
+      2.1990448688681403
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('K', ['R', 'U'])",
+    "mean_absolute_change_descriptive": 2.0520706557411814,
+    "mean_contextual_change": 2.0520706557411814,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.10366123907674643,
+      0.10170219459627482
+    ],
+    "group": "atom_category",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "R",
+    "mean_absolute_change_descriptive": 1.187880309931766,
+    "mean_contextual_change": -0.07701611257581449,
+    "n": 756,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      1.7959899906749126,
+      2.1400485349793437
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('R', ['K', 'U'])",
+    "mean_absolute_change_descriptive": 1.9001006577725392,
+    "mean_contextual_change": 1.9001006577725392,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      2.2776268781327436,
+      2.5820040600507523
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('U', ['K', 'R'])",
+    "mean_absolute_change_descriptive": 2.779312957370898,
+    "mean_contextual_change": 2.765609438104703,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.5406219628199602,
+      0.8695714230827579
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('S', ['T'])",
+    "mean_absolute_change_descriptive": 0.968898371919743,
+    "mean_contextual_change": 0.851848048600549,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.5406219628199602,
+      0.8695714230827581
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('T', ['S'])",
+    "mean_absolute_change_descriptive": 0.968898371919743,
+    "mean_contextual_change": 0.851848048600549,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.982507173393708,
+      -1.6949600502678255
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('H', ['O', 'T'])",
+    "mean_absolute_change_descriptive": 1.8128948067256536,
+    "mean_contextual_change": -1.7437252890962756,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.6541619847469765,
+      -0.310899854177004
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('O', ['H', 'T'])",
+    "mean_absolute_change_descriptive": 1.0183964615061765,
+    "mean_contextual_change": -0.5339541438649114,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.8331346425157407,
+      -0.5066487784249547
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('T', ['H', 'O'])",
+    "mean_absolute_change_descriptive": 1.1291765442998218,
+    "mean_contextual_change": -0.48036847740700406,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.09751899897948443,
+      0.21682215754301196
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('E', ['K', 'R'])",
+    "mean_absolute_change_descriptive": 0.8636443690767742,
+    "mean_contextual_change": -0.2567217433917937,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.6695086349627493,
+      -1.3416612536703572
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('K', ['E', 'R'])",
+    "mean_absolute_change_descriptive": 1.384326412726357,
+    "mean_contextual_change": -1.353691069052463,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.0297629929703582,
+      -0.724826147379824
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('R', ['E', 'K'])",
+    "mean_absolute_change_descriptive": 0.8753631268461896,
+    "mean_contextual_change": -0.672326153148205,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.789256152932085,
+      -1.4906048192002512
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('A', ['E', 'S'])",
+    "mean_absolute_change_descriptive": 1.5855367794078792,
+    "mean_contextual_change": -1.553762497707893,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.26020752741681963,
+      0.03602536064455203
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('E', ['A', 'S'])",
+    "mean_absolute_change_descriptive": 0.8047374727688199,
+    "mean_contextual_change": -0.43757954339630906,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -2.2132552596132054,
+      -1.9170934844049015
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('S', ['A', 'E'])",
+    "mean_absolute_change_descriptive": 1.9610746229517722,
+    "mean_contextual_change": -1.9501795267874602,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.6691682879446009,
+      -0.42362017803051133
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('K', ['R'])",
+    "mean_absolute_change_descriptive": 1.118545267965268,
+    "mean_contextual_change": -0.5614640480167596,
+    "n": 108,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.6691682879446008,
+      -0.42362017803051133
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('R', ['K'])",
+    "mean_absolute_change_descriptive": 1.118545267965268,
+    "mean_contextual_change": -0.5614640480167595,
+    "n": 108,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.1734852457132788,
+      0.466985454072382
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('F', ['P', 'W'])",
+    "mean_absolute_change_descriptive": 0.7505267230147094,
+    "mean_contextual_change": -0.09157782062491278,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      1.2126560263433788,
+      1.514523311638907
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('P', ['F', 'W'])",
+    "mean_absolute_change_descriptive": 1.3785254114388834,
+    "mean_contextual_change": 1.2305242279990687,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.9160990275508372,
+      -0.5303265821563383
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('W', ['F', 'P'])",
+    "mean_absolute_change_descriptive": 0.896856898545416,
+    "mean_contextual_change": -0.5554024664689624,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.4837212731296229,
+      -0.21941878262659378
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('H', ['O'])",
+    "mean_absolute_change_descriptive": 1.0668678524528683,
+    "mean_contextual_change": -0.39078667195025374,
+    "n": 108,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.4837212731296227,
+      -0.2194187826265938
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('O', ['H'])",
+    "mean_absolute_change_descriptive": 1.0668678524528683,
+    "mean_contextual_change": -0.39078667195025374,
+    "n": 108,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.493085882734574,
+      -1.1293547118659122
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('F', ['K', 'R'])",
+    "mean_absolute_change_descriptive": 1.545774088688935,
+    "mean_contextual_change": -1.3484752547165164,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.27700812644017325,
+      0.601245873625245
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('K', ['F', 'R'])",
+    "mean_absolute_change_descriptive": 0.6295242928116717,
+    "mean_contextual_change": 0.16864229828896812,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.7452113263121123,
+      -0.42249505670959825
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('R', ['F', 'K'])",
+    "mean_absolute_change_descriptive": 1.0699659328308972,
+    "mean_contextual_change": -0.9839710860633437,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.8141107827245386,
+      1.1661951869007698
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('K', ['U'])",
+    "mean_absolute_change_descriptive": 1.0273351827296096,
+    "mean_contextual_change": 1.0083385856361193,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.8141107827245384,
+      1.1661951869007698
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('U', ['K'])",
+    "mean_absolute_change_descriptive": 1.0273351827296096,
+    "mean_contextual_change": 1.0083385856361193,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.3866756203229764,
+      -0.03729824948147195
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('E', ['W'])",
+    "mean_absolute_change_descriptive": 0.5944792857768136,
+    "mean_contextual_change": -0.14553487220904301,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.38667562032297637,
+      -0.03729824948147195
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('W', ['E'])",
+    "mean_absolute_change_descriptive": 0.5944792857768136,
+    "mean_contextual_change": -0.14553487220904301,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      2.756957603757709,
+      3.082247086037126
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('P', ['U', 'W'])",
+    "mean_absolute_change_descriptive": 3.021426518247838,
+    "mean_contextual_change": 3.021426518247838,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      1.7472574445696292,
+      2.0331907950733132
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('U', ['P', 'W'])",
+    "mean_absolute_change_descriptive": 1.7480759395009953,
+    "mean_contextual_change": 1.7272403328616102,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.37820657939360963,
+      -0.02279104646738399
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('W', ['P', 'U'])",
+    "mean_absolute_change_descriptive": 1.139445873941384,
+    "mean_contextual_change": -0.01723644695210832,
+    "n": 162,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.3443913301462782,
+      -1.0870432127527738
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('A', ['S'])",
+    "mean_absolute_change_descriptive": 1.1562173345495537,
+    "mean_contextual_change": -0.9793357336524587,
+    "n": 108,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.3443913301462782,
+      -1.0870432127527738
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('S', ['A'])",
+    "mean_absolute_change_descriptive": 1.1562173345495539,
+    "mean_contextual_change": -0.9793357336524587,
+    "n": 108,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.8318320332935378,
+      -0.5081087071971315
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('F', ['T'])",
+    "mean_absolute_change_descriptive": 0.7461675223785371,
+    "mean_contextual_change": -0.5612026202486475,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.8318320332935377,
+      -0.5081087071971315
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('T', ['F'])",
+    "mean_absolute_change_descriptive": 0.7461675223785371,
+    "mean_contextual_change": -0.5612026202486476,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.7637963859191298,
+      1.0756532440917477
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('R', ['U'])",
+    "mean_absolute_change_descriptive": 0.9107728433690616,
+    "mean_contextual_change": 0.8563685876674777,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.7637963859191299,
+      1.0756532440917477
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('U', ['R'])",
+    "mean_absolute_change_descriptive": 0.9107728433690616,
+    "mean_contextual_change": 0.8563685876674777,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.7140551090948135,
+      -1.3750563680466314
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('H', ['T'])",
+    "mean_absolute_change_descriptive": 1.420523518184526,
+    "mean_contextual_change": -1.322347730365035,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.7140551090948135,
+      -1.3750563680466314
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('T', ['H'])",
+    "mean_absolute_change_descriptive": 1.420523518184526,
+    "mean_contextual_change": -1.3223477303650353,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      2.45506148123846,
+      2.8430647259249455
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('P', ['U'])",
+    "mean_absolute_change_descriptive": 2.4301554339700546,
+    "mean_contextual_change": 2.4301554339700546,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      2.45506148123846,
+      2.8430647259249455
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('U', ['P'])",
+    "mean_absolute_change_descriptive": 2.430155433970054,
+    "mean_contextual_change": 2.430155433970054,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.863622789971633,
+      -0.5135207219567895
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('E', ['K'])",
+    "mean_absolute_change_descriptive": 1.0286299646232133,
+    "mean_contextual_change": -0.850153491581064,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.8636227899716327,
+      -0.5135207219567895
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('K', ['E'])",
+    "mean_absolute_change_descriptive": 1.028629964623213,
+    "mean_contextual_change": -0.850153491581064,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.3282786249481422,
+      0.6543077425356338
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('A', ['T'])",
+    "mean_absolute_change_descriptive": 0.6894140868514503,
+    "mean_contextual_change": 0.24788323964699974,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.32827862494814214,
+      0.6543077425356341
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('T', ['A'])",
+    "mean_absolute_change_descriptive": 0.6894140868514503,
+    "mean_contextual_change": 0.2478832396469997,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.34303466574149283,
+      -0.006290214073074359
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('O', ['T'])",
+    "mean_absolute_change_descriptive": 0.6557881109036026,
+    "mean_contextual_change": -0.1125765851336708,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.34303466574149283,
+      -0.006290214073074381
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('T', ['O'])",
+    "mean_absolute_change_descriptive": 0.6557881109036026,
+    "mean_contextual_change": -0.11257658513367083,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.4346982534960308,
+      -0.029896800559102127
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('F', ['K'])",
+    "mean_absolute_change_descriptive": 0.6055877891391622,
+    "mean_contextual_change": -0.22167436334921664,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.4346982534960308,
+      -0.02989680055910213
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('K', ['F'])",
+    "mean_absolute_change_descriptive": 0.6055877891391622,
+    "mean_contextual_change": -0.22167436334921667,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.3943409585640453,
+      0.8072626641421236
+    ],
+    "group": "focal_and_companion_valence",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('near_zero', 1, 0)",
+    "mean_absolute_change_descriptive": 0.4376365536769591,
+    "mean_contextual_change": -0.011391242081051856,
+    "n": 2,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.5900250457834204,
+      -0.8064621983255118
+    ],
+    "group": "companion_valence_counts",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "(0, 0)",
+    "mean_absolute_change_descriptive": 1.252234108396621,
+    "mean_contextual_change": -1.0656836197613544,
+    "n": 15,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.3943409585640453,
+      0.8072626641421237
+    ],
+    "group": "focal_and_companion_valence",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('positive', 0, 0)",
+    "mean_absolute_change_descriptive": 0.4376365536769591,
+    "mean_contextual_change": -0.0113912420810518,
+    "n": 2,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      1.4856564988871417,
+      1.8405829791831716
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('A', ['H'])",
+    "mean_absolute_change_descriptive": 1.53733698469952,
+    "mean_contextual_change": 1.53733698469952,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      1.4856564988871417,
+      1.8405829791831718
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('H', ['A'])",
+    "mean_absolute_change_descriptive": 1.5373369846995193,
+    "mean_contextual_change": 1.5373369846995193,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.01405850110236354,
+      0.2874896892143246
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('A', ['E'])",
+    "mean_absolute_change_descriptive": 0.4697070562694473,
+    "mean_contextual_change": 0.0031111929711427435,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.014058501102363551,
+      0.2874896892143246
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('E', ['A'])",
+    "mean_absolute_change_descriptive": 0.46970705626944736,
+    "mean_contextual_change": 0.003111192971142719,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.0981105021950477,
+      -0.788441017648175
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('P', ['T'])",
+    "mean_absolute_change_descriptive": 1.0226119385014707,
+    "mean_contextual_change": -0.9640997714215478,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.0981105021950477,
+      -0.7884410176481752
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('T', ['P'])",
+    "mean_absolute_change_descriptive": 1.0226119385014707,
+    "mean_contextual_change": -0.9640997714215479,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.22377842367034972,
+      0.11989727553605073
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('E', ['R'])",
+    "mean_absolute_change_descriptive": 0.545205718218132,
+    "mean_contextual_change": -0.16878857567680614,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.22377842367034978,
+      0.11989727553605073
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('R', ['E'])",
+    "mean_absolute_change_descriptive": 0.545205718218132,
+    "mean_contextual_change": -0.16878857567680608,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.354488827752794,
+      0.7192576567608716
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('P', ['W'])",
+    "mean_absolute_change_descriptive": 0.8794189537099574,
+    "mean_contextual_change": 0.6856786541563361,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      0.354488827752794,
+      0.7192576567608716
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('W', ['P'])",
+    "mean_absolute_change_descriptive": 0.8794189537099575,
+    "mean_contextual_change": 0.6856786541563361,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.5857210984017388,
+      -0.32169442088718025
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('E', ['S'])",
+    "mean_absolute_change_descriptive": 0.7254478856747101,
+    "mean_contextual_change": -0.581152815518222,
+    "n": 108,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.5857210984017387,
+      -0.32169442088718037
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('S', ['E'])",
+    "mean_absolute_change_descriptive": 0.7254478856747101,
+    "mean_contextual_change": -0.581152815518222,
+    "n": 108,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      2.9865378159726257,
+      3.4211509584511743
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('S', ['W'])",
+    "mean_absolute_change_descriptive": 2.9035134874474324,
+    "mean_contextual_change": 2.9035134874474324,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      2.9865378159726252,
+      3.4211509584511743
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('W', ['S'])",
+    "mean_absolute_change_descriptive": 2.9035134874474324,
+    "mean_contextual_change": 2.9035134874474324,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.4273343028516232,
+      -1.0754204058228045
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('F', ['R'])",
+    "mean_absolute_change_descriptive": 1.4009660891781164,
+    "mean_contextual_change": -1.3742877477015285,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.4273343028516232,
+      -1.0754204058228045
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('R', ['F'])",
+    "mean_absolute_change_descriptive": 1.4009660891781164,
+    "mean_contextual_change": -1.3742877477015285,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.4532318538738839,
+      -0.17065528957120676
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('H', ['U'])",
+    "mean_absolute_change_descriptive": 0.6175507833044734,
+    "mean_contextual_change": 0.05724466300810483,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.453231853873884,
+      -0.17065528957120676
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('U', ['H'])",
+    "mean_absolute_change_descriptive": 0.6175507833044734,
+    "mean_contextual_change": 0.05724466300810486,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.8522373440315434,
+      -0.9654532906549312
+    ],
+    "group": "focal_and_companion_valence",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('negative', 0, 0)",
+    "mean_absolute_change_descriptive": 1.3775568091227233,
+    "mean_contextual_change": -1.2278824470967857,
+    "n": 13,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.8522373440315434,
+      -0.9654532906549312
+    ],
+    "group": "focal_and_companion_valence",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('near_zero', 0, 1)",
+    "mean_absolute_change_descriptive": 1.3775568091227228,
+    "mean_contextual_change": -1.2278824470967853,
+    "n": 13,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.6609009459626636,
+      -0.27747499150408367
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('U', ['W'])",
+    "mean_absolute_change_descriptive": 0.8044209162519548,
+    "mean_contextual_change": -0.6085075312298918,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.6609009459626636,
+      -0.2774749915040837
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('W', ['U'])",
+    "mean_absolute_change_descriptive": 0.8044209162519548,
+    "mean_contextual_change": -0.6085075312298918,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.3777762112402523,
+      -1.0025680488149944
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('A', ['O'])",
+    "mean_absolute_change_descriptive": 1.0051394134494707,
+    "mean_contextual_change": -0.9221440238917216,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -1.3777762112402523,
+      -1.0025680488149944
+    ],
+    "group": "category_pairing",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('O', ['A'])",
+    "mean_absolute_change_descriptive": 1.0051394134494704,
+    "mean_contextual_change": -0.9221440238917213,
+    "n": 54,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -2.3037792954109713,
+      -1.2534181996723865
+    ],
+    "group": "focal_and_companion_valence",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('near_zero', 0, 2)",
+    "mean_absolute_change_descriptive": 1.7864815318381888,
+    "mean_contextual_change": -1.7531332808262141,
+    "n": 21,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  },
+  {
+    "draw_percentiles": [
+      -0.7048727550687413,
+      0.3394258853244518
+    ],
+    "group": "focal_and_companion_valence",
+    "grouping": "Conditional on independent point-B valence labels;pair-valence summary separately reclassifies within draws",
+    "key": "('near_zero', 1, 1)",
+    "mean_absolute_change_descriptive": 0.45805210995512896,
+    "mean_contextual_change": -0.15930475742225178,
+    "n": 6,
+    "scope": "Mean absolute change is noise-sensitive descriptive,not a test against zero"
+  }
+]

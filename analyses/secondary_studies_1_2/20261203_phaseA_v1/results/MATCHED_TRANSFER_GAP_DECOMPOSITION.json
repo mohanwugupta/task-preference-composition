@@ -1,0 +1,11 @@
+{
+  "draw_percentiles": [
+    0.6634096624006995,
+    0.8837062463792309
+  ],
+  "fixed_transfer_reference_definition": "Separately reported GAP_CLOSURE_INTERVALS holds archived transfer fixed and may exceed100%;do not conflate.",
+  "important_difference": "Revised transfer uses training-covariance GLS whereas archived transfer used OLS. See OLS sensitivity;this ratio does not isolate regularization uniquely.",
+  "matched_gap_fraction_closed": 0.801185848927495,
+  "original_gap": 0.1650628244398572,
+  "revised_addition_minus_revised_GLS_transfer": 0.03281682531464014
+}

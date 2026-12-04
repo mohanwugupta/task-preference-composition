@@ -1,0 +1,76 @@
+{
+  "interpretation": "Sequential ladder-dependent proportions;not uniquely attributable contributions;all-node pooled sensitivity changes endpoint policy",
+  "reference_gap": 0.1650628244398572,
+  "rows": [
+    {
+      "closure": 0.0,
+      "loss": 0.6935339723663813,
+      "model": "archived_addition"
+    },
+    {
+      "closure": 1.3731399177462416,
+      "loss": 0.46687961919207344,
+      "model": "archived_addition_lambda"
+    },
+    {
+      "closure": 1.0,
+      "loss": 0.528471147926524,
+      "model": "archived_transfer"
+    },
+    {
+      "closure": 1.4475231433903766,
+      "loss": 0.45460171387630527,
+      "model": "revised_addition"
+    },
+    {
+      "closure": 1.2839904045512367,
+      "loss": 0.48159488963747926,
+      "model": "revised_addition_lambda"
+    },
+    {
+      "closure": 1.6040503588136743,
+      "loss": 0.4287648895968298,
+      "model": "pooled"
+    },
+    {
+      "closure": 1.6463372944628816,
+      "loss": 0.42178488856166513,
+      "model": "transfer"
+    },
+    {
+      "closure": 1.6551288888522981,
+      "loss": 0.42033372316041845,
+      "model": "partial"
+    },
+    {
+      "closure": 1.7383043844476238,
+      "loss": 0.4066045409332691,
+      "model": "A_pool"
+    },
+    {
+      "closure": 1.7392364821510327,
+      "loss": 0.4064506862536905,
+      "model": "A_context"
+    },
+    {
+      "closure": 1.4624424772762485,
+      "loss": 0.452139086486342,
+      "model": "revised_weakened"
+    },
+    {
+      "closure": 1.1708860751959775,
+      "loss": 0.5002642096972342,
+      "model": "revised_mean"
+    },
+    {
+      "closure": 0.6019485061822596,
+      "loss": 0.5941746517685846,
+      "model": "archived_pooled_B"
+    },
+    {
+      "closure": 0.8763716297699461,
+      "loss": 0.5488775958975931,
+      "model": "archived_pooled_B_all_nodes"
+    }
+  ]
+}

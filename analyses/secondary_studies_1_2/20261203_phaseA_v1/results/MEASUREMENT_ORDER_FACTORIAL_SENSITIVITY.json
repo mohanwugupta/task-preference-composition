@@ -1,0 +1,163 @@
+{
+  "calibration_warning": "OOF lambda is learned on thinner edge graphs then transported to full-B estimates. It is not guaranteed to calibrate full-data/composed-task predictions.",
+  "measurement_selection": "B-only order-specific one-SE choices;explicit .01/1 shared/none crossing retained",
+  "rows": [
+    {
+      "accuracy": 0.8010092469568252,
+      "brier": 0.14310914807705588,
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "lambda_": 1.0,
+      "logloss": 0.45460171387630527,
+      "n": 74511,
+      "oriented_rows": 7452
+    },
+    {
+      "accuracy": 0.8010092469568252,
+      "brier": 0.14656318759361117,
+      "configuration": {
+        "alpha": 1,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "lambda_": 1.1744380986640324,
+      "logloss": 0.48159488963747926,
+      "n": 74511,
+      "oriented_rows": 7452
+    },
+    {
+      "accuracy": 0.8007408302129887,
+      "brier": 0.14230190897044734,
+      "configuration": {
+        "alpha": 1,
+        "mode": "shared",
+        "tau": 1.0
+      },
+      "lambda_": 1.0,
+      "logloss": 0.4518494268224242,
+      "n": 74511,
+      "oriented_rows": 7452
+    },
+    {
+      "accuracy": 0.8004992551435358,
+      "brier": 0.1458388143973055,
+      "configuration": {
+        "alpha": 1,
+        "mode": "shared",
+        "tau": 1.0
+      },
+      "lambda_": 1.174986870384115,
+      "logloss": 0.4789543001304214,
+      "n": 74511,
+      "oriented_rows": 7452
+    },
+    {
+      "accuracy": 0.8006334635154541,
+      "brier": 0.14249829244701387,
+      "configuration": {
+        "alpha": 1,
+        "mode": "base_specific",
+        "tau": 1.0
+      },
+      "lambda_": 1.0,
+      "logloss": 0.4526639383333275,
+      "n": 74511,
+      "oriented_rows": 7452
+    },
+    {
+      "accuracy": 0.8008213552361396,
+      "brier": 0.146023309730674,
+      "configuration": {
+        "alpha": 1,
+        "mode": "base_specific",
+        "tau": 1.0
+      },
+      "lambda_": 1.1761732373422713,
+      "logloss": 0.48002459138393533,
+      "n": 74511,
+      "oriented_rows": 7452
+    },
+    {
+      "accuracy": 0.8011166136543597,
+      "brier": 0.14228855500052387,
+      "configuration": {
+        "alpha": 1,
+        "mode": "partial_pool",
+        "tau": 1000
+      },
+      "lambda_": 1.0,
+      "logloss": 0.45179521104819853,
+      "n": 74511,
+      "oriented_rows": 7452
+    },
+    {
+      "accuracy": 0.8013850303981962,
+      "brier": 0.14582603884849732,
+      "configuration": {
+        "alpha": 1,
+        "mode": "partial_pool",
+        "tau": 1000
+      },
+      "lambda_": 1.1749968756522817,
+      "logloss": 0.47890548888938544,
+      "n": 74511,
+      "oriented_rows": 7452
+    },
+    {
+      "accuracy": 0.7874005180443157,
+      "brier": 0.16945399242982265,
+      "configuration": {
+        "alpha": 0.01,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "lambda_": 1.0,
+      "logloss": 0.6971215052718664,
+      "n": 74511,
+      "oriented_rows": 7452
+    },
+    {
+      "accuracy": 0.7874005180443157,
+      "brier": 0.14988943967036192,
+      "configuration": {
+        "alpha": 0.01,
+        "mode": "none",
+        "tau": 1.0
+      },
+      "lambda_": 0.44555292849409434,
+      "logloss": 0.47033427596562283,
+      "n": 74511,
+      "oriented_rows": 7452
+    },
+    {
+      "accuracy": 0.7869710512541772,
+      "brier": 0.1686201621965477,
+      "configuration": {
+        "alpha": 0.01,
+        "mode": "shared",
+        "tau": 1.0
+      },
+      "lambda_": 1.0,
+      "logloss": 0.6935522764713795,
+      "n": 74511,
+      "oriented_rows": 7452
+    },
+    {
+      "accuracy": 0.7858705426044477,
+      "brier": 0.14869414571642572,
+      "configuration": {
+        "alpha": 0.01,
+        "mode": "shared",
+        "tau": 1.0
+      },
+      "lambda_": 0.4463302789447906,
+      "logloss": 0.4668855314887496,
+      "n": 74511,
+      "oriented_rows": 7452
+    }
+  ],
+  "scope": "Retrospective fixed procedure sensitivity;do not select the preferred order or alpha by these D scores"
+}

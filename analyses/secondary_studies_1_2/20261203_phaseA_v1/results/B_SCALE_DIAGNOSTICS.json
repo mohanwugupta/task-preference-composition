@@ -1,0 +1,16 @@
+{
+  "Kendall": 0.8940263105649771,
+  "Spearman": 0.9822828869982796,
+  "centered_revised_on_original_OLS_slope": 0.49733345992793254,
+  "lambda_original": 0.4463302789447906,
+  "lambda_revised": 1.1744380986640324,
+  "median_absolute_pair_difference_ratio": 0.5723768557126383,
+  "original_range": [
+    -10.054134707944131,
+    10.336130006948888
+  ],
+  "revised_range": [
+    -3.8575446841343988,
+    3.667763356070351
+  ]
+}

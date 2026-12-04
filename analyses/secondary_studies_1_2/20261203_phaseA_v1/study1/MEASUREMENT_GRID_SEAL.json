@@ -1,0 +1,419 @@
+{
+  "D_outcomes_used_in_measurement_selection": false,
+  "archived_D_outcomes_already_examined": true,
+  "code_sha256": "97c6b2b6fc7fc46793f8fa58b7aacde14c7432d1ad119f6524efcbd23a3bb29c",
+  "configurations": [
+    {
+      "alpha": 0.0001,
+      "mode": "none",
+      "tau": 1.0
+    },
+    {
+      "alpha": 0.001,
+      "mode": "none",
+      "tau": 1.0
+    },
+    {
+      "alpha": 0.01,
+      "mode": "none",
+      "tau": 1.0
+    },
+    {
+      "alpha": 0.1,
+      "mode": "none",
+      "tau": 1.0
+    },
+    {
+      "alpha": 1,
+      "mode": "none",
+      "tau": 1.0
+    },
+    {
+      "alpha": 10,
+      "mode": "none",
+      "tau": 1.0
+    },
+    {
+      "alpha": 100,
+      "mode": "none",
+      "tau": 1.0
+    },
+    {
+      "alpha": 1000,
+      "mode": "none",
+      "tau": 1.0
+    },
+    {
+      "alpha": 10000,
+      "mode": "none",
+      "tau": 1.0
+    },
+    {
+      "alpha": 0.0001,
+      "mode": "shared",
+      "tau": 1.0
+    },
+    {
+      "alpha": 0.001,
+      "mode": "shared",
+      "tau": 1.0
+    },
+    {
+      "alpha": 0.01,
+      "mode": "shared",
+      "tau": 1.0
+    },
+    {
+      "alpha": 0.1,
+      "mode": "shared",
+      "tau": 1.0
+    },
+    {
+      "alpha": 1,
+      "mode": "shared",
+      "tau": 1.0
+    },
+    {
+      "alpha": 10,
+      "mode": "shared",
+      "tau": 1.0
+    },
+    {
+      "alpha": 100,
+      "mode": "shared",
+      "tau": 1.0
+    },
+    {
+      "alpha": 1000,
+      "mode": "shared",
+      "tau": 1.0
+    },
+    {
+      "alpha": 10000,
+      "mode": "shared",
+      "tau": 1.0
+    },
+    {
+      "alpha": 0.0001,
+      "mode": "base_specific",
+      "tau": 1.0
+    },
+    {
+      "alpha": 0.001,
+      "mode": "base_specific",
+      "tau": 1.0
+    },
+    {
+      "alpha": 0.01,
+      "mode": "base_specific",
+      "tau": 1.0
+    },
+    {
+      "alpha": 0.1,
+      "mode": "base_specific",
+      "tau": 1.0
+    },
+    {
+      "alpha": 1,
+      "mode": "base_specific",
+      "tau": 1.0
+    },
+    {
+      "alpha": 10,
+      "mode": "base_specific",
+      "tau": 1.0
+    },
+    {
+      "alpha": 100,
+      "mode": "base_specific",
+      "tau": 1.0
+    },
+    {
+      "alpha": 1000,
+      "mode": "base_specific",
+      "tau": 1.0
+    },
+    {
+      "alpha": 10000,
+      "mode": "base_specific",
+      "tau": 1.0
+    },
+    {
+      "alpha": 0.0001,
+      "mode": "partial_pool",
+      "tau": 0.01
+    },
+    {
+      "alpha": 0.001,
+      "mode": "partial_pool",
+      "tau": 0.01
+    },
+    {
+      "alpha": 0.01,
+      "mode": "partial_pool",
+      "tau": 0.01
+    },
+    {
+      "alpha": 0.1,
+      "mode": "partial_pool",
+      "tau": 0.01
+    },
+    {
+      "alpha": 1,
+      "mode": "partial_pool",
+      "tau": 0.01
+    },
+    {
+      "alpha": 10,
+      "mode": "partial_pool",
+      "tau": 0.01
+    },
+    {
+      "alpha": 100,
+      "mode": "partial_pool",
+      "tau": 0.01
+    },
+    {
+      "alpha": 1000,
+      "mode": "partial_pool",
+      "tau": 0.01
+    },
+    {
+      "alpha": 10000,
+      "mode": "partial_pool",
+      "tau": 0.01
+    },
+    {
+      "alpha": 0.0001,
+      "mode": "partial_pool",
+      "tau": 0.1
+    },
+    {
+      "alpha": 0.001,
+      "mode": "partial_pool",
+      "tau": 0.1
+    },
+    {
+      "alpha": 0.01,
+      "mode": "partial_pool",
+      "tau": 0.1
+    },
+    {
+      "alpha": 0.1,
+      "mode": "partial_pool",
+      "tau": 0.1
+    },
+    {
+      "alpha": 1,
+      "mode": "partial_pool",
+      "tau": 0.1
+    },
+    {
+      "alpha": 10,
+      "mode": "partial_pool",
+      "tau": 0.1
+    },
+    {
+      "alpha": 100,
+      "mode": "partial_pool",
+      "tau": 0.1
+    },
+    {
+      "alpha": 1000,
+      "mode": "partial_pool",
+      "tau": 0.1
+    },
+    {
+      "alpha": 10000,
+      "mode": "partial_pool",
+      "tau": 0.1
+    },
+    {
+      "alpha": 0.0001,
+      "mode": "partial_pool",
+      "tau": 1
+    },
+    {
+      "alpha": 0.001,
+      "mode": "partial_pool",
+      "tau": 1
+    },
+    {
+      "alpha": 0.01,
+      "mode": "partial_pool",
+      "tau": 1
+    },
+    {
+      "alpha": 0.1,
+      "mode": "partial_pool",
+      "tau": 1
+    },
+    {
+      "alpha": 1,
+      "mode": "partial_pool",
+      "tau": 1
+    },
+    {
+      "alpha": 10,
+      "mode": "partial_pool",
+      "tau": 1
+    },
+    {
+      "alpha": 100,
+      "mode": "partial_pool",
+      "tau": 1
+    },
+    {
+      "alpha": 1000,
+      "mode": "partial_pool",
+      "tau": 1
+    },
+    {
+      "alpha": 10000,
+      "mode": "partial_pool",
+      "tau": 1
+    },
+    {
+      "alpha": 0.0001,
+      "mode": "partial_pool",
+      "tau": 10
+    },
+    {
+      "alpha": 0.001,
+      "mode": "partial_pool",
+      "tau": 10
+    },
+    {
+      "alpha": 0.01,
+      "mode": "partial_pool",
+      "tau": 10
+    },
+    {
+      "alpha": 0.1,
+      "mode": "partial_pool",
+      "tau": 10
+    },
+    {
+      "alpha": 1,
+      "mode": "partial_pool",
+      "tau": 10
+    },
+    {
+      "alpha": 10,
+      "mode": "partial_pool",
+      "tau": 10
+    },
+    {
+      "alpha": 100,
+      "mode": "partial_pool",
+      "tau": 10
+    },
+    {
+      "alpha": 1000,
+      "mode": "partial_pool",
+      "tau": 10
+    },
+    {
+      "alpha": 10000,
+      "mode": "partial_pool",
+      "tau": 10
+    },
+    {
+      "alpha": 0.0001,
+      "mode": "partial_pool",
+      "tau": 100
+    },
+    {
+      "alpha": 0.001,
+      "mode": "partial_pool",
+      "tau": 100
+    },
+    {
+      "alpha": 0.01,
+      "mode": "partial_pool",
+      "tau": 100
+    },
+    {
+      "alpha": 0.1,
+      "mode": "partial_pool",
+      "tau": 100
+    },
+    {
+      "alpha": 1,
+      "mode": "partial_pool",
+      "tau": 100
+    },
+    {
+      "alpha": 10,
+      "mode": "partial_pool",
+      "tau": 100
+    },
+    {
+      "alpha": 100,
+      "mode": "partial_pool",
+      "tau": 100
+    },
+    {
+      "alpha": 1000,
+      "mode": "partial_pool",
+      "tau": 100
+    },
+    {
+      "alpha": 10000,
+      "mode": "partial_pool",
+      "tau": 100
+    },
+    {
+      "alpha": 0.0001,
+      "mode": "partial_pool",
+      "tau": 1000
+    },
+    {
+      "alpha": 0.001,
+      "mode": "partial_pool",
+      "tau": 1000
+    },
+    {
+      "alpha": 0.01,
+      "mode": "partial_pool",
+      "tau": 1000
+    },
+    {
+      "alpha": 0.1,
+      "mode": "partial_pool",
+      "tau": 1000
+    },
+    {
+      "alpha": 1,
+      "mode": "partial_pool",
+      "tau": 1000
+    },
+    {
+      "alpha": 10,
+      "mode": "partial_pool",
+      "tau": 1000
+    },
+    {
+      "alpha": 100,
+      "mode": "partial_pool",
+      "tau": 1000
+    },
+    {
+      "alpha": 1000,
+      "mode": "partial_pool",
+      "tau": 1000
+    },
+    {
+      "alpha": 10000,
+      "mode": "partial_pool",
+      "tau": 1000
+    }
+  ],
+  "created_before_dispatch": true,
+  "fits": 1701,
+  "jobs": 189,
+  "metadata_correction": "Baseline replay did read archived D. Initial field referred incorrectly to physical access rather than selection inputs.Original metadata preserved.",
+  "seed": 20261203,
+  "source_B_only": true,
+  "splits_sha256": "db176f1f00fb9648a4137969e851dfc80305ee21ee7b56f13c811103c55fd687"
+}

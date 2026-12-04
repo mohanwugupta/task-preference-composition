@@ -1,0 +1,19 @@
+/Users/mg9965/Desktop/abstract-task-feature-space/.venv/lib/python3.11/site-packages/numpy/lib/_nanfunctions_impl.py:1409: RuntimeWarning: All-NaN slice encountered
+  return _nanquantile_unchecked(
+Traceback (most recent call last):
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261203_phaseA_v1/summarize_structure.py", line 71, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261203_phaseA_v1/summarize_structure.py", line 60, in main
+    fit=load(HERE/f'study1/D_measurement/{bank}/full_alpha{a}.json.gz');uu=np.array(fit['utilities']);rr,_=extract(data,uu,uu[None],bank+'_'+str(a));sensitivities.append(dict(bank=bank,alpha=a,pair_means=rr['pair_summaries'],extra_triple_mean=rr['extra_summary']['mean'],note='Point regularizer sensitivity;single draw does not supply an uncertainty interval'))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261203_phaseA_v1/run_measurement.py", line 22, in load
+    with gzip.open(p,'rt') as f:return json.load(f)
+         ^^^^^^^^^^^^^^^^^
+  File "/Users/mg9965/.pyenv/versions/3.11.8/lib/python3.11/gzip.py", line 58, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mg9965/.pyenv/versions/3.11.8/lib/python3.11/gzip.py", line 174, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261203_phaseA_v1/study1/D_measurement/original/full_alpha1.0.json.gz'

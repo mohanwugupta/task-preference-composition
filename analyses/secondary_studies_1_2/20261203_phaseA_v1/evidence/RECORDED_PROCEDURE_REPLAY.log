@@ -1,0 +1,15 @@
+{
+  "B": {
+    "recorded_warm_alpha_path_replayed": true,
+    "max_utility_error": 0.0,
+    "objective_error": 0.0
+  },
+  "linear_semantic": {
+    "recorded_solver": "preserved_v1_Cholesky",
+    "coalesced_logical_edge_layout_replayed": true,
+    "max_probability_error": 0.0,
+    "objective_error": 0.0
+  },
+  "status": "PASS:recorded-procedure clean replay",
+  "separate_failed_diagnostic": "Cross-start/cross-preconditioner/count-layout invariance at1e-5 probability tolerance remains failed;not relaxed"
+}

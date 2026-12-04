@@ -1,0 +1,55 @@
+{
+  "preservation": {
+    "original_tracked_files": 6145,
+    "frozen_plan_files": 30,
+    "external_counts_splits": 97,
+    "unchanged": true,
+    "Study2_not_started": true
+  },
+  "measurement": {
+    "fits": 1701,
+    "max_objective_or_CV_error": 1.8189894035458565e-12,
+    "independent_one_SE_matches": true
+  },
+  "joint_graph_draws": {
+    "joint_graph_draws": 200,
+    "stage_fits": 600,
+    "max_objective_or_anchor_error": 1.8189894035458565e-12,
+    "simulated_wins_preserved": true
+  },
+  "D_banks": {
+    "direct_full_fit_cases": 1069,
+    "max_reconstructed_utility_error": 0.0,
+    "max_direct_probability_error": 0.0,
+    "max_score_error": 0.0,
+    "max_training_objective_error": 2.9103830456733704e-11,
+    "target_readout_cases": 388,
+    "max_target_probability_score_or_worked_utility_error": 7.105427357601002e-15,
+    "cold_smoke_refits": [
+      {
+        "model": "linear_semantic",
+        "max_probability_error": 5.881660386719556e-05,
+        "objective_error": 3.6375364288687706e-05,
+        "strict_gate_pass": false,
+        "logloss_difference": -2.2211002896899146e-06
+      },
+      {
+        "model": "numeric",
+        "max_probability_error": 2.220446049250313e-16,
+        "objective_error": 0.0,
+        "strict_gate_pass": true,
+        "logloss_difference": 0.0
+      }
+    ]
+  },
+  "B_cold_smoke": {
+    "max_probability_error": 2.0304771712942316e-05,
+    "objective_error": 4.404500941745937e-08,
+    "strict_gate_pass": false
+  },
+  "tests": ".................                                                        [100%]\n17 passed in 0.67s",
+  "optimizer_smoke_all_pass": false,
+  "status": "Stored-result replay PASS;strict optimizer smoke gate FAILED and preserved",
+  "marginal_GLS_fitting": "blocked_pending_methodological_review",
+  "paid_calls": 0
+}

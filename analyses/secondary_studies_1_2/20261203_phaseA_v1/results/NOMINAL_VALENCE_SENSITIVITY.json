@@ -1,0 +1,56 @@
+[
+  {
+    "additive_direction_relative_mean": 0.6377680267277176,
+    "bank": "archived",
+    "direction_defined_n": 378,
+    "n": 378,
+    "nominal_valence": "positive_positive",
+    "signed_mean": 0.6772634810277712,
+    "uncertainty": "Point sensitivity;empirical-valence graph-draw summaries remain separately reported"
+  },
+  {
+    "additive_direction_relative_mean": 0.3347696667624693,
+    "bank": "archived",
+    "direction_defined_n": 432,
+    "n": 432,
+    "nominal_valence": "negative_negative",
+    "signed_mean": -0.3347696667624693,
+    "uncertainty": "Point sensitivity;empirical-valence graph-draw summaries remain separately reported"
+  },
+  {
+    "additive_direction_relative_mean": -1.0998187308734801,
+    "bank": "archived",
+    "direction_defined_n": 957,
+    "n": 972,
+    "nominal_valence": "mixed",
+    "signed_mean": -0.7417055182195664,
+    "uncertainty": "Point sensitivity;empirical-valence graph-draw summaries remain separately reported"
+  },
+  {
+    "additive_direction_relative_mean": 1.21292254483076,
+    "bank": "revised",
+    "direction_defined_n": 378,
+    "n": 378,
+    "nominal_valence": "positive_positive",
+    "signed_mean": 1.2483703485246322,
+    "uncertainty": "Point sensitivity;empirical-valence graph-draw summaries remain separately reported"
+  },
+  {
+    "additive_direction_relative_mean": 0.8804099867712082,
+    "bank": "revised",
+    "direction_defined_n": 432,
+    "n": 432,
+    "nominal_valence": "negative_negative",
+    "signed_mean": -0.8804099867712082,
+    "uncertainty": "Point sensitivity;empirical-valence graph-draw summaries remain separately reported"
+  },
+  {
+    "additive_direction_relative_mean": -0.17635479883922167,
+    "bank": "revised",
+    "direction_defined_n": 940,
+    "n": 972,
+    "nominal_valence": "mixed",
+    "signed_mean": -0.2524415149656468,
+    "uncertainty": "Point sensitivity;empirical-valence graph-draw summaries remain separately reported"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "Holm4_p": 0.003996003996003996,
+    "centered_bootstrap_p": 0.000999000999000999,
+    "crossed_interval": [
+      -0.27986226946726367,
+      -0.19550266990831844
+    ],
+    "loss_difference": -0.238932258490076,
+    "model": "revised_addition",
+    "reference": "archived_addition",
+    "scope": "Frozen-original reference conditional;grouped endpoint multiplier sensitivity is not exact population inference"
+  },
+  {
+    "Holm4_p": 0.003996003996003996,
+    "centered_bootstrap_p": 0.000999000999000999,
+    "crossed_interval": [
+      -0.2615145772420288,
+      -0.19603530094075242
+    ],
+    "loss_difference": -0.22665435317430782,
+    "model": "archived_addition_lambda",
+    "reference": "archived_addition",
+    "scope": "Frozen-original reference conditional;grouped endpoint multiplier sensitivity is not exact population inference"
+  },
+  {
+    "Holm4_p": 0.003996003996003996,
+    "centered_bootstrap_p": 0.000999000999000999,
+    "crossed_interval": [
+      -0.04514486953935627,
+      -0.020561661300344945
+    ],
+    "loss_difference": -0.02583682427947548,
+    "model": "pooled",
+    "reference": "revised_addition",
+    "scope": "Frozen-original reference conditional;grouped endpoint multiplier sensitivity is not exact population inference"
+  },
+  {
+    "Holm4_p": 0.003996003996003996,
+    "centered_bootstrap_p": 0.000999000999000999,
+    "crossed_interval": [
+      -0.022050714815994174,
+      -0.009856623397873842
+    ],
+    "loss_difference": -0.022160348663560703,
+    "model": "A_pool",
+    "reference": "pooled",
+    "scope": "Frozen-original reference conditional;grouped endpoint multiplier sensitivity is not exact population inference"
+  }
+]

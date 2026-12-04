@@ -1,0 +1,35 @@
+{
+  "preservation": {
+    "original_tracked_files": 6145,
+    "frozen_plan_files": 30,
+    "external_counts_splits": 97,
+    "unchanged": true,
+    "Study2_not_started": true
+  },
+  "measurement": {
+    "fits": 1701,
+    "max_objective_or_CV_error": 1.8189894035458565e-12,
+    "independent_one_SE_matches": true
+  },
+  "joint_graph_draws": {
+    "joint_graph_draws": 200,
+    "stage_fits": 600,
+    "max_objective_or_anchor_error": 1.8189894035458565e-12,
+    "simulated_wins_preserved": true
+  },
+  "D_banks": {
+    "direct_full_fit_cases": 1069,
+    "max_reconstructed_utility_error": 0.0,
+    "max_direct_probability_error": 0.0,
+    "max_score_error": 0.0,
+    "max_training_objective_error": 2.9103830456733704e-11,
+    "target_readout_cases": 388,
+    "max_target_probability_score_or_worked_utility_error": 7.105427357601002e-15,
+    "cold_smoke_refits": []
+  },
+  "tests": ".................                                                        [100%]\n17 passed in 0.72s",
+  "optimizer_smoke_all_pass": null,
+  "status": "PASS:offline saved-fit scientific replay;methodological blocks retained",
+  "marginal_GLS_fitting": "blocked_pending_methodological_review",
+  "paid_calls": 0
+}

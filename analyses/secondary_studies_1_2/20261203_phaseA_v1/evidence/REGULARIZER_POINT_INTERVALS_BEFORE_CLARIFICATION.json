@@ -1,0 +1,546 @@
+[
+  {
+    "alpha": 0.001,
+    "bank": "original",
+    "extra_triple_mean": 0.4071790592163877,
+    "note": "Point regularizer sensitivity;single draw does not supply an uncertainty interval",
+    "pair_means": [
+      {
+        "bank": "original_0.001",
+        "draw_membership_count_range": [
+          347,
+          347
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          1.336615840249004,
+          1.336615840249004
+        ],
+        "mean": 1.336615840249004,
+        "n": 347,
+        "valence": "positive_positive"
+      },
+      {
+        "bank": "original_0.001",
+        "draw_membership_count_range": [
+          512,
+          512
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          -0.529208982748313,
+          -0.529208982748313
+        ],
+        "mean": -0.529208982748313,
+        "n": 512,
+        "valence": "negative_negative"
+      },
+      {
+        "bank": "original_0.001",
+        "draw_membership_count_range": [
+          923,
+          923
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          -0.7489259925608163,
+          -0.7489259925608163
+        ],
+        "mean": -0.7489259925608163,
+        "n": 923,
+        "valence": "mixed"
+      },
+      {
+        "bank": "original_0.001",
+        "draw_membership_count_range": [
+          0,
+          0
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          NaN,
+          NaN
+        ],
+        "mean": null,
+        "n": 0,
+        "valence": "near_zero"
+      }
+    ]
+  },
+  {
+    "alpha": 0.01,
+    "bank": "original",
+    "extra_triple_mean": 0.5082538335652853,
+    "note": "Point regularizer sensitivity;single draw does not supply an uncertainty interval",
+    "pair_means": [
+      {
+        "bank": "original_0.01",
+        "draw_membership_count_range": [
+          347,
+          347
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          0.5979336330931454,
+          0.5979336330931454
+        ],
+        "mean": 0.5979336330931454,
+        "n": 347,
+        "valence": "positive_positive"
+      },
+      {
+        "bank": "original_0.01",
+        "draw_membership_count_range": [
+          512,
+          512
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          -0.24106930137761018,
+          -0.24106930137761018
+        ],
+        "mean": -0.24106930137761018,
+        "n": 512,
+        "valence": "negative_negative"
+      },
+      {
+        "bank": "original_0.01",
+        "draw_membership_count_range": [
+          923,
+          923
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          -0.7517672538561759,
+          -0.7517672538561759
+        ],
+        "mean": -0.7517672538561759,
+        "n": 923,
+        "valence": "mixed"
+      },
+      {
+        "bank": "original_0.01",
+        "draw_membership_count_range": [
+          0,
+          0
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          NaN,
+          NaN
+        ],
+        "mean": null,
+        "n": 0,
+        "valence": "near_zero"
+      }
+    ]
+  },
+  {
+    "alpha": 0.1,
+    "bank": "original",
+    "extra_triple_mean": 0.5482779657985891,
+    "note": "Point regularizer sensitivity;single draw does not supply an uncertainty interval",
+    "pair_means": [
+      {
+        "bank": "original_0.1",
+        "draw_membership_count_range": [
+          347,
+          347
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          -0.3291309987620831,
+          -0.3291309987620831
+        ],
+        "mean": -0.3291309987620831,
+        "n": 347,
+        "valence": "positive_positive"
+      },
+      {
+        "bank": "original_0.1",
+        "draw_membership_count_range": [
+          512,
+          512
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          0.3504107251053641,
+          0.3504107251053641
+        ],
+        "mean": 0.3504107251053641,
+        "n": 512,
+        "valence": "negative_negative"
+      },
+      {
+        "bank": "original_0.1",
+        "draw_membership_count_range": [
+          923,
+          923
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          -0.7585821172600046,
+          -0.7585821172600046
+        ],
+        "mean": -0.7585821172600046,
+        "n": 923,
+        "valence": "mixed"
+      },
+      {
+        "bank": "original_0.1",
+        "draw_membership_count_range": [
+          0,
+          0
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          NaN,
+          NaN
+        ],
+        "mean": null,
+        "n": 0,
+        "valence": "near_zero"
+      }
+    ]
+  },
+  {
+    "alpha": 1,
+    "bank": "original",
+    "extra_triple_mean": 0.45598089706551265,
+    "note": "Point regularizer sensitivity;single draw does not supply an uncertainty interval",
+    "pair_means": [
+      {
+        "bank": "original_1",
+        "draw_membership_count_range": [
+          347,
+          347
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          -1.9775943031039793,
+          -1.9775943031039793
+        ],
+        "mean": -1.9775943031039793,
+        "n": 347,
+        "valence": "positive_positive"
+      },
+      {
+        "bank": "original_1",
+        "draw_membership_count_range": [
+          512,
+          512
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          1.8243368370611526,
+          1.8243368370611526
+        ],
+        "mean": 1.8243368370611526,
+        "n": 512,
+        "valence": "negative_negative"
+      },
+      {
+        "bank": "original_1",
+        "draw_membership_count_range": [
+          923,
+          923
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          -0.7821321282279687,
+          -0.7821321282279687
+        ],
+        "mean": -0.7821321282279687,
+        "n": 923,
+        "valence": "mixed"
+      },
+      {
+        "bank": "original_1",
+        "draw_membership_count_range": [
+          0,
+          0
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          NaN,
+          NaN
+        ],
+        "mean": null,
+        "n": 0,
+        "valence": "near_zero"
+      }
+    ]
+  },
+  {
+    "alpha": 0.001,
+    "bank": "selected",
+    "extra_triple_mean": -0.013598196667623,
+    "note": "Point regularizer sensitivity;single draw does not supply an uncertainty interval",
+    "pair_means": [
+      {
+        "bank": "selected_0.001",
+        "draw_membership_count_range": [
+          349,
+          349
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          2.7841275780882455,
+          2.7841275780882455
+        ],
+        "mean": 2.7841275780882455,
+        "n": 349,
+        "valence": "positive_positive"
+      },
+      {
+        "bank": "selected_0.001",
+        "draw_membership_count_range": [
+          495,
+          495
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          -1.5756212093308382,
+          -1.5756212093308382
+        ],
+        "mean": -1.5756212093308382,
+        "n": 495,
+        "valence": "negative_negative"
+      },
+      {
+        "bank": "selected_0.001",
+        "draw_membership_count_range": [
+          923,
+          923
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          -0.17904191416389412,
+          -0.17904191416389412
+        ],
+        "mean": -0.17904191416389412,
+        "n": 923,
+        "valence": "mixed"
+      },
+      {
+        "bank": "selected_0.001",
+        "draw_membership_count_range": [
+          15,
+          15
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          -1.2746718840975033,
+          -1.2746718840975033
+        ],
+        "mean": -1.2746718840975033,
+        "n": 15,
+        "valence": "near_zero"
+      }
+    ]
+  },
+  {
+    "alpha": 0.01,
+    "bank": "selected",
+    "extra_triple_mean": 0.09188453582424454,
+    "note": "Point regularizer sensitivity;single draw does not supply an uncertainty interval",
+    "pair_means": [
+      {
+        "bank": "selected_0.01",
+        "draw_membership_count_range": [
+          349,
+          349
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          2.065138821317602,
+          2.065138821317602
+        ],
+        "mean": 2.065138821317602,
+        "n": 349,
+        "valence": "positive_positive"
+      },
+      {
+        "bank": "selected_0.01",
+        "draw_membership_count_range": [
+          495,
+          495
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          -1.2978144763920763,
+          -1.2978144763920763
+        ],
+        "mean": -1.2978144763920763,
+        "n": 495,
+        "valence": "negative_negative"
+      },
+      {
+        "bank": "selected_0.01",
+        "draw_membership_count_range": [
+          923,
+          923
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          -0.18146240528476276,
+          -0.18146240528476276
+        ],
+        "mean": -0.18146240528476276,
+        "n": 923,
+        "valence": "mixed"
+      },
+      {
+        "bank": "selected_0.01",
+        "draw_membership_count_range": [
+          15,
+          15
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          -1.2513450271918412,
+          -1.2513450271918412
+        ],
+        "mean": -1.2513450271918412,
+        "n": 15,
+        "valence": "near_zero"
+      }
+    ]
+  },
+  {
+    "alpha": 0.1,
+    "bank": "selected",
+    "extra_triple_mean": 0.15531782792243923,
+    "note": "Point regularizer sensitivity;single draw does not supply an uncertainty interval",
+    "pair_means": [
+      {
+        "bank": "selected_0.1",
+        "draw_membership_count_range": [
+          349,
+          349
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          1.198259490277081,
+          1.198259490277081
+        ],
+        "mean": 1.198259490277081,
+        "n": 349,
+        "valence": "positive_positive"
+      },
+      {
+        "bank": "selected_0.1",
+        "draw_membership_count_range": [
+          495,
+          495
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          -0.7768999652149533,
+          -0.7768999652149533
+        ],
+        "mean": -0.7768999652149533,
+        "n": 495,
+        "valence": "negative_negative"
+      },
+      {
+        "bank": "selected_0.1",
+        "draw_membership_count_range": [
+          923,
+          923
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          -0.1857725895106594,
+          -0.1857725895106594
+        ],
+        "mean": -0.1857725895106594,
+        "n": 923,
+        "valence": "mixed"
+      },
+      {
+        "bank": "selected_0.1",
+        "draw_membership_count_range": [
+          15,
+          15
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          -1.0656836197613544,
+          -1.0656836197613544
+        ],
+        "mean": -1.0656836197613544,
+        "n": 15,
+        "valence": "near_zero"
+      }
+    ]
+  },
+  {
+    "alpha": 1,
+    "bank": "selected",
+    "extra_triple_mean": 0.14620103916604718,
+    "note": "Point regularizer sensitivity;single draw does not supply an uncertainty interval",
+    "pair_means": [
+      {
+        "bank": "selected_1",
+        "draw_membership_count_range": [
+          349,
+          349
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          -0.1287967155918606,
+          -0.1287967155918606
+        ],
+        "mean": -0.1287967155918606,
+        "n": 349,
+        "valence": "positive_positive"
+      },
+      {
+        "bank": "selected_1",
+        "draw_membership_count_range": [
+          495,
+          495
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          0.3304708009203378,
+          0.3304708009203378
+        ],
+        "mean": 0.3304708009203378,
+        "n": 495,
+        "valence": "negative_negative"
+      },
+      {
+        "bank": "selected_1",
+        "draw_membership_count_range": [
+          923,
+          923
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          -0.20707093871392993,
+          -0.20707093871392993
+        ],
+        "mean": -0.20707093871392993,
+        "n": 923,
+        "valence": "mixed"
+      },
+      {
+        "bank": "selected_1",
+        "draw_membership_count_range": [
+          15,
+          15
+        ],
+        "empirical_valence_reclassified_inside_each_draw": true,
+        "interval": [
+          -0.3514934318118692,
+          -0.3514934318118692
+        ],
+        "mean": -0.3514934318118692,
+        "n": 15,
+        "valence": "near_zero"
+      }
+    ]
+  }
+]

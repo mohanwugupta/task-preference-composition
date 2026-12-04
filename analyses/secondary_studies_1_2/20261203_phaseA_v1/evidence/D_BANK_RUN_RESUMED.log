@@ -1,0 +1,28 @@
+{"fits_complete": 11, "total": 1067, "seconds": 1.3833639579825103}
+{"fits_complete": 22, "total": 1067, "seconds": 1.3890477499808185}
+{"fits_complete": 33, "total": 1067, "seconds": 1.3945371669833548}
+{"fits_complete": 44, "total": 1067, "seconds": 1.398308707983233}
+{"fits_complete": 55, "total": 1067, "seconds": 1.4034534170059487}
+{"fits_complete": 66, "total": 1067, "seconds": 1.4096278750221245}
+{"fits_complete": 77, "total": 1067, "seconds": 1.4135698750033043}
+{"fits_complete": 88, "total": 1067, "seconds": 1.4170812499942258}
+{"fits_complete": 99, "total": 1067, "seconds": 6.315830958017614}
+{"fits_complete": 110, "total": 1067, "seconds": 43.52261041698512}
+{"fits_complete": 121, "total": 1067, "seconds": 87.17088724998757}
+{"fits_complete": 132, "total": 1067, "seconds": 126.2553712920053}
+{"fits_complete": 143, "total": 1067, "seconds": 174.1961848330102}
+{"fits_complete": 154, "total": 1067, "seconds": 218.44040941703133}
+{"fits_complete": 165, "total": 1067, "seconds": 252.5864467920037}
+{"fits_complete": 176, "total": 1067, "seconds": 298.988148082979}
+{"fits_complete": 187, "total": 1067, "seconds": 330.57787429197924}
+{"fits_complete": 198, "total": 1067, "seconds": 372.8237659999868}
+{"fits_complete": 209, "total": 1067, "seconds": 419.0457465000218}
+{"fits_complete": 220, "total": 1067, "seconds": 462.42535575001966}
+{"fits_complete": 231, "total": 1067, "seconds": 500.8970809170278}
+{"fits_complete": 242, "total": 1067, "seconds": 543.2548514999798}
+{"fits_complete": 253, "total": 1067, "seconds": 579.9177379999892}
+{"fits_complete": 264, "total": 1067, "seconds": 620.7203919999884}
+{"fits_complete": 275, "total": 1067, "seconds": 660.8509574580239}
+{"fits_complete": 286, "total": 1067, "seconds": 710.0474758329801}
+/Users/mg9965/.pyenv/versions/3.11.8/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

@@ -1,0 +1,30 @@
+{
+  "R2_candidate_parameter_archives": [
+    {
+      "candidate_banks": 6,
+      "held_base": "B01"
+    },
+    {
+      "candidate_banks": 6,
+      "held_base": "B02"
+    },
+    {
+      "candidate_banks": 6,
+      "held_base": "B03"
+    },
+    {
+      "candidate_banks": 6,
+      "held_base": "B04"
+    },
+    {
+      "candidate_banks": 6,
+      "held_base": "B05"
+    },
+    {
+      "candidate_banks": 6,
+      "held_base": "B06"
+    }
+  ],
+  "selection_simulation_wins_regenerated_and_hash_verified": 50,
+  "source": "Exact saved seed/input/solver definitions;no new selection or additional scientific comparison"
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "held_base": "B01",
+    "interval": [
+      0.3607452252321825,
+      0.4812067061143676
+    ],
+    "model": "pooled",
+    "point_logloss": 0.41601699725820224,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B01",
+    "interval": [
+      0.36145798625925296,
+      0.45442954761150717
+    ],
+    "model": "transfer",
+    "point_logloss": 0.4034588883362283,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B01",
+    "interval": [
+      0.3505412137897765,
+      0.46330631170828895
+    ],
+    "model": "partial",
+    "point_logloss": 0.4034430062835686,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B01",
+    "interval": [
+      0.3469601000468629,
+      0.4568885386496805
+    ],
+    "model": "A_pool",
+    "point_logloss": 0.399355280045613,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B01",
+    "interval": [
+      0.3471618128210702,
+      0.4576271893865762
+    ],
+    "model": "A_context",
+    "point_logloss": 0.39987272218968306,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B02",
+    "interval": [
+      0.3622797390696548,
+      0.49468386199846826
+    ],
+    "model": "pooled",
+    "point_logloss": 0.42415585752291746,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B02",
+    "interval": [
+      0.3556445343100773,
+      0.4555545076989427
+    ],
+    "model": "transfer",
+    "point_logloss": 0.4013425325666267,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B02",
+    "interval": [
+      0.35215504205902487,
+      0.47708230664338075
+    ],
+    "model": "partial",
+    "point_logloss": 0.4089302529070965,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B02",
+    "interval": [
+      0.34909701962041345,
+      0.4723363729686644
+    ],
+    "model": "A_pool",
+    "point_logloss": 0.40495539513400375,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B02",
+    "interval": [
+      0.34954436093105395,
+      0.47286086370300623
+    ],
+    "model": "A_context",
+    "point_logloss": 0.40552209771181086,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B03",
+    "interval": [
+      0.3417389959778861,
+      0.4703939982879355
+    ],
+    "model": "pooled",
+    "point_logloss": 0.4007683497537449,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B03",
+    "interval": [
+      0.34211942280770036,
+      0.43163552059798393
+    ],
+    "model": "transfer",
+    "point_logloss": 0.38455458302435896,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B03",
+    "interval": [
+      0.33203396261733686,
+      0.44798622616376665
+    ],
+    "model": "partial",
+    "point_logloss": 0.38507368448857526,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B03",
+    "interval": [
+      0.329117551486102,
+      0.4422107824941143
+    ],
+    "model": "A_pool",
+    "point_logloss": 0.38092925802628985,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B03",
+    "interval": [
+      0.3296992000742013,
+      0.44327577825187303
+    ],
+    "model": "A_context",
+    "point_logloss": 0.38168474754455095,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B04",
+    "interval": [
+      0.3749118461472751,
+      0.4870825788804102
+    ],
+    "model": "pooled",
+    "point_logloss": 0.4271556081408583,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B04",
+    "interval": [
+      0.3587442152691911,
+      0.45310034524248216
+    ],
+    "model": "transfer",
+    "point_logloss": 0.4026364537289227,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B04",
+    "interval": [
+      0.36006748359896057,
+      0.4642522473374544
+    ],
+    "model": "partial",
+    "point_logloss": 0.4101289206628553,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B04",
+    "interval": [
+      0.34161073607245007,
+      0.4335222355606841
+    ],
+    "model": "A_pool",
+    "point_logloss": 0.38633300010341004,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B04",
+    "interval": [
+      0.3415933153344775,
+      0.4336354839332462
+    ],
+    "model": "A_context",
+    "point_logloss": 0.38647936938463356,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B05",
+    "interval": [
+      0.3405716359065541,
+      0.444812531218025
+    ],
+    "model": "pooled",
+    "point_logloss": 0.39086307503394874,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B05",
+    "interval": [
+      0.34138649196700294,
+      0.42489336972881947
+    ],
+    "model": "transfer",
+    "point_logloss": 0.3830937645570073,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B05",
+    "interval": [
+      0.33394092469725883,
+      0.43151945709554246
+    ],
+    "model": "partial",
+    "point_logloss": 0.3816050081327179,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B05",
+    "interval": [
+      0.3196697922137045,
+      0.4068807771473944
+    ],
+    "model": "A_pool",
+    "point_logloss": 0.3616852794527879,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B05",
+    "interval": [
+      0.3195377752107616,
+      0.4067997854955648
+    ],
+    "model": "A_context",
+    "point_logloss": 0.36157539971157554,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B06",
+    "interval": [
+      0.4030797303059126,
+      0.5333647708815761
+    ],
+    "model": "pooled",
+    "point_logloss": 0.4656954650178805,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B06",
+    "interval": [
+      0.3766414422127233,
+      0.48043690573651887
+    ],
+    "model": "transfer",
+    "point_logloss": 0.429668965702454,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B06",
+    "interval": [
+      0.39136650910253634,
+      0.5141281340426956
+    ],
+    "model": "partial",
+    "point_logloss": 0.45163347710133833,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B06",
+    "interval": [
+      0.36972190670380634,
+      0.47980048939159636
+    ],
+    "model": "A_pool",
+    "point_logloss": 0.4240474217009117,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  },
+  {
+    "held_base": "B06",
+    "interval": [
+      0.36996796500405166,
+      0.48001604165821626
+    ],
+    "model": "A_context",
+    "point_logloss": 0.4242905195735266,
+    "scope": "R2;endpoint-only conditional independently trained fit;no global-B uncertainty leaked across held base"
+  }
+]

@@ -1,0 +1,3082 @@
+[
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_addition",
+    "n": 13629,
+    "observed": 0.12422041235600557,
+    "predicted": 0.0166185035201339
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_addition",
+    "n": 1850,
+    "observed": 0.3362162162162162,
+    "predicted": 0.14780567600211356
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_addition",
+    "n": 1310,
+    "observed": 0.3969465648854962,
+    "predicted": 0.25173688866023836
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_addition",
+    "n": 1120,
+    "observed": 0.5142857142857142,
+    "predicted": 0.3451591196948694
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_addition",
+    "n": 870,
+    "observed": 0.41954022988505746,
+    "predicted": 0.44831534387625477
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_addition",
+    "n": 750,
+    "observed": 0.47333333333333333,
+    "predicted": 0.5500302980251346
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_addition",
+    "n": 1190,
+    "observed": 0.607563025210084,
+    "predicted": 0.6493325908283577
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_addition",
+    "n": 1250,
+    "observed": 0.6368,
+    "predicted": 0.75242144575586
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_addition",
+    "n": 1730,
+    "observed": 0.6323699421965318,
+    "predicted": 0.8555473878597811
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_addition",
+    "n": 11936,
+    "observed": 0.8655328418230563,
+    "predicted": 0.9846079938599839
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_addition",
+    "n": 14978,
+    "observed": 0.1488182667912939,
+    "predicted": 0.014301686573060062
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_addition",
+    "n": 1890,
+    "observed": 0.3148148148148148,
+    "predicted": 0.14621241292680506
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_addition",
+    "n": 1290,
+    "observed": 0.3984496124031008,
+    "predicted": 0.24604833445480037
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_addition",
+    "n": 890,
+    "observed": 0.44157303370786516,
+    "predicted": 0.3449098105306561
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_addition",
+    "n": 820,
+    "observed": 0.46707317073170734,
+    "predicted": 0.4481281479552304
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_addition",
+    "n": 1020,
+    "observed": 0.5068627450980392,
+    "predicted": 0.5526272309880625
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_addition",
+    "n": 1159,
+    "observed": 0.5056082830025884,
+    "predicted": 0.6509547506113631
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_addition",
+    "n": 1400,
+    "observed": 0.5764285714285714,
+    "predicted": 0.7543436391177937
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_addition",
+    "n": 1750,
+    "observed": 0.6708571428571428,
+    "predicted": 0.8520072874438918
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_addition",
+    "n": 13679,
+    "observed": 0.8405585203596754,
+    "predicted": 0.9858881256784505
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_addition_lambda",
+    "n": 7919,
+    "observed": 0.05922464957696679,
+    "predicted": 0.03591365614378643
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_addition_lambda",
+    "n": 3620,
+    "observed": 0.17790055248618786,
+    "predicted": 0.14572260181554203
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_addition_lambda",
+    "n": 2720,
+    "observed": 0.28860294117647056,
+    "predicted": 0.24725981573655
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_addition_lambda",
+    "n": 2410,
+    "observed": 0.37219917012448134,
+    "predicted": 0.35063906060356886
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_addition_lambda",
+    "n": 1950,
+    "observed": 0.4712820512820513,
+    "predicted": 0.4445705027746516
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_addition_lambda",
+    "n": 2260,
+    "observed": 0.5371681415929204,
+    "predicted": 0.5496712898946207
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_addition_lambda",
+    "n": 2180,
+    "observed": 0.6509174311926605,
+    "predicted": 0.6509043209198672
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_addition_lambda",
+    "n": 2299,
+    "observed": 0.6989995650282732,
+    "predicted": 0.7518657873396675
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_addition_lambda",
+    "n": 2987,
+    "observed": 0.804820890525611,
+    "predicted": 0.8526216700917931
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_addition_lambda",
+    "n": 7290,
+    "observed": 0.9213991769547325,
+    "predicted": 0.9633204734639603
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_addition_lambda",
+    "n": 9668,
+    "observed": 0.08522962350020687,
+    "predicted": 0.031207079443756523
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_addition_lambda",
+    "n": 3370,
+    "observed": 0.21899109792284865,
+    "predicted": 0.1518696286611254
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_addition_lambda",
+    "n": 2670,
+    "observed": 0.32247191011235954,
+    "predicted": 0.24768414818714887
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_addition_lambda",
+    "n": 2320,
+    "observed": 0.36724137931034484,
+    "predicted": 0.34997005237623674
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_addition_lambda",
+    "n": 1850,
+    "observed": 0.46864864864864864,
+    "predicted": 0.44874696107748446
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_addition_lambda",
+    "n": 2339,
+    "observed": 0.4950833689610945,
+    "predicted": 0.5516715396793973
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_addition_lambda",
+    "n": 2320,
+    "observed": 0.6043103448275862,
+    "predicted": 0.6484360732981255
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_addition_lambda",
+    "n": 2389,
+    "observed": 0.6935956467141063,
+    "predicted": 0.7511988761157685
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_addition_lambda",
+    "n": 3330,
+    "observed": 0.7372372372372372,
+    "predicted": 0.8543738015890258
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_addition_lambda",
+    "n": 8620,
+    "observed": 0.914385150812065,
+    "predicted": 0.9687051167433175
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_transfer",
+    "n": 13269,
+    "observed": 0.10196699073027357,
+    "predicted": 0.019524062290545485
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_transfer",
+    "n": 2140,
+    "observed": 0.32429906542056075,
+    "predicted": 0.1459481547401483
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_transfer",
+    "n": 1280,
+    "observed": 0.3671875,
+    "predicted": 0.24568585165905157
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_transfer",
+    "n": 1170,
+    "observed": 0.4153846153846154,
+    "predicted": 0.34661053322959195
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_transfer",
+    "n": 980,
+    "observed": 0.46938775510204084,
+    "predicted": 0.4461874082036467
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_transfer",
+    "n": 970,
+    "observed": 0.5567010309278351,
+    "predicted": 0.5514991368082668
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_transfer",
+    "n": 1190,
+    "observed": 0.5764705882352941,
+    "predicted": 0.6549021445821035
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_transfer",
+    "n": 1080,
+    "observed": 0.6185185185185185,
+    "predicted": 0.7498374090189763
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_transfer",
+    "n": 1710,
+    "observed": 0.6549707602339181,
+    "predicted": 0.8533129425225591
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_transfer",
+    "n": 11846,
+    "observed": 0.8946479824413304,
+    "predicted": 0.9803646145084401
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_transfer",
+    "n": 14819,
+    "observed": 0.11201835481476483,
+    "predicted": 0.017580755811987977
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_transfer",
+    "n": 2290,
+    "observed": 0.3109170305676856,
+    "predicted": 0.14330183683095488
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_transfer",
+    "n": 1290,
+    "observed": 0.4015503875968992,
+    "predicted": 0.2500030359781174
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_transfer",
+    "n": 1120,
+    "observed": 0.38571428571428573,
+    "predicted": 0.35077370832160987
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_transfer",
+    "n": 1089,
+    "observed": 0.4573002754820937,
+    "predicted": 0.4457810970533564
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_transfer",
+    "n": 909,
+    "observed": 0.5489548954895489,
+    "predicted": 0.5523106315153227
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_transfer",
+    "n": 1030,
+    "observed": 0.5398058252427185,
+    "predicted": 0.6485375011418886
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_transfer",
+    "n": 880,
+    "observed": 0.6352272727272728,
+    "predicted": 0.7545085379536978
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_transfer",
+    "n": 1960,
+    "observed": 0.7198979591836735,
+    "predicted": 0.8557125074732239
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_transfer",
+    "n": 13489,
+    "observed": 0.8785677218474313,
+    "predicted": 0.9828228751985101
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_addition",
+    "n": 9819,
+    "observed": 0.07465118647520114,
+    "predicted": 0.03226769652100691
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_addition",
+    "n": 3740,
+    "observed": 0.2018716577540107,
+    "predicted": 0.14800032066122937
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_addition",
+    "n": 2320,
+    "observed": 0.30517241379310345,
+    "predicted": 0.24859823928086872
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_addition",
+    "n": 1440,
+    "observed": 0.39305555555555555,
+    "predicted": 0.345880267851395
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_addition",
+    "n": 1440,
+    "observed": 0.4534722222222222,
+    "predicted": 0.44743185033845095
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_addition",
+    "n": 1320,
+    "observed": 0.581060606060606,
+    "predicted": 0.5525356277428177
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_addition",
+    "n": 1540,
+    "observed": 0.6409090909090909,
+    "predicted": 0.6557051169740064
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_addition",
+    "n": 2000,
+    "observed": 0.7015,
+    "predicted": 0.7506321390019384
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_addition",
+    "n": 3359,
+    "observed": 0.76481095564156,
+    "predicted": 0.8532404430245132
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_addition",
+    "n": 8657,
+    "observed": 0.9164837703592469,
+    "predicted": 0.9664629157058069
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_addition",
+    "n": 10998,
+    "observed": 0.0790143662484088,
+    "predicted": 0.02478468594317088
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_addition",
+    "n": 3020,
+    "observed": 0.25596026490066226,
+    "predicted": 0.1465507008355482
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_addition",
+    "n": 2000,
+    "observed": 0.352,
+    "predicted": 0.2506194129108622
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_addition",
+    "n": 2180,
+    "observed": 0.4036697247706422,
+    "predicted": 0.3476287902211618
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_addition",
+    "n": 1760,
+    "observed": 0.4323863636363636,
+    "predicted": 0.4515583436270415
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_addition",
+    "n": 1640,
+    "observed": 0.5481707317073171,
+    "predicted": 0.5465184612188707
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_addition",
+    "n": 2239,
+    "observed": 0.5832961143367574,
+    "predicted": 0.6584196442932321
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_addition",
+    "n": 2520,
+    "observed": 0.6007936507936508,
+    "predicted": 0.7521985904663644
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_addition",
+    "n": 2359,
+    "observed": 0.6812208562950403,
+    "predicted": 0.849054043144364
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_addition",
+    "n": 10160,
+    "observed": 0.9235236220472441,
+    "predicted": 0.9735451737195168
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_addition_lambda",
+    "n": 11219,
+    "observed": 0.08556912380782601,
+    "predicted": 0.027989614359553463
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_addition_lambda",
+    "n": 3240,
+    "observed": 0.2419753086419753,
+    "predicted": 0.14584128901902135
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_addition_lambda",
+    "n": 1940,
+    "observed": 0.32268041237113404,
+    "predicted": 0.24780837695567862
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_addition_lambda",
+    "n": 1180,
+    "observed": 0.4271186440677966,
+    "predicted": 0.35387228756601086
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_addition_lambda",
+    "n": 1180,
+    "observed": 0.45847457627118643,
+    "predicted": 0.44906687643050824
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_addition_lambda",
+    "n": 1120,
+    "observed": 0.5714285714285714,
+    "predicted": 0.5537050966914265
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_addition_lambda",
+    "n": 1220,
+    "observed": 0.6278688524590164,
+    "predicted": 0.6517233840095997
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_addition_lambda",
+    "n": 1800,
+    "observed": 0.6866666666666666,
+    "predicted": 0.7513029395534735
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_addition_lambda",
+    "n": 2779,
+    "observed": 0.7355163727959698,
+    "predicted": 0.8561710821700881
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_addition_lambda",
+    "n": 9957,
+    "observed": 0.90127548458371,
+    "predicted": 0.9710180603590031
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_addition_lambda",
+    "n": 12258,
+    "observed": 0.09683472018273781,
+    "predicted": 0.02220573358676058
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_addition_lambda",
+    "n": 2520,
+    "observed": 0.2781746031746032,
+    "predicted": 0.1474196277273794
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_addition_lambda",
+    "n": 1880,
+    "observed": 0.38457446808510637,
+    "predicted": 0.2541901402688256
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_addition_lambda",
+    "n": 1740,
+    "observed": 0.4017241379310345,
+    "predicted": 0.3449481200257972
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_addition_lambda",
+    "n": 1560,
+    "observed": 0.433974358974359,
+    "predicted": 0.4501733986713303
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_addition_lambda",
+    "n": 1400,
+    "observed": 0.5214285714285715,
+    "predicted": 0.5449348143623428
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_addition_lambda",
+    "n": 1660,
+    "observed": 0.5897590361445784,
+    "predicted": 0.6567355182712765
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_addition_lambda",
+    "n": 2419,
+    "observed": 0.5841256717651923,
+    "predicted": 0.7501233135459378
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_addition_lambda",
+    "n": 2499,
+    "observed": 0.6718687474989996,
+    "predicted": 0.849033811204337
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_addition_lambda",
+    "n": 10940,
+    "observed": 0.9056672760511884,
+    "predicted": 0.9791918281324828
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "pooled",
+    "n": 9499,
+    "observed": 0.055795346878618805,
+    "predicted": 0.03303471197472093
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "pooled",
+    "n": 4120,
+    "observed": 0.22014563106796117,
+    "predicted": 0.14669430490256247
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "pooled",
+    "n": 2260,
+    "observed": 0.3092920353982301,
+    "predicted": 0.2439061295404551
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "pooled",
+    "n": 1740,
+    "observed": 0.3764367816091954,
+    "predicted": 0.34566934962039886
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "pooled",
+    "n": 1080,
+    "observed": 0.47314814814814815,
+    "predicted": 0.4404292693341627
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "pooled",
+    "n": 1040,
+    "observed": 0.5865384615384616,
+    "predicted": 0.5594946502601752
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "pooled",
+    "n": 1499,
+    "observed": 0.6150767178118746,
+    "predicted": 0.6531977935984644
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "pooled",
+    "n": 2480,
+    "observed": 0.6721774193548387,
+    "predicted": 0.7518269792401187
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "pooled",
+    "n": 3559,
+    "observed": 0.7875807811182917,
+    "predicted": 0.8546093172408612
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "pooled",
+    "n": 8358,
+    "observed": 0.9297678870543192,
+    "predicted": 0.965979758897193
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "pooled",
+    "n": 11078,
+    "observed": 0.07564542336161761,
+    "predicted": 0.025836728547815907
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "pooled",
+    "n": 2620,
+    "observed": 0.19122137404580153,
+    "predicted": 0.14779482075922115
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "pooled",
+    "n": 2200,
+    "observed": 0.3340909090909091,
+    "predicted": 0.24310553767824258
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "pooled",
+    "n": 1980,
+    "observed": 0.3934343434343434,
+    "predicted": 0.3488917802102641
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "pooled",
+    "n": 2180,
+    "observed": 0.45091743119266053,
+    "predicted": 0.4505947067553187
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "pooled",
+    "n": 2220,
+    "observed": 0.5076576576576577,
+    "predicted": 0.5466289100851874
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "pooled",
+    "n": 1840,
+    "observed": 0.5956521739130435,
+    "predicted": 0.6534859662267961
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "pooled",
+    "n": 1879,
+    "observed": 0.640234167110165,
+    "predicted": 0.7506590137306173
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "pooled",
+    "n": 2519,
+    "observed": 0.7534736006351727,
+    "predicted": 0.8543603871134974
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "pooled",
+    "n": 10360,
+    "observed": 0.9204633204633205,
+    "predicted": 0.972046528760889
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "transfer",
+    "n": 8100,
+    "observed": 0.047407407407407405,
+    "predicted": 0.041914739112964144
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "transfer",
+    "n": 4260,
+    "observed": 0.19248826291079812,
+    "predicted": 0.14719216599238663
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "transfer",
+    "n": 2339,
+    "observed": 0.2911500641299701,
+    "predicted": 0.2511424877586852
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "transfer",
+    "n": 2280,
+    "observed": 0.43640350877192985,
+    "predicted": 0.35102657477996085
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "transfer",
+    "n": 1800,
+    "observed": 0.4266666666666667,
+    "predicted": 0.44427878693841094
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "transfer",
+    "n": 1640,
+    "observed": 0.5219512195121951,
+    "predicted": 0.5516511036679301
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "transfer",
+    "n": 2160,
+    "observed": 0.6037037037037037,
+    "predicted": 0.6526395735870444
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "transfer",
+    "n": 2300,
+    "observed": 0.6665217391304348,
+    "predicted": 0.7473487204280327
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "transfer",
+    "n": 3897,
+    "observed": 0.8201180395175777,
+    "predicted": 0.8573377708131455
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "transfer",
+    "n": 6859,
+    "observed": 0.953200174952617,
+    "predicted": 0.9600365981205043
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "transfer",
+    "n": 9579,
+    "observed": 0.04770852907401608,
+    "predicted": 0.0339765440532645
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "transfer",
+    "n": 3180,
+    "observed": 0.23836477987421384,
+    "predicted": 0.14759105129500655
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "transfer",
+    "n": 2620,
+    "observed": 0.2816793893129771,
+    "predicted": 0.24955897671207658
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "transfer",
+    "n": 2439,
+    "observed": 0.37433374333743336,
+    "predicted": 0.34537232255681044
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "transfer",
+    "n": 2580,
+    "observed": 0.4538759689922481,
+    "predicted": 0.453963673703901
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "transfer",
+    "n": 2300,
+    "observed": 0.5108695652173914,
+    "predicted": 0.5500189983461138
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "transfer",
+    "n": 2218,
+    "observed": 0.6415689810640216,
+    "predicted": 0.6553585905066328
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "transfer",
+    "n": 2400,
+    "observed": 0.6929166666666666,
+    "predicted": 0.7543159117260372
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "transfer",
+    "n": 2560,
+    "observed": 0.765625,
+    "predicted": 0.8478035797031481
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "transfer",
+    "n": 9000,
+    "observed": 0.9375555555555556,
+    "predicted": 0.9635121960985922
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "partial",
+    "n": 9199,
+    "observed": 0.04717904120013045,
+    "predicted": 0.033702894604589785
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "partial",
+    "n": 4100,
+    "observed": 0.23317073170731709,
+    "predicted": 0.1465105152786905
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "partial",
+    "n": 2460,
+    "observed": 0.27154471544715447,
+    "predicted": 0.24466371439525741
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "partial",
+    "n": 1840,
+    "observed": 0.3581521739130435,
+    "predicted": 0.35093307430862375
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "partial",
+    "n": 1100,
+    "observed": 0.5427272727272727,
+    "predicted": 0.4489901637643278
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "partial",
+    "n": 1100,
+    "observed": 0.5181818181818182,
+    "predicted": 0.5503180166836185
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "partial",
+    "n": 1680,
+    "observed": 0.6202380952380953,
+    "predicted": 0.6520234112043568
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "partial",
+    "n": 2659,
+    "observed": 0.6833396013538925,
+    "predicted": 0.754582270933456
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "partial",
+    "n": 3459,
+    "observed": 0.8106389129806303,
+    "predicted": 0.8556543455536338
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "partial",
+    "n": 8038,
+    "observed": 0.9365513809405325,
+    "predicted": 0.9651839817212516
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "partial",
+    "n": 10898,
+    "observed": 0.07193980546889338,
+    "predicted": 0.027554739034605546
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "partial",
+    "n": 2780,
+    "observed": 0.20359712230215826,
+    "predicted": 0.14786387459449288
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "partial",
+    "n": 2180,
+    "observed": 0.31788990825688074,
+    "predicted": 0.24793806310896174
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "partial",
+    "n": 2200,
+    "observed": 0.385,
+    "predicted": 0.35326382707421916
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "partial",
+    "n": 2080,
+    "observed": 0.4673076923076923,
+    "predicted": 0.4551961922616963
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "partial",
+    "n": 2060,
+    "observed": 0.5,
+    "predicted": 0.5531825284508367
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "partial",
+    "n": 2060,
+    "observed": 0.5936893203883495,
+    "predicted": 0.6513775315110213
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "partial",
+    "n": 1979,
+    "observed": 0.6604345629105609,
+    "predicted": 0.7519026687587491
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "partial",
+    "n": 2479,
+    "observed": 0.7583703106091165,
+    "predicted": 0.8517318989323606
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "partial",
+    "n": 10160,
+    "observed": 0.9246062992125984,
+    "predicted": 0.9710164789895263
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "A_pool",
+    "n": 8779,
+    "observed": 0.04271557124957284,
+    "predicted": 0.034480415815498114
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "A_pool",
+    "n": 4280,
+    "observed": 0.22172897196261682,
+    "predicted": 0.1478248039109957
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "A_pool",
+    "n": 2620,
+    "observed": 0.24122137404580152,
+    "predicted": 0.24554812102633536
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "A_pool",
+    "n": 1840,
+    "observed": 0.38967391304347826,
+    "predicted": 0.3481419466417897
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "A_pool",
+    "n": 1100,
+    "observed": 0.45454545454545453,
+    "predicted": 0.4512506408210686
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "A_pool",
+    "n": 1260,
+    "observed": 0.5952380952380952,
+    "predicted": 0.5535111667081507
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "A_pool",
+    "n": 1820,
+    "observed": 0.6038461538461538,
+    "predicted": 0.650128676411942
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "A_pool",
+    "n": 2799,
+    "observed": 0.7034655234012147,
+    "predicted": 0.7525920319447919
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "A_pool",
+    "n": 3399,
+    "observed": 0.8105325095616358,
+    "predicted": 0.8533690276943038
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "A_pool",
+    "n": 7738,
+    "observed": 0.9471439648487981,
+    "predicted": 0.9647060704727918
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "A_pool",
+    "n": 10719,
+    "observed": 0.06343875361507603,
+    "predicted": 0.03076887359205097
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "A_pool",
+    "n": 2939,
+    "observed": 0.20687308608370195,
+    "predicted": 0.1472360303639879
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "A_pool",
+    "n": 2100,
+    "observed": 0.2957142857142857,
+    "predicted": 0.24810040968318822
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "A_pool",
+    "n": 2260,
+    "observed": 0.3641592920353982,
+    "predicted": 0.34530293959513986
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "A_pool",
+    "n": 2100,
+    "observed": 0.4819047619047619,
+    "predicted": 0.4502224548942165
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "A_pool",
+    "n": 2200,
+    "observed": 0.5118181818181818,
+    "predicted": 0.5541770915124101
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "A_pool",
+    "n": 1740,
+    "observed": 0.6132183908045977,
+    "predicted": 0.6556425448269014
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "A_pool",
+    "n": 2479,
+    "observed": 0.6462283178701089,
+    "predicted": 0.7497535267872124
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "A_pool",
+    "n": 2459,
+    "observed": 0.7767385115900772,
+    "predicted": 0.8512023706045061
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "A_pool",
+    "n": 9880,
+    "observed": 0.9359311740890688,
+    "predicted": 0.9691455594128946
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "A_context",
+    "n": 8799,
+    "observed": 0.042391180816001815,
+    "predicted": 0.03438890696929686
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "A_context",
+    "n": 4300,
+    "observed": 0.2216279069767442,
+    "predicted": 0.14799854697276832
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "A_context",
+    "n": 2580,
+    "observed": 0.23837209302325582,
+    "predicted": 0.24512447101550977
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "A_context",
+    "n": 1800,
+    "observed": 0.3972222222222222,
+    "predicted": 0.3477591465532479
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "A_context",
+    "n": 1200,
+    "observed": 0.4633333333333333,
+    "predicted": 0.4514491712318198
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "A_context",
+    "n": 1220,
+    "observed": 0.5655737704918032,
+    "predicted": 0.5590630130454243
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "A_context",
+    "n": 1760,
+    "observed": 0.6113636363636363,
+    "predicted": 0.6502481047903894
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "A_context",
+    "n": 2819,
+    "observed": 0.7091167080525009,
+    "predicted": 0.7519675537125976
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "A_context",
+    "n": 3399,
+    "observed": 0.8114151220947338,
+    "predicted": 0.854057516228216
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "A_context",
+    "n": 7758,
+    "observed": 0.9461201340551688,
+    "predicted": 0.9646300914619084
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "A_context",
+    "n": 10699,
+    "observed": 0.06290307505374335,
+    "predicted": 0.030326085821675203
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "A_context",
+    "n": 2899,
+    "observed": 0.2062780269058296,
+    "predicted": 0.1467894832357829
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "A_context",
+    "n": 2220,
+    "observed": 0.2972972972972973,
+    "predicted": 0.2478381110150177
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "A_context",
+    "n": 2240,
+    "observed": 0.3638392857142857,
+    "predicted": 0.3497659210417049
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "A_context",
+    "n": 2040,
+    "observed": 0.4769607843137255,
+    "predicted": 0.45237340049833297
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "A_context",
+    "n": 2200,
+    "observed": 0.5213636363636364,
+    "predicted": 0.553203127901383
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "A_context",
+    "n": 1800,
+    "observed": 0.6105555555555555,
+    "predicted": 0.6563295363220337
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "A_context",
+    "n": 2419,
+    "observed": 0.6465481603968583,
+    "predicted": 0.7497441374580436
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "A_context",
+    "n": 2579,
+    "observed": 0.7813105854982552,
+    "predicted": 0.8526135525495194
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "A_context",
+    "n": 9780,
+    "observed": 0.9357873210633947,
+    "predicted": 0.9699373931592087
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_weakened",
+    "n": 8119,
+    "observed": 0.057396231062938785,
+    "predicted": 0.03843618291760351
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_weakened",
+    "n": 4040,
+    "observed": 0.18044554455445544,
+    "predicted": 0.14540144163887916
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_weakened",
+    "n": 2740,
+    "observed": 0.29927007299270075,
+    "predicted": 0.24336974078510246
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_weakened",
+    "n": 2000,
+    "observed": 0.3095,
+    "predicted": 0.3464241181094981
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_weakened",
+    "n": 1900,
+    "observed": 0.4342105263157895,
+    "predicted": 0.4518623111193074
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_weakened",
+    "n": 1840,
+    "observed": 0.5820652173913043,
+    "predicted": 0.5494454548973001
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_weakened",
+    "n": 1820,
+    "observed": 0.6945054945054945,
+    "predicted": 0.6535287440797412
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_weakened",
+    "n": 2380,
+    "observed": 0.7222689075630252,
+    "predicted": 0.7529429983033449
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_weakened",
+    "n": 3458,
+    "observed": 0.7909196067090803,
+    "predicted": 0.8529339988996097
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_weakened",
+    "n": 7338,
+    "observed": 0.9303624965930771,
+    "predicted": 0.9583009154095008
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_weakened",
+    "n": 8618,
+    "observed": 0.07275469946623346,
+    "predicted": 0.03926411736129612
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_weakened",
+    "n": 4220,
+    "observed": 0.23554502369668245,
+    "predicted": 0.1452407999149839
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_weakened",
+    "n": 2760,
+    "observed": 0.3115942028985507,
+    "predicted": 0.2484378806627558
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_weakened",
+    "n": 2380,
+    "observed": 0.41386554621848737,
+    "predicted": 0.3494572609710351
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_weakened",
+    "n": 2280,
+    "observed": 0.431140350877193,
+    "predicted": 0.4467900467623594
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_weakened",
+    "n": 1879,
+    "observed": 0.5210218201170835,
+    "predicted": 0.5508577613632847
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_weakened",
+    "n": 2200,
+    "observed": 0.5977272727272728,
+    "predicted": 0.6539283045651872
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_weakened",
+    "n": 3120,
+    "observed": 0.6711538461538461,
+    "predicted": 0.7513348598943116
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_weakened",
+    "n": 3239,
+    "observed": 0.697437480703921,
+    "predicted": 0.8524572067052661
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_weakened",
+    "n": 8180,
+    "observed": 0.9290953545232273,
+    "predicted": 0.9588647051300985
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_mean",
+    "n": 7220,
+    "observed": 0.05346260387811634,
+    "predicted": 0.04616555365129901
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_mean",
+    "n": 4519,
+    "observed": 0.19915910599690198,
+    "predicted": 0.14770581590354823
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_mean",
+    "n": 2720,
+    "observed": 0.30551470588235297,
+    "predicted": 0.2440510160435861
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_mean",
+    "n": 2200,
+    "observed": 0.4127272727272727,
+    "predicted": 0.34786975420386607
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_mean",
+    "n": 2220,
+    "observed": 0.4936936936936937,
+    "predicted": 0.4488689055748185
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_mean",
+    "n": 1880,
+    "observed": 0.46702127659574466,
+    "predicted": 0.5517278153326772
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_mean",
+    "n": 1920,
+    "observed": 0.6015625,
+    "predicted": 0.6542004566849878
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_mean",
+    "n": 2680,
+    "observed": 0.7078358208955224,
+    "predicted": 0.7534416584871195
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_mean",
+    "n": 3898,
+    "observed": 0.7863006670087225,
+    "predicted": 0.8538458635231362
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "revised_mean",
+    "n": 6378,
+    "observed": 0.9343054248980872,
+    "predicted": 0.9517744180632944
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_mean",
+    "n": 6839,
+    "observed": 0.08173709606667641,
+    "predicted": 0.050781317012349496
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_mean",
+    "n": 5219,
+    "observed": 0.26422686338379,
+    "predicted": 0.14544093499185443
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_mean",
+    "n": 3540,
+    "observed": 0.36610169491525424,
+    "predicted": 0.24735969345540576
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_mean",
+    "n": 2360,
+    "observed": 0.4161016949152542,
+    "predicted": 0.3446966877517297
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_mean",
+    "n": 2240,
+    "observed": 0.49330357142857145,
+    "predicted": 0.4537720981528539
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_mean",
+    "n": 2079,
+    "observed": 0.5113035113035113,
+    "predicted": 0.5484499453220043
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_mean",
+    "n": 2280,
+    "observed": 0.5320175438596492,
+    "predicted": 0.65687414490339
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_mean",
+    "n": 3480,
+    "observed": 0.6043103448275862,
+    "predicted": 0.7583997198419609
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_mean",
+    "n": 4219,
+    "observed": 0.6890258355060441,
+    "predicted": 0.8565749606642047
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "revised_mean",
+    "n": 6620,
+    "observed": 0.9197885196374622,
+    "predicted": 0.949464095146475
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_pooled_B",
+    "n": 13549,
+    "observed": 0.11277585061628165,
+    "predicted": 0.016403530204324727
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_pooled_B",
+    "n": 2090,
+    "observed": 0.32392344497607656,
+    "predicted": 0.14352712081956423
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_pooled_B",
+    "n": 1150,
+    "observed": 0.30434782608695654,
+    "predicted": 0.25159670779326915
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_pooled_B",
+    "n": 1060,
+    "observed": 0.389622641509434,
+    "predicted": 0.34906796702269727
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_pooled_B",
+    "n": 870,
+    "observed": 0.4954022988505747,
+    "predicted": 0.44752134181492226
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_pooled_B",
+    "n": 810,
+    "observed": 0.5469135802469136,
+    "predicted": 0.5526202894600488
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_pooled_B",
+    "n": 1079,
+    "observed": 0.5329008341056534,
+    "predicted": 0.6506073174153455
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_pooled_B",
+    "n": 1180,
+    "observed": 0.6423728813559322,
+    "predicted": 0.7556293603964148
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_pooled_B",
+    "n": 1870,
+    "observed": 0.7315508021390374,
+    "predicted": 0.8496370803994752
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_pooled_B",
+    "n": 11977,
+    "observed": 0.8793520915087251,
+    "predicted": 0.9843480665027807
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_pooled_B",
+    "n": 14968,
+    "observed": 0.11791822554783538,
+    "predicted": 0.014841604068154464
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_pooled_B",
+    "n": 1900,
+    "observed": 0.33157894736842103,
+    "predicted": 0.14595177762611564
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_pooled_B",
+    "n": 1210,
+    "observed": 0.4,
+    "predicted": 0.24663956613949445
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_pooled_B",
+    "n": 1230,
+    "observed": 0.46422764227642277,
+    "predicted": 0.34622310865238903
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_pooled_B",
+    "n": 900,
+    "observed": 0.5166666666666667,
+    "predicted": 0.44894674201978985
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_pooled_B",
+    "n": 850,
+    "observed": 0.5894117647058823,
+    "predicted": 0.5495134803284976
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_pooled_B",
+    "n": 920,
+    "observed": 0.5228260869565218,
+    "predicted": 0.6471125510205177
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_pooled_B",
+    "n": 1210,
+    "observed": 0.540495867768595,
+    "predicted": 0.7475788475727342
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_pooled_B",
+    "n": 1650,
+    "observed": 0.62,
+    "predicted": 0.8515962756348073
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_pooled_B",
+    "n": 14038,
+    "observed": 0.8635133209858954,
+    "predicted": 0.9854078540104529
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_pooled_B_all_nodes",
+    "n": 14249,
+    "observed": 0.10379675766720471,
+    "predicted": 0.018487541184747498
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_pooled_B_all_nodes",
+    "n": 1650,
+    "observed": 0.2806060606060606,
+    "predicted": 0.1456021249125323
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_pooled_B_all_nodes",
+    "n": 1140,
+    "observed": 0.3824561403508772,
+    "predicted": 0.24821456531774352
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_pooled_B_all_nodes",
+    "n": 960,
+    "observed": 0.44166666666666665,
+    "predicted": 0.347320722205377
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_pooled_B_all_nodes",
+    "n": 870,
+    "observed": 0.5275862068965518,
+    "predicted": 0.44867067277888256
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_pooled_B_all_nodes",
+    "n": 920,
+    "observed": 0.6010869565217392,
+    "predicted": 0.5497091074289693
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_pooled_B_all_nodes",
+    "n": 670,
+    "observed": 0.5940298507462687,
+    "predicted": 0.6451777078705423
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_pooled_B_all_nodes",
+    "n": 910,
+    "observed": 0.5923076923076923,
+    "predicted": 0.7526721915243026
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_pooled_B_all_nodes",
+    "n": 1930,
+    "observed": 0.7455958549222798,
+    "predicted": 0.8575181186822256
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      2
+    ],
+    "model": "archived_pooled_B_all_nodes",
+    "n": 12336,
+    "observed": 0.8823767833981842,
+    "predicted": 0.9817503370306724
+  },
+  {
+    "bin": 0,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_pooled_B_all_nodes",
+    "n": 14968,
+    "observed": 0.11424371993586317,
+    "predicted": 0.014988919888964893
+  },
+  {
+    "bin": 1,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_pooled_B_all_nodes",
+    "n": 1870,
+    "observed": 0.306951871657754,
+    "predicted": 0.14393965373564374
+  },
+  {
+    "bin": 2,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_pooled_B_all_nodes",
+    "n": 1310,
+    "observed": 0.43435114503816796,
+    "predicted": 0.2502909916856611
+  },
+  {
+    "bin": 3,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_pooled_B_all_nodes",
+    "n": 1150,
+    "observed": 0.4330434782608696,
+    "predicted": 0.345263467734698
+  },
+  {
+    "bin": 4,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_pooled_B_all_nodes",
+    "n": 1030,
+    "observed": 0.5058252427184466,
+    "predicted": 0.4489851607819304
+  },
+  {
+    "bin": 5,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_pooled_B_all_nodes",
+    "n": 930,
+    "observed": 0.47419354838709676,
+    "predicted": 0.5532890199024647
+  },
+  {
+    "bin": 6,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_pooled_B_all_nodes",
+    "n": 1120,
+    "observed": 0.5633928571428571,
+    "predicted": 0.649245502895642
+  },
+  {
+    "bin": 7,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_pooled_B_all_nodes",
+    "n": 1079,
+    "observed": 0.5282669138090825,
+    "predicted": 0.7585091447812523
+  },
+  {
+    "bin": 8,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_pooled_B_all_nodes",
+    "n": 1749,
+    "observed": 0.642652944539737,
+    "predicted": 0.8540304697527797
+  },
+  {
+    "bin": 9,
+    "endpoint_counts": [
+      1,
+      3
+    ],
+    "model": "archived_pooled_B_all_nodes",
+    "n": 13670,
+    "observed": 0.8820775420629114,
+    "predicted": 0.9852620323060923
+  }
+]

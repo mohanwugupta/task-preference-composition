@@ -1,0 +1,302 @@
+[
+  {
+    "accuracy": 0.7802229208345242,
+    "brier": 0.16467658803586138,
+    "configuration": {
+      "alpha": 0.01,
+      "mode": "shared",
+      "tau": 1.0
+    },
+    "lambda_": 1.0,
+    "logloss": 0.6121873515110899,
+    "n": 3499,
+    "oriented_rows": 350,
+    "outer": 0,
+    "pipeline": "original"
+  },
+  {
+    "accuracy": 0.8165190054301229,
+    "brier": 0.13578784985916512,
+    "configuration": {
+      "alpha": 1,
+      "mode": "none",
+      "tau": 1.0
+    },
+    "lambda_": 1.0,
+    "logloss": 0.42636048249338565,
+    "n": 3499,
+    "oriented_rows": 350,
+    "outer": 0,
+    "pipeline": "selected"
+  },
+  {
+    "accuracy": 0.7762217776507574,
+    "brier": 0.15055223091328013,
+    "configuration": {
+      "alpha": 0.01,
+      "mode": "shared",
+      "tau": 1.0
+    },
+    "lambda_": 0.39161946092017613,
+    "logloss": 0.46015149841513886,
+    "n": 3499,
+    "oriented_rows": 350,
+    "outer": 0,
+    "pipeline": "original_lambda"
+  },
+  {
+    "accuracy": 0.8165190054301229,
+    "brier": 0.13472504730876342,
+    "configuration": {
+      "alpha": 1,
+      "mode": "none",
+      "tau": 1.0
+    },
+    "lambda_": 1.1378933826994948,
+    "logloss": 0.42421190903290634,
+    "n": 3499,
+    "oriented_rows": 350,
+    "outer": 0,
+    "pipeline": "selected_lambda"
+  },
+  {
+    "accuracy": 0.8193181818181818,
+    "brier": 0.14094388327219992,
+    "configuration": {
+      "alpha": 0.01,
+      "mode": "shared",
+      "tau": 1.0
+    },
+    "lambda_": 1.0,
+    "logloss": 0.493642690013716,
+    "n": 3520,
+    "oriented_rows": 352,
+    "outer": 1,
+    "pipeline": "original"
+  },
+  {
+    "accuracy": 0.8176136363636364,
+    "brier": 0.12985572676732493,
+    "configuration": {
+      "alpha": 1,
+      "mode": "none",
+      "tau": 1.0
+    },
+    "lambda_": 1.0,
+    "logloss": 0.40946658196000435,
+    "n": 3520,
+    "oriented_rows": 352,
+    "outer": 1,
+    "pipeline": "selected"
+  },
+  {
+    "accuracy": 0.8085227272727272,
+    "brier": 0.1377870054255395,
+    "configuration": {
+      "alpha": 0.01,
+      "mode": "shared",
+      "tau": 1.0
+    },
+    "lambda_": 0.36014094315890255,
+    "logloss": 0.43260599035065894,
+    "n": 3520,
+    "oriented_rows": 352,
+    "outer": 1,
+    "pipeline": "original_lambda"
+  },
+  {
+    "accuracy": 0.8176136363636364,
+    "brier": 0.12878942405454077,
+    "configuration": {
+      "alpha": 1,
+      "mode": "none",
+      "tau": 1.0
+    },
+    "lambda_": 1.1345368947079992,
+    "logloss": 0.40676636515795095,
+    "n": 3520,
+    "oriented_rows": 352,
+    "outer": 1,
+    "pipeline": "selected_lambda"
+  },
+  {
+    "accuracy": 0.7571794142735285,
+    "brier": 0.1792384431957229,
+    "configuration": {
+      "alpha": 0.01,
+      "mode": "shared",
+      "tau": 1.0
+    },
+    "lambda_": 1.0,
+    "logloss": 0.6157360015357264,
+    "n": 3517,
+    "oriented_rows": 352,
+    "outer": 2,
+    "pipeline": "original"
+  },
+  {
+    "accuracy": 0.7753767415410862,
+    "brier": 0.1467801013778557,
+    "configuration": {
+      "alpha": 1,
+      "mode": "none",
+      "tau": 1.0
+    },
+    "lambda_": 1.0,
+    "logloss": 0.4463487606022928,
+    "n": 3517,
+    "oriented_rows": 352,
+    "outer": 2,
+    "pipeline": "selected"
+  },
+  {
+    "accuracy": 0.761728746090418,
+    "brier": 0.16441903471956998,
+    "configuration": {
+      "alpha": 0.01,
+      "mode": "shared",
+      "tau": 1.0
+    },
+    "lambda_": 0.3702482249634644,
+    "logloss": 0.49252561195916517,
+    "n": 3517,
+    "oriented_rows": 352,
+    "outer": 2,
+    "pipeline": "original_lambda"
+  },
+  {
+    "accuracy": 0.7753767415410862,
+    "brier": 0.14647124140005555,
+    "configuration": {
+      "alpha": 1,
+      "mode": "none",
+      "tau": 1.0
+    },
+    "lambda_": 1.2250756700649095,
+    "logloss": 0.4452807356829618,
+    "n": 3517,
+    "oriented_rows": 352,
+    "outer": 2,
+    "pipeline": "selected_lambda"
+  },
+  {
+    "accuracy": 0.7859388396684767,
+    "brier": 0.16220562711159706,
+    "configuration": {
+      "alpha": 0.01,
+      "mode": "shared",
+      "tau": 1.0
+    },
+    "lambda_": 1.0,
+    "logloss": 0.5925962304111937,
+    "n": 3499,
+    "oriented_rows": 350,
+    "outer": 3,
+    "pipeline": "original"
+  },
+  {
+    "accuracy": 0.8030865961703344,
+    "brier": 0.13495409956377216,
+    "configuration": {
+      "alpha": 1,
+      "mode": "none",
+      "tau": 1.0
+    },
+    "lambda_": 1.0,
+    "logloss": 0.42485865746036505,
+    "n": 3499,
+    "oriented_rows": 350,
+    "outer": 3,
+    "pipeline": "selected"
+  },
+  {
+    "accuracy": 0.7893683909688483,
+    "brier": 0.14871900067814187,
+    "configuration": {
+      "alpha": 0.01,
+      "mode": "shared",
+      "tau": 1.0
+    },
+    "lambda_": 0.3813263077529958,
+    "logloss": 0.4549329374534875,
+    "n": 3499,
+    "oriented_rows": 350,
+    "outer": 3,
+    "pipeline": "original_lambda"
+  },
+  {
+    "accuracy": 0.8030865961703344,
+    "brier": 0.13375422489230174,
+    "configuration": {
+      "alpha": 1,
+      "mode": "none",
+      "tau": 1.0
+    },
+    "lambda_": 1.1560479485488167,
+    "logloss": 0.42268669647139046,
+    "n": 3499,
+    "oriented_rows": 350,
+    "outer": 3,
+    "pipeline": "selected_lambda"
+  },
+  {
+    "accuracy": 0.8305084745762712,
+    "brier": 0.12937756636830616,
+    "configuration": {
+      "alpha": 0.01,
+      "mode": "shared",
+      "tau": 1.0
+    },
+    "lambda_": 1.0,
+    "logloss": 0.45095001497942905,
+    "n": 3540,
+    "oriented_rows": 354,
+    "outer": 4,
+    "pipeline": "original"
+  },
+  {
+    "accuracy": 0.8406779661016949,
+    "brier": 0.11946505181658494,
+    "configuration": {
+      "alpha": 1,
+      "mode": "none",
+      "tau": 1.0
+    },
+    "lambda_": 1.0,
+    "logloss": 0.38372235082101924,
+    "n": 3540,
+    "oriented_rows": 354,
+    "outer": 4,
+    "pipeline": "selected"
+  },
+  {
+    "accuracy": 0.8265536723163842,
+    "brier": 0.131176313186046,
+    "configuration": {
+      "alpha": 0.01,
+      "mode": "shared",
+      "tau": 1.0
+    },
+    "lambda_": 0.3268847902536678,
+    "logloss": 0.41444348860005026,
+    "n": 3540,
+    "oriented_rows": 354,
+    "outer": 4,
+    "pipeline": "original_lambda"
+  },
+  {
+    "accuracy": 0.8406779661016949,
+    "brier": 0.11878278974186418,
+    "configuration": {
+      "alpha": 1,
+      "mode": "none",
+      "tau": 1.0
+    },
+    "lambda_": 1.0418590230405194,
+    "logloss": 0.38168694796690794,
+    "n": 3540,
+    "oriented_rows": 354,
+    "outer": 4,
+    "pipeline": "selected_lambda"
+  }
+]

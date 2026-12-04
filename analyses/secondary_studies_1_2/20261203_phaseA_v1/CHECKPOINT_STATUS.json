@@ -1,0 +1,20 @@
+{
+  "checkpoint": 2,
+  "status": "researcher_review_with_explicit_methodological_blocks",
+  "PhaseA_unaffected_comparisons": "completed",
+  "additional_marginal_GLS": "not_fit_pending_method_review",
+  "source_bank": "proposal_only;73A+4164task anchors;200paired source draws",
+  "Study2_secondary": "not_started",
+  "paid_calls": 0,
+  "root_README": "unchanged",
+  "original_scientific_artifacts": "unchanged",
+  "all_acceptance_gates_pass": false,
+  "verification": {
+    "saved_fit_reference_replay": "PASS",
+    "recorded_procedure_replay": "PASS",
+    "alternate_numerical_path_gate": "FAIL_preserved",
+    "unit_tests": ".................                                                        [100%]\n17 passed in 0.72s",
+    "optimizer_record_count": 43926
+  },
+  "no_merge_push_or_publication": true
+}

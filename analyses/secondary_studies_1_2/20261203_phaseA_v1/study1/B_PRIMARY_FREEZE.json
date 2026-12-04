@@ -1,0 +1,41 @@
+{
+  "frozen_at": "2026-12-04T02:13:50.263443+00:00",
+  "configuration": {
+    "alpha": 1,
+    "mode": "none",
+    "tau": 1.0
+  },
+  "choice_lambda": 1.0,
+  "pipeline": "selected",
+  "pipeline_summaries": [
+    {
+      "pipeline": "original",
+      "mean_loss": 0.5527776155005791,
+      "SE": 0.033870560299566664
+    },
+    {
+      "pipeline": "selected",
+      "mean_loss": 0.41808955061974745,
+      "SE": 0.010412139488859915
+    },
+    {
+      "pipeline": "original_lambda",
+      "mean_loss": 0.45086748529406573,
+      "SE": 0.013225523243241248
+    },
+    {
+      "pipeline": "selected_lambda",
+      "mean_loss": 0.41606486311324903,
+      "SE": 0.010564266050528456
+    }
+  ],
+  "eligible_within_one_SE": [
+    "selected",
+    "selected_lambda"
+  ],
+  "preference": "Selected measurement without extra calibrated lambda when within one SE;retain all four pipelines",
+  "B_selection_sha256": "d31ec670ea6c299a999fea1381aa11357be3331fc6107cfc9c5c7cad1043029d",
+  "D_outcomes_used_in_selection": false,
+  "archived_D_outcomes_already_examined": true,
+  "retrospective": true
+}

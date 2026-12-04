@@ -1,0 +1,9 @@
+{
+  "authorization": "please continue",
+  "interpreted_scope": "Phase A under approved checkpoint1 plan;stop at checkpoint2 before Study2",
+  "source_plan_commit": "134e33facbf0aaf82aa190909e048b93b65a6610",
+  "source_plan_sha256": "3649325c8d775679022093797329cf1eb203be36525bb103baa00c6e49eac9ba",
+  "plan_seal_sha256": "c27df6cd37b5a766d503c367cdd4de8e36535b9342caa95099e9b77b375f27ef",
+  "recorded_at": "2026-12-04T02:05:36.739670+00:00",
+  "paid_calls": false
+}

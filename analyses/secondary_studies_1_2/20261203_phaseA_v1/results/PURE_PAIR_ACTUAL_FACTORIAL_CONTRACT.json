@@ -1,0 +1,14 @@
+[
+  {
+    "fold": "global_reserved_pair_benchmark",
+    "maximum_absolute_extra_triple": 5.134781488891349e-15,
+    "triple_conditions": 1944,
+    "zero_contract_pass": true
+  },
+  {
+    "fold": "double_to_triple",
+    "maximum_absolute_extra_triple": 5.953570969552402e-15,
+    "triple_conditions": 1944,
+    "zero_contract_pass": true
+  }
+]

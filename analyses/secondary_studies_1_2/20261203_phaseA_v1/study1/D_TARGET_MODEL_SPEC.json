@@ -1,0 +1,46 @@
+{
+  "comparability": "Report within target-estimator panel;do not ascribe cross-panel gains solely to functional form",
+  "folds": 97,
+  "h": [
+    0.025,
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.8,
+    1.6
+  ],
+  "inner_folds": "Same3 unordered-feature groups as direct-count bank",
+  "k": [
+    1,
+    5,
+    20,
+    "all"
+  ],
+  "model_families": [
+    "kernel_raw",
+    "kernel_numeric",
+    "numeric_target",
+    "semantic_target"
+  ],
+  "no_global_utility_targets": true,
+  "ridge_grid": [
+    0.1,
+    1,
+    10,
+    100
+  ],
+  "source": "Same permitted D training comparisons and independently measured B anchors;fit9 task targets inside each inner training fold",
+  "source_code_sha256": "e9d57e3e381a9ca3522d0a6906f3de3562c667954c67e7affc41d2559837fea0",
+  "target_penalty_grid": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1,
+    10,
+    100,
+    1000,
+    10000
+  ]
+}

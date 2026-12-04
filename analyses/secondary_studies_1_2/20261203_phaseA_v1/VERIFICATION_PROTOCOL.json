@@ -1,0 +1,11 @@
+{
+  "stored_calculation_atol": 1e-9,
+  "stored_calculation_rtol": 1e-7,
+  "optimizer_refit_probability_atol": 1e-5,
+  "optimizer_refit_objective_rtol": 1e-7,
+  "declared_before_smoke_refits": true,
+  "refit_rationale": "Cold starts and the preserved equivalent preconditioners can stop at different floating-point iterates under the frozen ftol. Verify objective and observable probabilities,not exact coordinates. Stored-array independent replays retain the original tighter tolerance.",
+  "smoke_refits": ["B_selected_from_zero", "global_D_numeric", "global_D_linear_semantic"],
+  "network": false,
+  "review_gate": "Checkpoint2:Study2 still unauthorized"
+}

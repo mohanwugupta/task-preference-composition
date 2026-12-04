@@ -1,0 +1,10 @@
+{"fits_complete": 11, "total": 1067, "seconds": 23.473867874999996}
+{"fits_complete": 22, "total": 1067, "seconds": 52.88726899999892}
+{"fits_complete": 33, "total": 1067, "seconds": 80.28280191699741}
+{"fits_complete": 44, "total": 1067, "seconds": 114.50507958402159}
+{"fits_complete": 55, "total": 1067, "seconds": 142.17857720900793}
+{"fits_complete": 66, "total": 1067, "seconds": 183.8347923749825}
+{"fits_complete": 77, "total": 1067, "seconds": 214.07264420902357}
+{"fits_complete": 88, "total": 1067, "seconds": 248.01898654201068}
+/Users/mg9965/.pyenv/versions/3.11.8/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

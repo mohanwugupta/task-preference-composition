@@ -1,0 +1,5 @@
+stage,oriented_rows,logical_pairs,valid,attempts,invalid_or_unknown
+A_train,4746,2373,47439,47460,21
+A_heldout,510,255,5100,5100,0
+B_train,1758,879,17575,17580,5
+D_heldout,7452,3726,74511,74520,9

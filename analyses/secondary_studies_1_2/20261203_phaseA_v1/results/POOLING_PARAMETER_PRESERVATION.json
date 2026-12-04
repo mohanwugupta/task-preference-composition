@@ -1,0 +1,6 @@
+{
+  "all_selected_full_parameters": "study1/POOLING_FULL_PARAMETERS.json",
+  "candidate_banks": 20,
+  "candidates_per_bank": 26,
+  "source": "Retained or deterministically reconstructible from full parameter+counts+fixed grid;no hidden hyperparameter search"
+}

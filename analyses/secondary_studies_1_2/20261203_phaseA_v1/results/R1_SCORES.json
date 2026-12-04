@@ -1,0 +1,156 @@
+[
+  {
+    "Spearman_archived_D_descriptive": 0.8959625429059677,
+    "Spearman_revised_D_descriptive": 0.8810200277952293,
+    "accuracy": 0.7869710512541772,
+    "brier": 0.16861842592287052,
+    "logloss": 0.6935339723663813,
+    "model": "archived_addition",
+    "n": 74511,
+    "oriented_rows": 7452,
+    "regime": "R1"
+  },
+  {
+    "Spearman_archived_D_descriptive": 0.8959625429059677,
+    "Spearman_revised_D_descriptive": 0.8810200277952293,
+    "accuracy": 0.7858705426044477,
+    "brier": 0.14869229160374947,
+    "logloss": 0.46687961919207344,
+    "model": "archived_addition_lambda",
+    "n": 74511,
+    "oriented_rows": 7452,
+    "regime": "R1"
+  },
+  {
+    "Spearman_archived_D_descriptive": 0.8755283021762766,
+    "Spearman_revised_D_descriptive": 0.8791082570932308,
+    "accuracy": 0.8140006173585108,
+    "brier": 0.14409176156755638,
+    "logloss": 0.528471147926524,
+    "model": "archived_transfer",
+    "n": 74511,
+    "oriented_rows": 7452,
+    "regime": "R1"
+  },
+  {
+    "Spearman_archived_D_descriptive": 0.9093657817916203,
+    "Spearman_revised_D_descriptive": 0.9089194328630024,
+    "accuracy": 0.8010092469568252,
+    "brier": 0.14310914807705588,
+    "logloss": 0.45460171387630527,
+    "model": "revised_addition",
+    "n": 74511,
+    "oriented_rows": 7452,
+    "regime": "R1"
+  },
+  {
+    "Spearman_archived_D_descriptive": 0.9093657817916203,
+    "Spearman_revised_D_descriptive": 0.9089194328630024,
+    "accuracy": 0.8010092469568252,
+    "brier": 0.14656318759361117,
+    "logloss": 0.48159488963747926,
+    "model": "revised_addition_lambda",
+    "n": 74511,
+    "oriented_rows": 7452,
+    "regime": "R1"
+  },
+  {
+    "Spearman_archived_D_descriptive": 0.9226440691261768,
+    "Spearman_revised_D_descriptive": 0.9294157192751612,
+    "accuracy": 0.8086322824817812,
+    "brier": 0.1355281813098913,
+    "logloss": 0.4287648895968298,
+    "model": "pooled",
+    "n": 74511,
+    "oriented_rows": 7452,
+    "regime": "R1"
+  },
+  {
+    "Spearman_archived_D_descriptive": 0.8736460469018998,
+    "Spearman_revised_D_descriptive": 0.8781097048383874,
+    "accuracy": 0.7995866382144918,
+    "brier": 0.13729273583055446,
+    "logloss": 0.42178488856166513,
+    "model": "transfer",
+    "n": 74511,
+    "oriented_rows": 7452,
+    "regime": "R1"
+  },
+  {
+    "Spearman_archived_D_descriptive": 0.9235160345946902,
+    "Spearman_revised_D_descriptive": 0.9297964544190084,
+    "accuracy": 0.8086859658305485,
+    "brier": 0.13387223784563557,
+    "logloss": 0.42033372316041845,
+    "model": "partial",
+    "n": 74511,
+    "oriented_rows": 7452,
+    "regime": "R1"
+  },
+  {
+    "Spearman_archived_D_descriptive": 0.930787614826001,
+    "Spearman_revised_D_descriptive": 0.9370225113623868,
+    "accuracy": 0.8142958757767309,
+    "brier": 0.13057849823491655,
+    "logloss": 0.4066045409332691,
+    "model": "A_pool",
+    "n": 74511,
+    "oriented_rows": 7452,
+    "regime": "R1"
+  },
+  {
+    "Spearman_archived_D_descriptive": 0.9322392028665518,
+    "Spearman_revised_D_descriptive": 0.9382356693932372,
+    "accuracy": 0.8144569258230329,
+    "brier": 0.13047919959951554,
+    "logloss": 0.4064506862536905,
+    "model": "A_context",
+    "n": 74511,
+    "oriented_rows": 7452,
+    "regime": "R1"
+  },
+  {
+    "Spearman_archived_D_descriptive": 0.908683076300957,
+    "Spearman_revised_D_descriptive": 0.9074795675266768,
+    "accuracy": 0.7919904443639194,
+    "brier": 0.14740086556015863,
+    "logloss": 0.452139086486342,
+    "model": "revised_weakened",
+    "n": 74511,
+    "oriented_rows": 7452,
+    "regime": "R1"
+  },
+  {
+    "Spearman_archived_D_descriptive": 0.903968803312081,
+    "Spearman_revised_D_descriptive": 0.9019047706123406,
+    "accuracy": 0.7510837326032398,
+    "brier": 0.16728378769433025,
+    "logloss": 0.5002642096972342,
+    "model": "revised_mean",
+    "n": 74511,
+    "oriented_rows": 7452,
+    "regime": "R1"
+  },
+  {
+    "Spearman_archived_D_descriptive": 0.9296983556157187,
+    "Spearman_revised_D_descriptive": 0.9301831190014401,
+    "accuracy": 0.8061896901128692,
+    "brier": 0.15190312697429498,
+    "logloss": 0.5941746517685846,
+    "model": "archived_pooled_B",
+    "n": 74511,
+    "oriented_rows": 7452,
+    "regime": "R1"
+  },
+  {
+    "Spearman_archived_D_descriptive": 0.9296983556157187,
+    "Spearman_revised_D_descriptive": 0.9301831190014401,
+    "accuracy": 0.814671659218102,
+    "brier": 0.14407813285058327,
+    "logloss": 0.5488775958975931,
+    "model": "archived_pooled_B_all_nodes",
+    "n": 74511,
+    "oriented_rows": 7452,
+    "regime": "R1"
+  }
+]

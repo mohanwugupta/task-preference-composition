@@ -1,0 +1,363 @@
+{
+  "coefficients": [
+    {
+      "SE": 0.024837703735318177,
+      "alpha": 0.01,
+      "base": "B01",
+      "interval": [
+        -0.17096516270496834,
+        -0.07360136406252107
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "shared",
+      "position": -0.1222832633837447,
+      "tau": 1.0
+    },
+    {
+      "SE": 0.024837703735318177,
+      "alpha": 0.01,
+      "base": "B02",
+      "interval": [
+        -0.17096516270496834,
+        -0.07360136406252107
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "shared",
+      "position": -0.1222832633837447,
+      "tau": 1.0
+    },
+    {
+      "SE": 0.024837703735318177,
+      "alpha": 0.01,
+      "base": "B03",
+      "interval": [
+        -0.17096516270496834,
+        -0.07360136406252107
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "shared",
+      "position": -0.1222832633837447,
+      "tau": 1.0
+    },
+    {
+      "SE": 0.024837703735318177,
+      "alpha": 0.01,
+      "base": "B04",
+      "interval": [
+        -0.17096516270496834,
+        -0.07360136406252107
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "shared",
+      "position": -0.1222832633837447,
+      "tau": 1.0
+    },
+    {
+      "SE": 0.024837703735318177,
+      "alpha": 0.01,
+      "base": "B05",
+      "interval": [
+        -0.17096516270496834,
+        -0.07360136406252107
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "shared",
+      "position": -0.1222832633837447,
+      "tau": 1.0
+    },
+    {
+      "SE": 0.024837703735318177,
+      "alpha": 0.01,
+      "base": "B06",
+      "interval": [
+        -0.17096516270496834,
+        -0.07360136406252107
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "shared",
+      "position": -0.1222832633837447,
+      "tau": 1.0
+    },
+    {
+      "SE": 0.0,
+      "alpha": 1,
+      "base": "B01",
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "none",
+      "position": 0.0,
+      "tau": 1.0
+    },
+    {
+      "SE": 0.0,
+      "alpha": 1,
+      "base": "B02",
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "none",
+      "position": 0.0,
+      "tau": 1.0
+    },
+    {
+      "SE": 0.0,
+      "alpha": 1,
+      "base": "B03",
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "none",
+      "position": 0.0,
+      "tau": 1.0
+    },
+    {
+      "SE": 0.0,
+      "alpha": 1,
+      "base": "B04",
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "none",
+      "position": 0.0,
+      "tau": 1.0
+    },
+    {
+      "SE": 0.0,
+      "alpha": 1,
+      "base": "B05",
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "none",
+      "position": 0.0,
+      "tau": 1.0
+    },
+    {
+      "SE": 0.0,
+      "alpha": 1,
+      "base": "B06",
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "none",
+      "position": 0.0,
+      "tau": 1.0
+    },
+    {
+      "SE": 0.05277156831022539,
+      "alpha": 1,
+      "base": "B01",
+      "interval": [
+        -0.17885516226697604,
+        0.028009385509107504
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "base_specific",
+      "position": -0.07542288837893427,
+      "tau": 1.0
+    },
+    {
+      "SE": 0.05315556229547289,
+      "alpha": 1,
+      "base": "B02",
+      "interval": [
+        -0.2999019514259988,
+        -0.09153214722774505
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "base_specific",
+      "position": -0.19571704932687192,
+      "tau": 1.0
+    },
+    {
+      "SE": 0.05509227850348822,
+      "alpha": 1,
+      "base": "B03",
+      "interval": [
+        -0.11827681061522716,
+        0.09768492111844665
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "base_specific",
+      "position": -0.010295944748390249,
+      "tau": 1.0
+    },
+    {
+      "SE": 0.051891467836985936,
+      "alpha": 1,
+      "base": "B04",
+      "interval": [
+        -0.2107579488459697,
+        -0.007343394924984828
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "base_specific",
+      "position": -0.10905067188547726,
+      "tau": 1.0
+    },
+    {
+      "SE": 0.05276072036723012,
+      "alpha": 1,
+      "base": "B05",
+      "interval": [
+        0.07230303035535227,
+        0.2791250541948943
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "base_specific",
+      "position": 0.1757140422751233,
+      "tau": 1.0
+    },
+    {
+      "SE": 0.04943851285471183,
+      "alpha": 1,
+      "base": "B06",
+      "interval": [
+        -0.381279223057685,
+        -0.18748025266721466
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "base_specific",
+      "position": -0.28437973786244986,
+      "tau": 1.0
+    },
+    {
+      "SE": 0.03266847495429316,
+      "alpha": 1,
+      "base": "B01",
+      "interval": [
+        -0.14828766365916007,
+        -0.02022724183833087
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "partial_pool",
+      "position": -0.08425745274874546,
+      "tau": 1000
+    },
+    {
+      "SE": 0.032695857610690014,
+      "alpha": 1,
+      "base": "B02",
+      "interval": [
+        -0.17987617792586422,
+        -0.051708416091959364
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "partial_pool",
+      "position": -0.11579229700891179,
+      "tau": 1000
+    },
+    {
+      "SE": 0.03315059175366193,
+      "alpha": 1,
+      "base": "B03",
+      "interval": [
+        -0.1333313661394438,
+        -0.0033810464650890215
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "partial_pool",
+      "position": -0.06835620630226641,
+      "tau": 1000
+    },
+    {
+      "SE": 0.03246820399238547,
+      "alpha": 1,
+      "base": "B04",
+      "interval": [
+        -0.15690278616354908,
+        -0.029627426513398017
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "partial_pool",
+      "position": -0.09326510633847354,
+      "tau": 1000
+    },
+    {
+      "SE": 0.032602413526785695,
+      "alpha": 1,
+      "base": "B05",
+      "interval": [
+        -0.08150877127800034,
+        0.046292689746999585
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "partial_pool",
+      "position": -0.017608040765500377,
+      "tau": 1000
+    },
+    {
+      "SE": 0.03177211092963361,
+      "alpha": 1,
+      "base": "B06",
+      "interval": [
+        -0.2072874371064196,
+        -0.08274076226225582
+      ],
+      "interval_scope": "Conditional penalized-curvature/Wald diagnostic;not selection or population interval",
+      "mode": "partial_pool",
+      "position": -0.1450140996843377,
+      "tau": 1000
+    }
+  ],
+  "selection": "Primary remains B-only one-SE no-position;alternatives are diagnostics,not selected on D",
+  "utility_changes": [
+    {
+      "alpha": 0.01,
+      "max_absolute_utility_difference": 6.886821031207965,
+      "mode": "shared",
+      "pair_difference_change_RMS": 2.65704224668192,
+      "tau": 1.0,
+      "utility_difference_range": [
+        -6.721447760830197,
+        6.886821031207965
+      ]
+    },
+    {
+      "alpha": 1,
+      "max_absolute_utility_difference": 9.409609562027743e-06,
+      "mode": "none",
+      "pair_difference_change_RMS": 2.4005454466152145e-06,
+      "tau": 1.0,
+      "utility_difference_range": [
+        -9.409609562027743e-06,
+        8.796661149279572e-06
+      ]
+    },
+    {
+      "alpha": 1,
+      "max_absolute_utility_difference": 0.03683678091414366,
+      "mode": "base_specific",
+      "pair_difference_change_RMS": 0.012949929959691051,
+      "tau": 1.0,
+      "utility_difference_range": [
+        -0.03683678091414366,
+        0.032400889321971604
+      ]
+    },
+    {
+      "alpha": 1,
+      "max_absolute_utility_difference": 0.009567095627731614,
+      "mode": "partial_pool",
+      "pair_difference_change_RMS": 0.003816822779427525,
+      "tau": 1000,
+      "utility_difference_range": [
+        -0.009567095627731614,
+        0.008542667631904255
+      ]
+    }
+  ]
+}
