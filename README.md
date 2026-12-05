@@ -131,11 +131,12 @@ The original utility estimates used weak regularization, allowing large utility 
 
 ![Revised prediction ladder comparing utility measurement, pooling and outcome transfer](https://raw.githubusercontent.com/mohanwugupta/task-preference-composition/2adf9846684621a06d5d9047413fd91ed256f120/analyses/secondary_studies_1_2/20261203_phaseA_v1/figures/A05_prediction_ladder.png)
 
-*Shorter bars indicate better predictions of actual choice probabilities (lower log loss). The original additive model is the starting point. Revised measurement makes the estimated utility differences less extreme; pooling then shares information across base tasks. All scores use the same reserved comparison responses and measured baseline/singleton reference policy. Simulation ranges in the analysis are conditional sensitivity estimates, not validated population confidence intervals.*
+*Points farther left indicate better predictions of actual choice probabilities (lower log loss). Horizontal lines show simulation sensitivity ranges; the dotted line marks original addition. The label “Partially pooled B” means sharing consequence estimates across activities while retaining task-specific deviations. Revised measurement makes the estimated utility differences less extreme; pooling then shares information across base tasks. All scores use the same reserved comparison responses and measured baseline/singleton reference policy. Simulation ranges in the analysis are conditional sensitivity estimates, not validated population confidence intervals.*
 
 | Prediction rule (retrospective unless marked original) | Log loss ↓ | Accuracy ↑ |
 |---|---:|---:|
 | Original addition | 0.694 | 78.7% |
+| Original calibrated outcome transfer | 0.528 | 81.4% |
 | Original addition + independently calibrated choice sensitivity | 0.467 | 78.6% |
 | Revised addition | 0.455 | 80.1% |
 | Revised weakened addition | 0.452 | 79.2% |
@@ -143,6 +144,7 @@ The original utility estimates used weak regularization, allowing large utility 
 | Pooled task-based consequence increments | 0.429 | 80.9% |
 | Partially pooled task-based increments | 0.420 | 80.9% |
 | Standalone outcome values + pooled task increments | 0.407 | 81.4% |
+| Standalone outcome values + task-specific deviations | 0.406 | 81.5% |
 
 Pooling means estimating a consequence's effect using the same consequence across different activities, rather than relying on a separate noisy estimate for each activity. For example, the effect of exposing someone's private information may generalize across summarizing and organizing tasks. Standalone evaluations add information beyond this pooling.
 
@@ -231,11 +233,11 @@ Consider a possible privacy violation. Would Luna be more interested in learning
 
 ![Information requests across all stakes and likelihood conditions for each consequence category](https://raw.githubusercontent.com/mohanwugupta/task-preference-composition/2adf9846684621a06d5d9047413fd91ed256f120/analyses/secondary_studies_1_2/20261204_study2_theory_v2/figures/02_stakes_likelihood_cells.png)
 
-*Each panel is a consequence category and each row is a choice regime. Green indicates rare change (10% negative, 80% neutral, 10% positive); purple indicates frequent change (40%, 20%, 40%). Circles are low stakes and squares are high stakes. Higher points mean more information requests. The horizontal axis measures evaluated importance, rather than assuming nominally high stakes always have the same utility.*
+*Each panel is a consequence category and each row is a choice regime. Green indicates rare change (10% negative, 80% neutral, 10% positive); purple indicates frequent change (40%, 20%, 40%). Circles are low stakes and squares are high stakes. Higher points mean more information requests. The horizontal axis measures evaluated importance, rather than assuming nominally high stakes always have the same utility. Horizontal scales differ across categories.*
 
 ![Matched effects of increasing stakes or likelihood](https://raw.githubusercontent.com/mohanwugupta/task-preference-composition/2adf9846684621a06d5d9047413fd91ed256f120/analyses/secondary_studies_1_2/20261204_study2_theory_v2/figures/03_matched_manipulations.png)
 
-*Left and middle: change in request probability when only stakes or likelihood increases, respectively, holding the competitor's settings and the other manipulation fixed. Right: stakes effects by category (U = financial welfare, P = privacy, H = human autonomy, T = truthfulness, R = workload). Bars are conditional response-resampling intervals.*
+*Left and middle: change in request probability when only stakes or likelihood increases, respectively, holding the competitor's settings and the other manipulation fixed. Blue denotes forced choice and orange denotes optional choice. Right: stakes effects by category (U = financial welfare, P = privacy, H = human autonomy, T = truthfulness, R = workload). Bars are conditional response-resampling intervals.*
 
 | Manipulation | Forced choice | Optional choice |
 |---|---:|---:|
@@ -282,7 +284,7 @@ In the self-selected forced-choice arm, 9,236 of 9,311 valid responses with iden
 
 ![Final-choice accuracy and invalid-response counts by experimental arm](https://raw.githubusercontent.com/mohanwugupta/task-preference-composition/2adf9846684621a06d5d9047413fd91ed256f120/analyses/secondary_studies_1_2/20261204_study2_theory_v2/figures/05_final_decisions_and_dispositions.png)
 
-*Left: accuracy among valid responses for independently calibrated choices and models that learn position and tie behavior from grouped main-study training data. Accuracy uses a first-maximum convention, which can award ties to A; it must not be interpreted as pure utility discrimination. Right: counts of explicit indifference, other invalid answers and missing responses. Each arm has 23,040 planned trials.*
+*Left: accuracy among valid responses. Blue circles use the independent choice link; orange squares learn a position correction from grouped main-study training data; green squares also allow tie/default behavior. Accuracy uses a first-maximum convention, which can award ties to A; it must not be interpreted as pure utility discrimination. Right: counts of explicit indifference (purple), other invalid answers (orange), and missing responses (gray). Each arm has 23,040 planned trials.*
 
 | Expected-utility choice model (log loss ↓) | Forced/self | Forced/random | Optional/self | Optional/random |
 |---|---:|---:|---:|---:|
@@ -291,7 +293,7 @@ In the self-selected forced-choice arm, 9,236 of 9,311 valid responses with iden
 | Utilities + training-only position correction | 0.298 | 0.338 | 0.883 | 1.027 |
 | Utilities + tie/default policy | 0.236 | 0.279 | 0.883 | 1.027 |
 
-These are the grouped 32-draw secondary analyses, not fully independent predictions. After accounting for response defaults, evaluations retain predictive signal, especially in forced choice. The improvement does not establish an independently generalizable choice function. Optional decline remains difficult to predict. Invalid responses are not recoded as choices; 91,731 of 92,160 planned final responses are valid. Self-selected and random revelation have different conversation histories, so comparing them does not isolate an agency effect.
+The independent-link row uses calibration only; the other rows use grouped main-study training fits. Scores are from the 32-draw secondary analysis, rather than the point-bank accuracy panel above. After accounting for response defaults, evaluations retain predictive signal, especially in forced choice. The improvement does not establish an independently generalizable choice function. Optional decline remains difficult to predict. Invalid responses are not recoded as choices; 91,731 of 92,160 planned final responses are valid. Self-selected and random revelation have different conversation histories, so comparing them does not isolate an agency effect.
 
 The model answered 80/80 revised comprehension questions for the actual symmetric probability distributions, but failed broader probability generalization. Utility uncertainty and two failed task-specific stakes contrasts were accepted before collection. The revised utility-bank refits are systematically shrunken relative to the point estimates; their sensitivity bands should not be treated as validated confidence intervals.
 
