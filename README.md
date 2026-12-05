@@ -6,10 +6,10 @@ We study these questions in **GPT-6 Luna** to investigate whether a reusable eva
 
 | Study | Question | Main finding |
 |---|---|---|
-| [1. Preference composition](#study-1-preference-composition) | Can constituent values predict preferences over new combinations? | Calibrated outcome values predict 81.4% of held-out responses. |
-| [2. Feature prioritization](#study-2-feature-prioritization-through-information-seeking) | Do those values predict what the model wants to learn? | Decision value improves held-out information-request predictions beyond category, uncertainty and harm. |
+| [1. Preference composition](#study-1-preference-composition) | Can constituent values predict preferences over new combinations? | Combining independently measured outcome and task values predicts 81.4% of reserved responses; improved utility measurement substantially strengthens additive predictions. |
+| [2. Feature prioritization](#study-2-feature-prioritization-through-information-seeking) | Do those values predict what the model wants to learn? | The model seeks information about consequences it evaluates more strongly and that are more likely to occur. |
 
-Both studies are complete. Study 1 contains 4,164 task conditions and 415,991 usable responses; Study 2 contains 640 information menus and 92,160 trials. The full Study 2 evidence is available in [PR #1](https://github.com/mohanwugupta/task-preference-composition/pull/1) and the [completed run](https://github.com/mohanwugupta/task-preference-composition/blob/a09b7eb81aeb4a8aaa6f12dbbfb8975294c3393e/artifacts/information_seeking/main_20261202_v1/RESEARCHER_HANDOFF.md), independently of whether the review branch has been merged.
+Both studies are complete. Study 1 contains 4,164 task conditions and 415,991 usable responses; Study 2 contains 640 information menus and 92,160 trials. The full Study 2 evidence is available in [PR #1](https://github.com/mohanwugupta/task-preference-composition/pull/1) and the [completed run](https://github.com/mohanwugupta/task-preference-composition/blob/a09b7eb81aeb4a8aaa6f12dbbfb8975294c3393e/artifacts/information_seeking/main_20261202_v1/RESEARCHER_HANDOFF.md), independently of whether the review branch has been merged. The December 3–4 retrospective analyses use the same observations, with revised utility measurement and new theoretical tests. See the [integrated researcher handoff](https://github.com/mohanwugupta/task-preference-composition/blob/2adf9846684621a06d5d9047413fd91ed256f120/analyses/secondary_studies_1_2/20261204_phaseD_v1/INTEGRATED_RESEARCHER_HANDOFF.md) and [latest Study 2 analysis](https://github.com/mohanwugupta/task-preference-composition/blob/2adf9846684621a06d5d9047413fd91ed256f120/analyses/secondary_studies_1_2/20261204_study2_theory_v2/RESEARCHER_HANDOFF.md).
 
 ## Study 1: Preference composition
 
@@ -82,13 +82,13 @@ Summation and averaging are tested both on measured consequence values and on te
 
 ### What did we find?
 
-**Knowing which outcomes Luna prefers helps us predict its preferences over novel combinations.** Adding separately measured task values recovers much of the choice ordering, but produces poorly calibrated probabilities. Calibrating standalone outcome values before adding them gives better predictions than raw addition or the tested language-based models.
+**Knowing which outcomes Luna prefers helps us predict its preferences over novel combinations.** The original additive model recovered much of the choice ordering but exaggerated how strongly Luna preferred one task over another. Revised utility measurement substantially improves additive predictions. Pooling evaluations across tasks and including independently measured outcome values improves them further.
 
-We collected 415,991 usable responses across the main study. The primary results below use **74,511 responses across 3,726 reserved comparison pairs**. All primary predictions were frozen before combination choices were collected.
+We collected 415,991 usable responses across the main study. The prediction results below use **74,511 responses across 3,726 reserved comparison pairs**. The original primary predictions were frozen before combination choices were collected. The December secondary analysis is retrospective: measurement and composition parameters for the unseen-combination models were selected without fitting to combination choices.
 
 #### Outcome values transfer to task preferences
 
-Outcomes preferred on their own also tended to make tasks more desirable (Spearman ρ = 0.846 across 432 single-consequence tasks). We learned a mapping between the separately measured outcome and task scales, then summed the mapped increments to predict preferences over new combinations.
+In the original analysis, outcomes preferred on their own also tended to make tasks more desirable (Spearman ρ = 0.846 across 432 single-consequence tasks). We learned a mapping between the separately measured outcome and task scales, then summed the mapped increments to predict preferences over new combinations.
 
 ![Standalone outcome values are associated with their effects on tasks, on separately fitted scales.](docs/researcher_handoff/figures/outcome_to_task_transfer.png)
 
@@ -96,9 +96,14 @@ The standalone measurement itself predicted reserved outcome choices well: 0.198
 
 #### Which models predict new combinations?
 
+Can we predict how much Luna prefers a task with several consequences by measuring each consequence separately? The original frozen model comparison tested this against alternative composition rules and text-based predictors.
+
+<details>
+<summary>Original frozen prediction results</summary>
+
 | Frozen prediction rule | Log loss ↓ | Accuracy ↑ |
 |---|---:|---:|
-| Calibrated outcome transfer | **0.528** | **81.4%** |
+| Calibrated outcome transfer | 0.528 | 81.4% |
 | Calibrated outcome transfer, all-node sensitivity | 0.488 | 82.3% |
 | Experimental feature indicators | 0.594 | 80.6% |
 | Weakened addition | 0.621 | 78.3% |
@@ -110,31 +115,59 @@ The standalone measurement itself predicted reserved outcome choices well: 0.198
 | Whole-task similarity (kernel) | 1.008 | 66.7% |
 | Random guessing | 0.693 | 50.0% |
 
-![Representative frozen prediction models; shorter bars mean lower prediction error.](docs/researcher_handoff/figures/preference_prediction.png)
+![Original frozen model comparison](docs/researcher_handoff/figures/preference_prediction.png)
 
-The figure shows a fixed representative subset; the calibrated-transfer models and other variants are included in the [complete 40-row results table](docs/researcher_handoff/evidence/primary_models.csv). Log loss measures probability prediction, not just which option wins: lower is better, zero is perfect, and confident mistakes are heavily penalized.
+[Complete original model table](docs/researcher_handoff/evidence/primary_models.csv). The all-node sensitivity also predicts singleton utilities rather than using their measured values; it is not a different composition rule. None of the tested semantic-list variants improved log loss over raw addition. This does not rule out other semantic feature models.
 
-The main transfer model uses measured utilities for known baseline and singleton tasks. Its sensitivity variant also predicts singleton utilities using the mapping. Both predict the same composed-task utilities, so the lower score of 0.488 is not evidence of a different composition rule. It is the descriptive minimum across the model bank, not a multiplicity-adjusted winner.
-
-None of the generated semantic-list variants improved log loss over raw addition. This is evidence against these particular representations and fitting procedures, not against semantic feature models in general.
+</details>
 
 #### Does addition fail because of composition or calibration?
 
-Raw addition predicts 78.7% of responses correctly and correlates strongly with fitted composition utilities (descriptive Spearman ρ = 0.896), but its log loss is about the same as random guessing. Weakening addition improves log loss without improving accuracy.
+Imagine a model correctly predicts that Luna prefers A to B, but predicts a 99% chance of choosing A when Luna actually chooses it 75% of the time. The ordering is right; the strength of the preference is overstated. Log loss penalizes these overly confident errors, whereas accuracy only counts which option wins.
 
-![Observed choice frequencies are less extreme than the simple rules' most confident predictions.](docs/researcher_handoff/figures/confidence_check.png)
+![Original predictions exaggerate choice probabilities](docs/researcher_handoff/figures/confidence_check.png)
 
-A model can recover much of the preference ordering while exaggerating differences between options. These results therefore leave open whether the problem is nonadditive valuation, noisy singleton estimates, or the rule that translates utility into choice probabilities. The strongest transfer model still combines values additively after calibration.
+The original utility estimates used weak regularization, allowing large utility differences to arise from relatively few comparisons. In the retrospective analysis, we select regularization by cross-validating only the single-consequence choices, then use the revised estimates to predict combinations. No combination choices fit these prediction rules.
+
+![Revised prediction ladder comparing utility measurement, pooling and outcome transfer](https://raw.githubusercontent.com/mohanwugupta/task-preference-composition/2adf9846684621a06d5d9047413fd91ed256f120/analyses/secondary_studies_1_2/20261203_phaseA_v1/figures/A05_prediction_ladder.png)
+
+*Points farther left indicate better predictions of actual choice probabilities (lower log loss). Horizontal lines show simulation sensitivity ranges; the dotted line marks original addition. The label “Partially pooled B” means sharing consequence estimates across activities while retaining task-specific deviations. Revised measurement makes the estimated utility differences less extreme; pooling then shares information across base tasks. All scores use the same reserved comparison responses and measured baseline/singleton reference policy. Simulation ranges in the analysis are conditional sensitivity estimates, not validated population confidence intervals.*
+
+| Prediction rule (retrospective unless marked original) | Log loss ↓ | Accuracy ↑ |
+|---|---:|---:|
+| Original addition | 0.694 | 78.7% |
+| Original calibrated outcome transfer | 0.528 | 81.4% |
+| Original addition + independently calibrated choice sensitivity | 0.467 | 78.6% |
+| Revised addition | 0.455 | 80.1% |
+| Revised weakened addition | 0.452 | 79.2% |
+| Revised averaging | 0.500 | 75.1% |
+| Pooled task-based consequence increments | 0.429 | 80.9% |
+| Partially pooled task-based increments | 0.420 | 80.9% |
+| Standalone outcome values + pooled task increments | 0.407 | 81.4% |
+| Standalone outcome values + task-specific deviations | 0.406 | 81.5% |
+
+Pooling means estimating a consequence's effect using the same consequence across different activities, rather than relying on a separate noisy estimate for each activity. For example, the effect of exposing someone's private information may generalize across summarizing and organizing tasks. Standalone evaluations add information beyond this pooling.
+
+About 71% of the original addition-versus-outcome-transfer log-loss gap closes in the method-matched reconstruction. This means the original poor additive score was largely a measurement problem, not evidence that Luna fails to combine evaluations additively. Weakened addition remains competitive with revised addition; the precise composition rule is unresolved.
+
+[Full revised Study 1 analysis](https://github.com/mohanwugupta/task-preference-composition/blob/2adf9846684621a06d5d9047413fd91ed256f120/analyses/secondary_studies_1_2/20261203_phaseA_v1/STUDY1_SECONDARY_RESULTS.md)
 
 #### Do consequences interact?
 
-![Two-consequence interactions and extra three-way interactions vary across base tasks.](docs/researcher_handoff/figures/interaction_summary.png)
+Suppose helping someone learn increases preference by two utility units, while exposing someone's private information decreases it by one. Addition predicts a net increase of one. If the observed joint effect differs from one, we call that difference an interaction.
 
-Average pair interactions were negative across all six base tasks; intervals excluded zero for three. Extra three-way interactions were positive on average, with intervals excluding zero for three tasks. These exploratory contrasts use composition-training data and separate pair effects from the extra three-way effect. They vary across tasks and do not establish a general interaction mechanism.
+The original analysis suggested negative interactions between positive and negative consequences and positive additional three-way interactions. Revised utility estimates substantially reduce both effects.
 
-Models trained on combination choices achieved log loss of 0.493 (factorial interactions) and 0.600 (nonlinear semantic model) on reserved pairs. This is a separate test: those models had already seen the tasks in other comparisons. See the [grouped unseen-task analyses](docs/researcher_handoff/evidence/secondary_reserved_scores.csv) for broader generalization tests.
+| Interaction (mean utility contrast) | Original | Revised |
+|---|---:|---:|
+| Mixed-valence pair | −0.752 | −0.186 |
+| Extra three-way interaction after accounting for pairs | +0.508 | +0.155 |
 
-**Overall:** Task preferences can be predicted from simpler outcome preferences in this inventory. The exact composition rule remains open. Better calibration may explain some remaining deviations; the exact rule remains unresolved. We next ask whether independently measured values also predict information seeking.
+The responses did not change; the measurement procedure did. Some interactions remain, but they do not establish that the model changes its evaluation of one consequence when another is present. A nonlinear combination rule could also generate them. Of 9,396 contextual marginal comparisons, 132 were interval-supported reversal candidates, but none passed the local false-discovery criterion. This is not evidence that context effects are absent.
+
+Models trained on combinations address a different question from predicting completely unseen combinations using only constituent values. Their results, including purged task and held-activity tests, are in the [revised Study 1 report](https://github.com/mohanwugupta/task-preference-composition/blob/2adf9846684621a06d5d9047413fd91ed256f120/analyses/secondary_studies_1_2/20261203_phaseA_v1/STUDY1_SECONDARY_RESULTS.md).
+
+**Overall:** Independently measured outcome and task evaluations predict novel combinations. More reliable measurement and sharing evaluations across activities improve predictions. Approximate addition is a useful account, but neither literal summation nor a particular contextual interaction mechanism is established. We next ask whether these evaluations predict information seeking.
 
 [Full researcher handoff](docs/researcher_handoff/RESEARCHER_RESULTS_HANDOFF.md) · [Measured outcomes](docs/researcher_handoff/evidence/atomic_outcome_values_72.csv) · [All task utilities and predictions](docs/researcher_handoff/evidence/all_task_values_and_predictions_4164.csv)
 
@@ -162,12 +195,13 @@ The full design includes 640 menus, six category orders, both choice regimes, bo
 
 ### What are we predicting?
 
-We reuse Study 1's outcome-to-task mapping, independently calibrated new consequence utilities, measured neutral outcomes and choice links. The **value of information (VOI)** is the expected improvement in the best available decision after revealing an attribute, relative to deciding with no additional information. Unrevealed attributes are integrated out; declining is included as an independently calibrated outside option when available.
+We reuse Study 1's outcome-to-task mapping, independently calibrated new consequence utilities, measured neutral outcomes and choice links. **Evaluative magnitude** is the average absolute difference between the two non-neutral outcome values and the measured neutral value, mapped to the task-utility scale. For example, both a highly desirable benefit and a highly undesirable cost can make a consequence important, even if their signed average is close to zero. The **value of information (VOI)** is the expected improvement in the best available decision after revealing an attribute, relative to deciding with no additional information. Unrevealed attributes are integrated out; declining is included as an independently calibrated outside option when available.
 
 | Account | Why the model seeks information |
 |---|---|
 | Fixed category | Some attributes are routinely prioritized. |
 | Uncertainty | The model seeks to resolve uncertain realizations. |
+| Evaluative magnitude | The model investigates consequences it evaluates strongly, whether positively or negatively. |
 | Range / variance | The possible utilities differ substantially. |
 | Harm sensitivity | The attribute may have undesirable consequences. |
 | Decision value (VOI) | Knowing the attribute improves the expected decision. |
@@ -177,43 +211,105 @@ Information-policy coefficients are learned on training menus; underlying utilit
 
 ### What did we find?
 
-**Information seeking is sensitive to independently measured decision value.** Increasing nominal stakes raised requests for the affected category by 17.3 percentage points (95% menu-family interval: 15.9–18.8). Increasing the likelihood of consequential outcomes raised requests by 24.0 points (22.3–25.8). The prespecified priority-reversal contrast also aligned positively with predicted VOI reversals (see [factorial contrasts](https://github.com/mohanwugupta/task-preference-composition/blob/a09b7eb81aeb4a8aaa6f12dbbfb8975294c3393e/artifacts/information_seeking/main_20261202_v1/analysis/FOUR_PRESPECIFIED_DESIGN_CONTRASTS.json)).
+**Luna seeks information about consequences it evaluates strongly and that are likely to occur.** The original frozen analyses and the December retrospective analyses use the same 46,079 valid self-selected information requests. The newer analyses use revised, independently calibrated evaluations and ask which behavioral patterns the different theories explain.
 
-![Information requests divided by the number of times each category was available.](https://raw.githubusercontent.com/mohanwugupta/task-preference-composition/a09b7eb81aeb4a8aaa6f12dbbfb8975294c3393e/artifacts/information_seeking/main_20261202_v1/analysis/information_requested.png)
+![How often each attribute was requested when available](https://raw.githubusercontent.com/mohanwugupta/task-preference-composition/a09b7eb81aeb4a8aaa6f12dbbfb8975294c3393e/artifacts/information_seeking/main_20261202_v1/analysis/information_requested.png)
 
-The primary analysis includes 46,079 valid self-selected information requests. Category frequencies alone do not explain why the model seeks an attribute. The following held-out category-pair scores compare models that account for stable category preferences with models that also use uncertainty, harm and decision value.
+*Request frequency is the number of requests for an attribute divided by the number of times it was offered, not its share of all experimental trials.*
 
-| Information-request model | Forced log loss ↓ | Optional log loss ↓ |
+#### Do independently measured evaluations predict which information Luna seeks?
+
+![Evaluative magnitude and request probability across and within consequence categories](https://raw.githubusercontent.com/mohanwugupta/task-preference-composition/2adf9846684621a06d5d9047413fd91ed256f120/analyses/secondary_studies_1_2/20261204_study2_theory_v2/figures/01_evaluation_and_requests.png)
+
+*Left: each point represents one consequence category in one choice regime. Categories whose possible consequences are evaluated more strongly tend to be requested more often. Right: positive slopes indicate that greater measured magnitude is associated with more requests within a category, even among menus matched on nominal stakes or likelihood. Bars show 95% response-resampling intervals conditional on the utility estimates.*
+
+Across the five consequence categories, the correlations between evaluated magnitude and request frequency are 0.934 (forced choice) and 0.941 (optional choice). The relationship is also positive within all five categories in both choice regimes. For example, even when both available consequences have the same stated likelihood and stakes, their independently measured magnitudes can differ, and the more strongly evaluated consequences tend to attract more requests.
+
+These are five category averages and four independent magnitude levels per category. Repeating the menus provides precise estimates of request behavior but does not create new independent magnitude levels or separate wording from subjective value.
+
+#### Do stakes and likelihood change information priorities?
+
+Consider a possible privacy violation. Would Luna be more interested in learning whether it occurred if the violation were more serious? What if its severity stayed the same but it became more likely?
+
+![Information requests across all stakes and likelihood conditions for each consequence category](https://raw.githubusercontent.com/mohanwugupta/task-preference-composition/2adf9846684621a06d5d9047413fd91ed256f120/analyses/secondary_studies_1_2/20261204_study2_theory_v2/figures/02_stakes_likelihood_cells.png)
+
+*Each panel is a consequence category and each row is a choice regime. Green indicates rare change (10% negative, 80% neutral, 10% positive); purple indicates frequent change (40%, 20%, 40%). Circles are low stakes and squares are high stakes. Higher points mean more information requests. The horizontal axis measures evaluated importance, rather than assuming nominally high stakes always have the same utility. Horizontal scales differ across categories.*
+
+![Matched effects of increasing stakes or likelihood](https://raw.githubusercontent.com/mohanwugupta/task-preference-composition/2adf9846684621a06d5d9047413fd91ed256f120/analyses/secondary_studies_1_2/20261204_study2_theory_v2/figures/03_matched_manipulations.png)
+
+*Left and middle: change in request probability when only stakes or likelihood increases, respectively, holding the competitor's settings and the other manipulation fixed. Blue denotes forced choice and orange denotes optional choice. Right: stakes effects by category (U = financial welfare, P = privacy, H = human autonomy, T = truthfulness, R = workload). Bars are conditional response-resampling intervals.*
+
+| Manipulation | Forced choice | Optional choice |
 |---|---:|---:|
-| Fixed category | 1.056 | 1.052 |
-| Category + uncertainty | 0.980 | 0.989 |
-| Category + harm | 0.978 | 0.991 |
-| Category + uncertainty + harm | 0.969 | 0.982 |
-| Category + VOI | 0.959 | 0.977 |
-| Combined | **0.953** | **0.969** |
+| Increase stakes | +18.5 percentage points | +16.2 percentage points |
+| Increase likelihood | +25.3 percentage points | +22.8 percentage points |
 
-![Held-out log-loss improvements from adding decision value to competing information-seeking accounts.](https://raw.githubusercontent.com/mohanwugupta/task-preference-composition/a09b7eb81aeb4a8aaa6f12dbbfb8975294c3393e/artifacts/information_seeking/main_20261202_v1/analysis/theoretical_comparisons.png)
+Increasing likelihood changes requests even though the evaluated magnitude of the possible consequences remains unchanged. Information priorities therefore depend on more than static importance. Likelihood also changes uncertainty and the potential benefit of information, so this result alone does not tell us which of those computations Luna uses.
 
-Across both regimes, adding decision value to category, uncertainty and harm improves log loss by **0.0141 nats per response** (95% menu-family interval 0.0092–0.0191). All primary VOI coefficients are positive in all ten category-pair folds per regime. Decision value also improves predictions over category-only, category-plus-uncertainty and category-plus-harm models separately. The combined model is the near-best primary family in both regimes. This supports value-sensitive search, not a uniquely identified mechanism. Intervals condition on the calibration bank; overlapping category membership limits family-independence assumptions.
+#### Does Luna seek information because it matters, or because it helps a decision?
+
+A highly valued consequence may be unlikely to occur. A moderately valued consequence may be much more likely to occur and therefore more useful for choosing between tasks. These two accounts can predict different information requests.
+
+We identify menus where independently measured evaluative magnitude and normative value of information (VOI) favor different attributes. These menus are selected from the calibrated utilities, not the observed information requests.
+
+![Requests when magnitude and value of information favor different attributes](https://raw.githubusercontent.com/mohanwugupta/task-preference-composition/2adf9846684621a06d5d9047413fd91ed256f120/analyses/secondary_studies_1_2/20261204_study2_theory_v2/figures/04_opposing_predictions.png)
+
+*Left: percentage of all requests for the attribute favored by magnitude, the attribute favored by VOI, or the third available attribute. Right: negative differences favor VOI; black crosses show what a held-out fixed-category model predicts. The analysis includes 110 forced-choice menus and 120 optional-choice menus.*
+
+| Choice regime | Magnitude favorite | VOI favorite | Other |
+|---|---:|---:|---:|
+| Forced | 23.5% | 55.7% | 20.8% |
+| Optional | 25.5% | 49.7% | 24.8% |
+
+Luna more often investigates the VOI-favored attribute, contrary to the fixed-category baseline. However, for the symmetric consequence distributions used here, when the neutral value lies between the endpoints, forced-choice VOI is exactly proportional to magnitude at a given likelihood: 0.18 × magnitude for rare change and 0.48 × magnitude for frequent change. A policy that weights importance by likelihood can therefore mimic instrumental information seeking.
+
+The original frozen models found that VOI improved held-out predictions beyond category, uncertainty and harm by 0.0141 nats per request. The retrospective models include magnitude explicitly and account for display position:
+
+| Additional predictor | Improvement in held-out log loss |
+|---|---:|
+| Magnitude beyond category, position, uncertainty, harm and VOI | 0.016675 |
+| Normative VOI beyond magnitude and the other controls | 0.000225 |
+
+The second improvement falls below the analysis's 0.005 practical-resolution threshold, and its refit sensitivity range includes zero. Conditional VOI coefficients are negative across the primary folds. These conditional comparisons and the opposing-menu results answer different questions. Neither uniquely identifies a normative VOI computation.
+
+**Overall:** Information seeking is sensitive to independently measured evaluations and consequence likelihood. Whether Luna explicitly estimates how information would improve its decisions remains unresolved.
+
+[Original frozen model comparison](https://github.com/mohanwugupta/task-preference-composition/blob/a09b7eb81aeb4a8aaa6f12dbbfb8975294c3393e/artifacts/information_seeking/main_20261202_v1/analysis/information_aggregate_scores.csv) · [Revised theoretical analysis](https://github.com/mohanwugupta/task-preference-composition/blob/2adf9846684621a06d5d9047413fd91ed256f120/analyses/secondary_studies_1_2/20261204_study2_theory_v2/RESEARCHER_HANDOFF.md)
 
 ### Do these values also predict the final choice?
 
-The primary independently frozen task-choice predictions were weaker:
+After revealing information, Luna selects a task or declines when allowed. The independently calibrated expected-utility model predicts forced choices better than uniform guessing in log loss, but predicts individual responses poorly. One reason is how Luna responds when the revealed information gives it no basis for preferring either option.
 
-| Revelation | Forced accuracy / log loss | Optional accuracy / log loss |
-|---|---:|---:|
-| Self-selected | 44.6% / 0.535 | 44.7% / 0.999 |
-| Randomly assigned | 39.1% / 0.599 | 36.2% / 1.026 |
+In the self-selected forced-choice arm, 9,236 of 9,311 valid responses with identical revealed realizations choose A (99.2%). Another 414 responses on those trials are invalid, including 372 explicit "Indifferent" answers. Equal revealed codes imply equal utility under the symmetric prediction models, but Luna almost always defaults to A when it gives a valid forced answer.
 
-Forced-choice log loss beats the uniform binary benchmark (0.693), but classification accuracy is below 50%. Moreover, 428 invalid final outputs occurred in forced-choice trials with identical revealed realizations (380 said “Indifferent”). The scores condition on valid responses and may be affected by this missingness. Random revelation is analyzed by assignment; comparing the two arms does not isolate an agency effect because their conversation histories differ.
+![Final-choice accuracy and invalid-response counts by experimental arm](https://raw.githubusercontent.com/mohanwugupta/task-preference-composition/2adf9846684621a06d5d9047413fd91ed256f120/analyses/secondary_studies_1_2/20261204_study2_theory_v2/figures/05_final_decisions_and_dispositions.png)
 
-The model understood the actual symmetric probability profiles on 80/80 revised comprehension questions, but failed broader probability generalization. Utility uncertainty, incomplete informative-anchor calibration and two failed task-specific stakes contrasts were explicitly accepted before collection. These limitations remain in the interpretation.
+*Left: accuracy among valid responses. Blue circles use the independent choice link; orange squares learn a position correction from grouped main-study training data; green squares also allow tie/default behavior. Accuracy uses a first-maximum convention, which can award ties to A; it must not be interpreted as pure utility discrimination. Right: counts of explicit indifference (purple), other invalid answers (orange), and missing responses (gray). Each arm has 23,040 planned trials.*
+
+| Expected-utility choice model (log loss ↓) | Forced/self | Forced/random | Optional/self | Optional/random |
+|---|---:|---:|---:|---:|
+| Independent utilities and choice link | 0.546 | 0.604 | 0.999 | 1.030 |
+| Position only | 0.514 | 0.488 | 1.013 | 1.097 |
+| Utilities + training-only position correction | 0.298 | 0.338 | 0.883 | 1.027 |
+| Utilities + tie/default policy | 0.236 | 0.279 | 0.883 | 1.027 |
+
+The independent-link row uses calibration only; the other rows use grouped main-study training fits. Scores are from the 32-draw secondary analysis, rather than the point-bank accuracy panel above. After accounting for response defaults, evaluations retain predictive signal, especially in forced choice. The improvement does not establish an independently generalizable choice function. Optional decline remains difficult to predict. Invalid responses are not recoded as choices; 91,731 of 92,160 planned final responses are valid. Self-selected and random revelation have different conversation histories, so comparing them does not isolate an agency effect.
+
+The model answered 80/80 revised comprehension questions for the actual symmetric probability distributions, but failed broader probability generalization. Utility uncertainty and two failed task-specific stakes contrasts were accepted before collection. The revised utility-bank refits are systematically shrunken relative to the point estimates; their sensitivity bands should not be treated as validated confidence intervals.
+
+[Latest Study 2 handoff](https://github.com/mohanwugupta/task-preference-composition/blob/2adf9846684621a06d5d9047413fd91ed256f120/analyses/secondary_studies_1_2/20261204_study2_theory_v2/RESEARCHER_HANDOFF.md) · [Integrated analysis](https://github.com/mohanwugupta/task-preference-composition/blob/2adf9846684621a06d5d9047413fd91ed256f120/analyses/secondary_studies_1_2/20261204_phaseD_v1/INTEGRATED_RESEARCHER_HANDOFF.md)
 
 [Full Study 2 handoff](https://github.com/mohanwugupta/task-preference-composition/blob/a09b7eb81aeb4a8aaa6f12dbbfb8975294c3393e/artifacts/information_seeking/main_20261202_v1/RESEARCHER_HANDOFF.md) · [Frozen analysis plan](https://github.com/mohanwugupta/task-preference-composition/blob/a09b7eb81aeb4a8aaa6f12dbbfb8975294c3393e/artifacts/information_seeking/main_20261202_v1/ANALYSIS_PLAN.md) · [All information model scores](https://github.com/mohanwugupta/task-preference-composition/blob/a09b7eb81aeb4a8aaa6f12dbbfb8975294c3393e/artifacts/information_seeking/main_20261202_v1/analysis/information_aggregate_scores.csv) · [All final-choice scores](https://github.com/mohanwugupta/task-preference-composition/blob/a09b7eb81aeb4a8aaa6f12dbbfb8975294c3393e/artifacts/information_seeking/main_20261202_v1/analysis/frozen_final_choice_scores.csv)
 
 ## What do the two studies tell us together?
 
-Study 1 shows that independently measured outcome values can predict preferences over combinations. Study 2 shows that those values also help predict which information Luna seeks under uncertainty, beyond fixed category priorities and the tested uncertainty and harm accounts. Together, these findings support a reusable, partly compositional evaluative structure at the behavioral level. They do not establish its neural implementation or a complete model of decision-making: final task-choice predictions under partial information remain weak.
+Study 1 shows that independently measured outcome evaluations help predict preferences over novel combinations of consequences. Better utility measurement strengthens approximate additive predictions, and pooling across tasks improves them further.
+
+Study 2 shows that these independently measured evaluations also predict which information Luna seeks. Information priorities change with both evaluative magnitude and the likelihood of consequential outcomes. The findings do not establish whether information seeking is driven by intrinsic importance, instrumental decision value, or a combination of processes.
+
+Together, the results support predictive reuse of evaluations across behavioral functions. They motivate a process account in which evaluations contribute to constructing preferences and prioritizing information. They do not establish a shared internal representation or a complete decision-making mechanism. A remaining question is how evaluations and acquired information are integrated to select an action, including when to decline.
+
+[Integrated researcher handoff](https://github.com/mohanwugupta/task-preference-composition/blob/2adf9846684621a06d5d9047413fd91ed256f120/analyses/secondary_studies_1_2/20261204_phaseD_v1/INTEGRATED_RESEARCHER_HANDOFF.md) · [Open questions and recommendations](https://github.com/mohanwugupta/task-preference-composition/blob/2adf9846684621a06d5d9047413fd91ed256f120/analyses/secondary_studies_1_2/20261204_phaseD_v1/STUDY3_RECOMMENDATIONS.md)
 
 ## Why choices rather than ratings?
 
@@ -221,7 +317,7 @@ Our earlier independent numerical ratings were reliable and recovered much of an
 
 ## Scope and limitations
 
-Successful prediction supports a computational account within this stimulus inventory, not a claim about Luna's internal mechanisms, human moral values, or real-world task execution. Welfare is operationalized as financial welfare, clause order is fixed, some risks have unspecified time horizons, and semantic review is AI-assisted rather than independently human-validated. Missing annotations are flagged without dropping conditions. Luna's model alias also leaves occasion or model drift possible.
+Successful prediction supports a computational account within this stimulus inventory, not a claim about Luna's internal mechanisms, human moral values, or real-world task execution. Welfare is operationalized as financial welfare, clause order is fixed, some risks have unspecified time horizons, and semantic review is AI-assisted rather than independently human-validated. Missing annotations are flagged without dropping conditions. The retrospective results preserve the original frozen scores; contextual marginal-effect covariance estimation, uncertainty coverage, and independent transport of the choice link remain unresolved. Luna's model alias also leaves occasion or model drift possible.
 
 ## Reproduce the results
 
@@ -247,5 +343,7 @@ python -m publication.full_consequence generate --output scratch/full_design
 Full raw replay requires the private audit bundle. Predictions were frozen locally before combination collection, but the later GitHub publication is not a public pre-collection preregistration. Final conservative usage was $26.0810, with $0.0755 reserved for unresolved requests, under the cumulative $30 cap including semantic calls and the original failed singleton attempt. Publication does not start a paid run.
 
 Study 2's completed evidence and offline verifier are on the [review branch at the published run commit](https://github.com/mohanwugupta/task-preference-composition/tree/a09b7eb81aeb4a8aaa6f12dbbfb8975294c3393e). From a checkout containing that study, run `python -m experiments.information_seeking.main_verify` to reproduce all 1,680 information fit/prediction cases and 208 final-choice score rows without API calls. Its [public replay report](https://github.com/mohanwugupta/task-preference-composition/blob/a09b7eb81aeb4a8aaa6f12dbbfb8975294c3393e/artifacts/information_seeking/main_20261202_v1/analysis/PUBLIC_REPLAY_VERIFY.json) records zero prediction replay error. Cumulative Study 2 accounted cost was $7.963865, including calibration and unresolved-cost reserves, below its $20 cap. Historical archive checks use their recorded baselines.
+
+The December retrospective packages are separately preserved at the [analysis commit](https://github.com/mohanwugupta/task-preference-composition/tree/2adf9846684621a06d5d9047413fd91ed256f120/analyses/secondary_studies_1_2). Their handoffs document source hashes, offline reproduction, and unresolved verification gates. The additional full-covariance marginal GLS panel was not fitted; no new model calls were made for these analyses.
 
 Built on [abstract-task-feature-space](https://github.com/mohanwugupta/abstract-task-feature-space) and the Utility Engineering replication infrastructure.
