@@ -1,0 +1,50 @@
+F..EE....
+======================================================================
+ERROR: test_sources_and_splits (test_integrity.ArtifactChecks.test_sources_and_splits)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261204_study2_theory_v2/test_integrity.py", line 13, in test_sources_and_splits
+    v=read(HERE/'VERIFICATION.json');self.assertEqual(v['source_prediction_files_checked'],36);self.assertEqual(v['all_grouped_splits_disjoint'],True)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261204_phaseBC_v1/context.py", line 11, in read
+    return json.loads(Path(p).read_text())
+                      ^^^^^^^^^^^^^^^^^^^
+  File "/Users/mg9965/.pyenv/versions/3.11.8/lib/python3.11/pathlib.py", line 1058, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mg9965/.pyenv/versions/3.11.8/lib/python3.11/pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261204_study2_theory_v2/VERIFICATION.json'
+
+======================================================================
+ERROR: test_verification_report (test_integrity.ArtifactChecks.test_verification_report)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261204_study2_theory_v2/test_integrity.py", line 5, in test_verification_report
+    v=read(HERE/'VERIFICATION.json');self.assertEqual(v['status'],'PASS');self.assertEqual(v['planned_trials'],92160);self.assertEqual(v['unique_menus'],640);self.assertLess(v['original_final_probability_max_error'],1e-9);self.assertEqual(v['original_files_changed'],0)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261204_phaseBC_v1/context.py", line 11, in read
+    return json.loads(Path(p).read_text())
+                      ^^^^^^^^^^^^^^^^^^^
+  File "/Users/mg9965/.pyenv/versions/3.11.8/lib/python3.11/pathlib.py", line 1058, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mg9965/.pyenv/versions/3.11.8/lib/python3.11/pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261204_study2_theory_v2/VERIFICATION.json'
+
+======================================================================
+FAIL: test_all_dispositions (test_integrity.ArtifactChecks.test_all_dispositions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/mg9965/Desktop/task-preferences/secondary_studies_1_2_20261203/analyses/secondary_studies_1_2/20261204_study2_theory_v2/test_integrity.py", line 7, in test_all_dispositions
+    a=read(HERE/'results/FINAL_RESPONSE_STRATA.json');a=[t for t in a if t['group']=='all'];self.assertEqual(sum(t['planned'] for t in a),92160);self.assertEqual(sum(t['valid'] for t in a),91731);self.assertEqual(sum(t['indifferent'] for t in a),380);self.assertEqual(sum(t['missing'] for t in a),1)
+                                                                                                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 != 380
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.028s
+
+FAILED (failures=1, errors=2)

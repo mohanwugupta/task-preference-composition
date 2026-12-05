@@ -1,0 +1,54 @@
+[
+  {
+    "regime": "forced",
+    "feature": "magnitude",
+    "point": 1.72395961886181,
+    "draw_mean": 1.4673215083049376,
+    "draw_median": 1.4657086996582218,
+    "draw_percentiles": [
+      1.4199590630702619,
+      1.5253855200054325
+    ],
+    "point_outside_draw_percentiles": true,
+    "interpretation": "Conditional regularized parametric refits are not centered on point;do not label these coverage-validated confidence intervals"
+  },
+  {
+    "regime": "forced",
+    "feature": "voi",
+    "point": 0.5689066742243973,
+    "draw_mean": 0.4841318742762445,
+    "draw_median": 0.4836838708872132,
+    "draw_percentiles": [
+      0.4685864908131865,
+      0.5031120232348354
+    ],
+    "point_outside_draw_percentiles": true,
+    "interpretation": "Conditional regularized parametric refits are not centered on point;do not label these coverage-validated confidence intervals"
+  },
+  {
+    "regime": "optional",
+    "feature": "magnitude",
+    "point": 1.72395961886181,
+    "draw_mean": 1.4673215083049376,
+    "draw_median": 1.4657086996582218,
+    "draw_percentiles": [
+      1.4199590630702619,
+      1.5253855200054325
+    ],
+    "point_outside_draw_percentiles": true,
+    "interpretation": "Conditional regularized parametric refits are not centered on point;do not label these coverage-validated confidence intervals"
+  },
+  {
+    "regime": "optional",
+    "feature": "voi",
+    "point": 0.6463535827639204,
+    "draw_mean": 0.549501930490692,
+    "draw_median": 0.5490436396451597,
+    "draw_percentiles": [
+      0.5251029914810065,
+      0.5779964558374795
+    ],
+    "point_outside_draw_percentiles": true,
+    "interpretation": "Conditional regularized parametric refits are not centered on point;do not label these coverage-validated confidence intervals"
+  }
+]

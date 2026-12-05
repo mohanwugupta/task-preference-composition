@@ -1,0 +1,650 @@
+[
+  {
+    "regime": "forced",
+    "kind": "stakes",
+    "category": "all",
+    "pairs": 640,
+    "unique_menus": 640,
+    "valid_offers_lower": 23039,
+    "valid_offers_upper": 23039,
+    "point": 0.1851016865079365,
+    "response_interval": [
+      0.17772319047067384,
+      0.19261857805747415
+    ],
+    "minimum_bootstrap_pairs": 628,
+    "delta_magnitude": 0.9604198871375687,
+    "delta_magnitude_source_interval": [
+      0.716273380451501,
+      0.8648978354780426
+    ],
+    "delta_voi": 0.3169385627553977,
+    "delta_voi_source_interval": [
+      0.23641468684781355,
+      0.2855443777872557
+    ],
+    "positive_magnitude_pairs": 640,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "forced",
+    "kind": "stakes",
+    "category": "U",
+    "pairs": 128,
+    "unique_menus": 256,
+    "valid_offers_lower": 4608,
+    "valid_offers_upper": 4608,
+    "point": 0.08832465277777779,
+    "response_interval": [
+      0.07126933902324525,
+      0.10451179273200754
+    ],
+    "minimum_bootstrap_pairs": 124,
+    "delta_magnitude": 0.7683353483443323,
+    "delta_magnitude_source_interval": [
+      0.5096764308401867,
+      0.7497989024722646
+    ],
+    "delta_voi": 0.25355066495362966,
+    "delta_voi_source_interval": [
+      0.1681932221772615,
+      0.24743363781584723
+    ],
+    "positive_magnitude_pairs": 128,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "forced",
+    "kind": "stakes",
+    "category": "P",
+    "pairs": 128,
+    "unique_menus": 256,
+    "valid_offers_lower": 4608,
+    "valid_offers_upper": 4608,
+    "point": 0.23654513888888887,
+    "response_interval": [
+      0.21773479718867791,
+      0.25344638050392854
+    ],
+    "minimum_bootstrap_pairs": 124,
+    "delta_magnitude": 1.0188068188814012,
+    "delta_magnitude_source_interval": [
+      0.6678309819577141,
+      1.012782370340568
+    ],
+    "delta_voi": 0.33620625023086237,
+    "delta_voi_source_interval": [
+      0.22038422404604588,
+      0.3342181822123879
+    ],
+    "positive_magnitude_pairs": 128,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "forced",
+    "kind": "stakes",
+    "category": "H",
+    "pairs": 128,
+    "unique_menus": 256,
+    "valid_offers_lower": 4607,
+    "valid_offers_upper": 4608,
+    "point": 0.21971726190476187,
+    "response_interval": [
+      0.2026591647088694,
+      0.23767692687338574
+    ],
+    "minimum_bootstrap_pairs": 124,
+    "delta_magnitude": 0.707181806591125,
+    "delta_magnitude_source_interval": [
+      0.43249364163316634,
+      0.6635908884342697
+    ],
+    "delta_voi": 0.23336999617507131,
+    "delta_voi_source_interval": [
+      0.14272290173894456,
+      0.2189849931833094
+    ],
+    "positive_magnitude_pairs": 128,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "forced",
+    "kind": "stakes",
+    "category": "T",
+    "pairs": 128,
+    "unique_menus": 256,
+    "valid_offers_lower": 4608,
+    "valid_offers_upper": 4607,
+    "point": 0.2552703373015873,
+    "response_interval": [
+      0.23870547143646295,
+      0.27068354835655145
+    ],
+    "minimum_bootstrap_pairs": 124,
+    "delta_magnitude": 1.5501330021455586,
+    "delta_magnitude_source_interval": [
+      1.1634238827692238,
+      1.4081598771321524
+    ],
+    "delta_voi": 0.5115438907080345,
+    "delta_voi_source_interval": [
+      0.3839298813138439,
+      0.46469275945361044
+    ],
+    "positive_magnitude_pairs": 128,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "forced",
+    "kind": "stakes",
+    "category": "R",
+    "pairs": 128,
+    "unique_menus": 256,
+    "valid_offers_lower": 4608,
+    "valid_offers_upper": 4608,
+    "point": 0.12565104166666669,
+    "response_interval": [
+      0.11247981438411124,
+      0.13894206478923285
+    ],
+    "minimum_bootstrap_pairs": 124,
+    "delta_magnitude": 0.757642459725427,
+    "delta_magnitude_source_interval": [
+      0.5546863450442144,
+      0.7802323004011891
+    ],
+    "delta_voi": 0.25002201170939087,
+    "delta_voi_source_interval": [
+      0.18403696446562715,
+      0.257476659132393
+    ],
+    "positive_magnitude_pairs": 128,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "forced",
+    "kind": "likelihood",
+    "category": "all",
+    "pairs": 640,
+    "unique_menus": 640,
+    "valid_offers_lower": 23039,
+    "valid_offers_upper": 23039,
+    "point": 0.25257192460317457,
+    "response_interval": [
+      0.24455298600608327,
+      0.260413683758455
+    ],
+    "minimum_bootstrap_pairs": 628,
+    "delta_magnitude": 0.0,
+    "delta_magnitude_source_interval": [
+      0.0,
+      0.0
+    ],
+    "delta_voi": 0.517187885658543,
+    "delta_voi_source_interval": [
+      0.42593922897857994,
+      0.45737456657712494
+    ],
+    "positive_magnitude_pairs": 0,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "forced",
+    "kind": "likelihood",
+    "category": "U",
+    "pairs": 128,
+    "unique_menus": 256,
+    "valid_offers_lower": 4608,
+    "valid_offers_upper": 4608,
+    "point": 0.2684461805555556,
+    "response_interval": [
+      0.251040241135456,
+      0.28548301326133346
+    ],
+    "minimum_bootstrap_pairs": 124,
+    "delta_magnitude": 0.0,
+    "delta_magnitude_source_interval": [
+      0.0,
+      0.0
+    ],
+    "delta_voi": 0.38820632337814587,
+    "delta_voi_source_interval": [
+      0.31266898516762853,
+      0.3499817813603327
+    ],
+    "positive_magnitude_pairs": 0,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "forced",
+    "kind": "likelihood",
+    "category": "P",
+    "pairs": 128,
+    "unique_menus": 256,
+    "valid_offers_lower": 4608,
+    "valid_offers_upper": 4608,
+    "point": 0.2651909722222222,
+    "response_interval": [
+      0.24751797782201942,
+      0.28328553871247464
+    ],
+    "minimum_bootstrap_pairs": 124,
+    "delta_magnitude": 0.0,
+    "delta_magnitude_source_interval": [
+      0.0,
+      0.0
+    ],
+    "delta_voi": 0.8424024796141146,
+    "delta_voi_source_interval": [
+      0.6885470888147829,
+      0.7498904861290091
+    ],
+    "positive_magnitude_pairs": 0,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "forced",
+    "kind": "likelihood",
+    "category": "H",
+    "pairs": 128,
+    "unique_menus": 256,
+    "valid_offers_lower": 4608,
+    "valid_offers_upper": 4607,
+    "point": 0.262921626984127,
+    "response_interval": [
+      0.24416906769445823,
+      0.2802804180010997
+    ],
+    "minimum_bootstrap_pairs": 124,
+    "delta_magnitude": 0.0,
+    "delta_magnitude_source_interval": [
+      0.0,
+      0.0
+    ],
+    "delta_voi": 0.6308897882254101,
+    "delta_voi_source_interval": [
+      0.5147789048196696,
+      0.5607261410242174
+    ],
+    "positive_magnitude_pairs": 0,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "forced",
+    "kind": "likelihood",
+    "category": "T",
+    "pairs": 128,
+    "unique_menus": 256,
+    "valid_offers_lower": 4607,
+    "valid_offers_upper": 4608,
+    "point": 0.27337549603174605,
+    "response_interval": [
+      0.2568702877632419,
+      0.28984475972249724
+    ],
+    "minimum_bootstrap_pairs": 124,
+    "delta_magnitude": 0.0,
+    "delta_magnitude_source_interval": [
+      0.0,
+      0.0
+    ],
+    "delta_voi": 0.5224626345247854,
+    "delta_voi_source_interval": [
+      0.4246237672064545,
+      0.46773003139431557
+    ],
+    "positive_magnitude_pairs": 0,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "forced",
+    "kind": "likelihood",
+    "category": "R",
+    "pairs": 128,
+    "unique_menus": 256,
+    "valid_offers_lower": 4608,
+    "valid_offers_upper": 4608,
+    "point": 0.1929253472222222,
+    "response_interval": [
+      0.17989961024381004,
+      0.2073589415317598
+    ],
+    "minimum_bootstrap_pairs": 124,
+    "delta_magnitude": 0.0,
+    "delta_magnitude_source_interval": [
+      0.0,
+      0.0
+    ],
+    "delta_voi": 0.20197820255025944,
+    "delta_voi_source_interval": [
+      0.15672416138544132,
+      0.19323992633449052
+    ],
+    "positive_magnitude_pairs": 0,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "optional",
+    "kind": "stakes",
+    "category": "all",
+    "pairs": 640,
+    "unique_menus": 640,
+    "valid_offers_lower": 23040,
+    "valid_offers_upper": 23040,
+    "point": 0.16171875,
+    "response_interval": [
+      0.1545060553100447,
+      0.169128609170506
+    ],
+    "minimum_bootstrap_pairs": 628,
+    "delta_magnitude": 0.9604198871375687,
+    "delta_magnitude_source_interval": [
+      0.716273380451501,
+      0.8648978354780426
+    ],
+    "delta_voi": 0.3869448932061146,
+    "delta_voi_source_interval": [
+      0.2848945183295515,
+      0.3517565538255499
+    ],
+    "positive_magnitude_pairs": 640,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "optional",
+    "kind": "stakes",
+    "category": "U",
+    "pairs": 128,
+    "unique_menus": 256,
+    "valid_offers_lower": 4608,
+    "valid_offers_upper": 4608,
+    "point": 0.09223090277777779,
+    "response_interval": [
+      0.07597435409870046,
+      0.10982134173167485
+    ],
+    "minimum_bootstrap_pairs": 124,
+    "delta_magnitude": 0.7683353483443323,
+    "delta_magnitude_source_interval": [
+      0.5096764308401867,
+      0.7497989024722646
+    ],
+    "delta_voi": 0.31514913087116947,
+    "delta_voi_source_interval": [
+      0.2075819896715151,
+      0.3068979390098359
+    ],
+    "positive_magnitude_pairs": 128,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "optional",
+    "kind": "stakes",
+    "category": "P",
+    "pairs": 128,
+    "unique_menus": 256,
+    "valid_offers_lower": 4608,
+    "valid_offers_upper": 4608,
+    "point": 0.18880208333333334,
+    "response_interval": [
+      0.17121058836635014,
+      0.20752722890174066
+    ],
+    "minimum_bootstrap_pairs": 124,
+    "delta_magnitude": 1.0188068188814012,
+    "delta_magnitude_source_interval": [
+      0.6678309819577141,
+      1.012782370340568
+    ],
+    "delta_voi": 0.44122382347844963,
+    "delta_voi_source_interval": [
+      0.2904184803509408,
+      0.43944918374934844
+    ],
+    "positive_magnitude_pairs": 128,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "optional",
+    "kind": "stakes",
+    "category": "H",
+    "pairs": 128,
+    "unique_menus": 256,
+    "valid_offers_lower": 4608,
+    "valid_offers_upper": 4608,
+    "point": 0.1814236111111111,
+    "response_interval": [
+      0.1631492332175926,
+      0.1991487492903508
+    ],
+    "minimum_bootstrap_pairs": 124,
+    "delta_magnitude": 0.707181806591125,
+    "delta_magnitude_source_interval": [
+      0.43249364163316634,
+      0.6635908884342697
+    ],
+    "delta_voi": 0.3028435118216564,
+    "delta_voi_source_interval": [
+      0.1867445784420037,
+      0.28691676080420336
+    ],
+    "positive_magnitude_pairs": 128,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "optional",
+    "kind": "stakes",
+    "category": "T",
+    "pairs": 128,
+    "unique_menus": 256,
+    "valid_offers_lower": 4608,
+    "valid_offers_upper": 4608,
+    "point": 0.24435763888888895,
+    "response_interval": [
+      0.22780071780071787,
+      0.2607198954293681
+    ],
+    "minimum_bootstrap_pairs": 124,
+    "delta_magnitude": 1.5501330021455586,
+    "delta_magnitude_source_interval": [
+      1.1634238827692238,
+      1.4081598771321524
+    ],
+    "delta_voi": 0.6043629700047701,
+    "delta_voi_source_interval": [
+      0.4486235953753551,
+      0.5559795647816294
+    ],
+    "positive_magnitude_pairs": 128,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "optional",
+    "kind": "stakes",
+    "category": "R",
+    "pairs": 128,
+    "unique_menus": 256,
+    "valid_offers_lower": 4608,
+    "valid_offers_upper": 4608,
+    "point": 0.1017795138888889,
+    "response_interval": [
+      0.08771419787533065,
+      0.11483180924647225
+    ],
+    "minimum_bootstrap_pairs": 124,
+    "delta_magnitude": 0.757642459725427,
+    "delta_magnitude_source_interval": [
+      0.5546863450442144,
+      0.7802323004011891
+    ],
+    "delta_voi": 0.2711450298545277,
+    "delta_voi_source_interval": [
+      0.19267635912470085,
+      0.2815122199033123
+    ],
+    "positive_magnitude_pairs": 128,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "optional",
+    "kind": "likelihood",
+    "category": "all",
+    "pairs": 640,
+    "unique_menus": 640,
+    "valid_offers_lower": 23040,
+    "valid_offers_upper": 23040,
+    "point": 0.22751736111111112,
+    "response_interval": [
+      0.21984291054954475,
+      0.23603954892199902
+    ],
+    "minimum_bootstrap_pairs": 628,
+    "delta_magnitude": 0.0,
+    "delta_magnitude_source_interval": [
+      0.0,
+      0.0
+    ],
+    "delta_voi": 0.6538589007282896,
+    "delta_voi_source_interval": [
+      0.5239103140986603,
+      0.5861643990558977
+    ],
+    "positive_magnitude_pairs": 0,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "optional",
+    "kind": "likelihood",
+    "category": "U",
+    "pairs": 128,
+    "unique_menus": 256,
+    "valid_offers_lower": 4608,
+    "valid_offers_upper": 4608,
+    "point": 0.263671875,
+    "response_interval": [
+      0.2460405012016341,
+      0.2813960642403026
+    ],
+    "minimum_bootstrap_pairs": 124,
+    "delta_magnitude": 0.0,
+    "delta_magnitude_source_interval": [
+      0.0,
+      0.0
+    ],
+    "delta_voi": 0.47178428481674606,
+    "delta_voi_source_interval": [
+      0.3642109478077698,
+      0.4369428359848014
+    ],
+    "positive_magnitude_pairs": 0,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "optional",
+    "kind": "likelihood",
+    "category": "P",
+    "pairs": 128,
+    "unique_menus": 256,
+    "valid_offers_lower": 4608,
+    "valid_offers_upper": 4608,
+    "point": 0.2209201388888889,
+    "response_interval": [
+      0.2020609161527131,
+      0.23978173205516187
+    ],
+    "minimum_bootstrap_pairs": 124,
+    "delta_magnitude": 0.0,
+    "delta_magnitude_source_interval": [
+      0.0,
+      0.0
+    ],
+    "delta_voi": 1.1431510567121208,
+    "delta_voi_source_interval": [
+      0.9166337189692539,
+      1.0285912723220434
+    ],
+    "positive_magnitude_pairs": 0,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "optional",
+    "kind": "likelihood",
+    "category": "H",
+    "pairs": 128,
+    "unique_menus": 256,
+    "valid_offers_lower": 4608,
+    "valid_offers_upper": 4608,
+    "point": 0.2265625,
+    "response_interval": [
+      0.20921851531714816,
+      0.24510342721323308
+    ],
+    "minimum_bootstrap_pairs": 124,
+    "delta_magnitude": 0.0,
+    "delta_magnitude_source_interval": [
+      0.0,
+      0.0
+    ],
+    "delta_voi": 0.7939954947364993,
+    "delta_voi_source_interval": [
+      0.6306459813097436,
+      0.7118068353865014
+    ],
+    "positive_magnitude_pairs": 0,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "optional",
+    "kind": "likelihood",
+    "category": "T",
+    "pairs": 128,
+    "unique_menus": 256,
+    "valid_offers_lower": 4608,
+    "valid_offers_upper": 4608,
+    "point": 0.24869791666666666,
+    "response_interval": [
+      0.23211413772127898,
+      0.2652921758146368
+    ],
+    "minimum_bootstrap_pairs": 124,
+    "delta_magnitude": 0.0,
+    "delta_magnitude_source_interval": [
+      0.0,
+      0.0
+    ],
+    "delta_voi": 0.6393538395320356,
+    "delta_voi_source_interval": [
+      0.5002083785030755,
+      0.5799828484019548
+    ],
+    "positive_magnitude_pairs": 0,
+    "negative_magnitude_pairs": 0
+  },
+  {
+    "regime": "optional",
+    "kind": "likelihood",
+    "category": "R",
+    "pairs": 128,
+    "unique_menus": 256,
+    "valid_offers_lower": 4608,
+    "valid_offers_upper": 4608,
+    "point": 0.177734375,
+    "response_interval": [
+      0.1641036203259285,
+      0.19118403989878371
+    ],
+    "minimum_bootstrap_pairs": 124,
+    "delta_magnitude": 0.0,
+    "delta_magnitude_source_interval": [
+      0.0,
+      0.0
+    ],
+    "delta_voi": 0.2210098278440456,
+    "delta_voi_source_interval": [
+      0.166341608597926,
+      0.21778839372711106
+    ],
+    "positive_magnitude_pairs": 0,
+    "negative_magnitude_pairs": 0
+  }
+]

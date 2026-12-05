@@ -1,0 +1,3026 @@
+[
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 0.9595187143974653
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 0.9595187143974662
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 0.9242292245488822
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 0.9255255770342737
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.8891769891426973
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.8912372837633913
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.8841402618729729
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.8858333722970783
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.89234515803718
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.8946561665133704
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.8731360127182594
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.8736862737929838
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2303,
+    "logloss": 1.105968731493635
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2303,
+    "logloss": 1.1059687314936366
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2303,
+    "logloss": 1.0592700760460299
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2303,
+    "logloss": 1.060163044686266
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2303,
+    "logloss": 0.9726854562022739
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2303,
+    "logloss": 0.9740672036628433
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2303,
+    "logloss": 0.9739118541942332
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2303,
+    "logloss": 0.9747676428051609
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2303,
+    "logloss": 0.9737724915920493
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2303,
+    "logloss": 0.9755814203361943
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2303,
+    "logloss": 0.968351062448256
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2303,
+    "logloss": 0.9700995217616109
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.114827789152984
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.1148277891529839
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0705526119210989
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0716892987873559
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 1.0095187266037582
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 1.0109057382238382
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 1.0024203697784317
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 1.002924551309297
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 1.0115219743628012
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 1.013147844351144
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.989723020911228
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9903308186239749
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 0.9709968376891314
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 0.9709968376891295
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 0.9415040280638927
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 0.9430750042142146
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9274079741113783
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9297445106248988
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9198932276360409
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9217767620825212
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9091872965637933
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9132918958181566
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.8921735091520312
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.893795199435331
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.0949291850442593
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.0949291850442593
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0599728786058027
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0609846888017203
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9894120789898884
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9895191796002033
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9902763873861642
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9901273038601119
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9870435988990004
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9867316079120224
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9693483472496389
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.969545608287806
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.063612598734837
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.0636125987348373
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0034878219982386
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0032606020361452
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9602268807292376
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9598354064654404
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9578406525629897
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9570000182967411
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9551058843903747
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9551539551553572
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9247293261887122
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9235947970859962
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.0278087660825652
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.027808766082567
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 0.9896821428508922
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 0.992234719035573
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9327070010486449
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9359530773553796
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9288925686631588
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9319020949200518
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9351556481481664
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9388824709885593
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9205421556247229
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9227936331100892
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.05705467139066
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.05705467139066
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.020497040170158
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0228401023704423
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9616105978402404
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.964124505836804
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9569563450455753
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9591432910257929
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9500247014821261
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9538109559046445
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9272277919606827
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9288248589768779
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.0592610609146549
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.0592610609146553
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0454085493585576
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0455779280549529
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9862138841871378
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9851527068937614
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9909433709239264
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9903848245672359
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9685975124810476
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9692238694071644
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9534750039998632
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9536059914388244
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.1030900585264172
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.1030900585264174
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0495730659350417
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0502860974148116
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9615989129819176
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9623781945257888
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9642601442724915
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9647101007021581
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9523256626413273
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.954085076357847
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9396923686255548
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9410208041096921
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "category",
+    "n": 11520,
+    "logloss": 1.0641666962644962
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "category",
+    "n": 11520,
+    "logloss": 1.0641666962644962
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "category_magnitude",
+    "n": 11520,
+    "logloss": 1.0274848693779117
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "category_magnitude",
+    "n": 11520,
+    "logloss": 1.0286137229228536
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "category_voi",
+    "n": 11520,
+    "logloss": 0.9632779571081779
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "category_voi",
+    "n": 11520,
+    "logloss": 0.9641774381280792
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "category_magnitude_voi",
+    "n": 11520,
+    "logloss": 0.9629546856400502
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "category_magnitude_voi",
+    "n": 11520,
+    "logloss": 0.9636418555359914
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "without_magnitude",
+    "n": 11520,
+    "logloss": 0.9593983836285419
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "without_magnitude",
+    "n": 11520,
+    "logloss": 0.960498326487908
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "combined",
+    "n": 11520,
+    "logloss": 0.9404524773993749
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "combined",
+    "n": 11520,
+    "logloss": 0.940779311069336
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "category",
+    "n": 11519,
+    "logloss": 1.0425064097904364
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "category",
+    "n": 11519,
+    "logloss": 1.0425064097904364
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "category_magnitude",
+    "n": 11519,
+    "logloss": 1.011763713371462
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "category_magnitude",
+    "n": 11519,
+    "logloss": 1.0120607188079223
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "category_voi",
+    "n": 11519,
+    "logloss": 0.9589432204364814
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "category_voi",
+    "n": 11519,
+    "logloss": 0.958863336590876
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "category_magnitude_voi",
+    "n": 11519,
+    "logloss": 0.9609572676818707
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "category_magnitude_voi",
+    "n": 11519,
+    "logloss": 0.9604016886317513
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "without_magnitude",
+    "n": 11519,
+    "logloss": 0.9683451248358136
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "without_magnitude",
+    "n": 11519,
+    "logloss": 0.9613323588812464
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "combined",
+    "n": 11519,
+    "logloss": 0.9375221340772079
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "combined",
+    "n": 11519,
+    "logloss": 0.9381876825434315
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "category",
+    "n": 11519,
+    "logloss": 1.054570498587427
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "category",
+    "n": 11519,
+    "logloss": 1.054570498587426
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "category_magnitude",
+    "n": 11519,
+    "logloss": 1.011524930553524
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "category_magnitude",
+    "n": 11519,
+    "logloss": 1.0155059369371677
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "category_voi",
+    "n": 11519,
+    "logloss": 0.9505304839665735
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "category_voi",
+    "n": 11519,
+    "logloss": 0.9559203219256032
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "category_magnitude_voi",
+    "n": 11519,
+    "logloss": 0.9478041165831137
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "category_magnitude_voi",
+    "n": 11519,
+    "logloss": 0.9535713135971364
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "without_magnitude",
+    "n": 11519,
+    "logloss": 0.9452489799314223
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "without_magnitude",
+    "n": 11519,
+    "logloss": 0.9531575055158854
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "combined",
+    "n": 11519,
+    "logloss": 0.9273744359944522
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "combined",
+    "n": 11519,
+    "logloss": 0.9304495560122978
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "category",
+    "n": 11520,
+    "logloss": 1.0508882973127742
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "category",
+    "n": 11520,
+    "logloss": 1.0508882973127744
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "category_magnitude",
+    "n": 11520,
+    "logloss": 1.0152471023998564
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "category_magnitude",
+    "n": 11520,
+    "logloss": 1.0198015015532405
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "category_voi",
+    "n": 11520,
+    "logloss": 0.9589900466282232
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "category_voi",
+    "n": 11520,
+    "logloss": 0.9647204264356781
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "category_magnitude_voi",
+    "n": 11520,
+    "logloss": 0.9574061594614892
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "category_magnitude_voi",
+    "n": 11520,
+    "logloss": 0.9640077750691287
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "without_magnitude",
+    "n": 11520,
+    "logloss": 0.9524538773956858
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "without_magnitude",
+    "n": 11520,
+    "logloss": 0.9611410471894667
+  },
+  {
+    "bank": "original",
+    "regime": "forced",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "combined",
+    "n": 11520,
+    "logloss": 0.9352511907543347
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "forced",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "combined",
+    "n": 11520,
+    "logloss": 0.9391592696094351
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 0.9703694663851413
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 0.9703694663851413
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 0.9433380057786187
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 0.9452975662085703
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9348246147680249
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.936692906233022
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9282263113719009
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.930168341002082
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9412418948069186
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9430144454781103
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9182135801511377
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 0,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9194075273628708
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.0943699934059217
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.0943699934059221
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0507470810283885
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0517526670367028
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9856717926459093
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9869427972959046
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9838023377430226
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.984761155214053
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.990921221347501
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9925154659887405
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9779466290774516
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 1,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9793596148371974
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.1146078816435776
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.1146078816435754
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0863132346004258
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0876573710137736
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 1.0409721895019182
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 1.042754486485872
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 1.0359781432212873
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 1.037192776229899
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 1.0329734786089175
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 1.0362210193275798
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 1.0282242221630844
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 2,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 1.0301827088174347
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 0.9545627236568406
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 0.9545627236568398
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 0.944870258195487
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 0.9453216622745634
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9618389451216783
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9621021040228004
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9543766003760373
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9543459729725039
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9374855940152984
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9389628102331155
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9177630633195134
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 3,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9186745692920001
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.0728230663525435
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.0728230663525418
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.031034860540918
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0325210016979576
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9568863699810005
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.959097959728856
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9549389159436237
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9566440523101236
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9570109669885792
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9595396280883344
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9528113744910445
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 4,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9540809923128886
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.0704965724632993
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.0704965724632949
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0179815325894748
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0182610076862513
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9734304560994056
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9746012357188114
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9699177739634782
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9708566714053956
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9645946488397708
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9662233880737874
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.939301321591114
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 5,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9389776806236539
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.039617174845752
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.0396171748457528
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.015364632761192
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0168141492278757
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9655846200936238
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9671437757586898
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9639243616137652
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9654866376550295
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9639234336161715
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9656981718886064
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9505441475494069
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 6,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9519708107493542
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.0598743523064968
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.059874352306498
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0321474596544573
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0325618856995562
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9942268885634292
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9942958963059048
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9892820101892474
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9888334507357283
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.979487958078267
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9800813194366201
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9591520179585176
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 7,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9595896763750713
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.0377812254430718
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.037781225443072
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0203530438515385
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.021055346041811
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9762152686645292
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9770568588982571
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9784699158198191
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9796081129543917
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.959275177064007
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9612365599425827
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9412974748722972
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 8,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.941798309789177
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.102011945995118
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "category",
+    "n": 2304,
+    "logloss": 1.1020119459951188
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0516390423257613
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "n": 2304,
+    "logloss": 1.0514419972332023
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9756239916722406
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "category_voi",
+    "n": 2304,
+    "logloss": 0.9758767385817241
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.975740290201304
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "n": 2304,
+    "logloss": 0.9755094073775401
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9655360163018791
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "n": 2304,
+    "logloss": 0.9658126296349538
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9512925255070341
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 9,
+    "scheme": "pair",
+    "model": "combined",
+    "n": 2304,
+    "logloss": 0.9521286206114306
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "category",
+    "n": 11520,
+    "logloss": 1.0553661554942957
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "category",
+    "n": 11520,
+    "logloss": 1.0553661554942961
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "category_magnitude",
+    "n": 11520,
+    "logloss": 1.0241365854883013
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "category_magnitude",
+    "n": 11520,
+    "logloss": 1.0248087637201941
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "category_voi",
+    "n": 11520,
+    "logloss": 0.9783945115371153
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "category_voi",
+    "n": 11520,
+    "logloss": 0.9792079452258226
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "category_magnitude_voi",
+    "n": 11520,
+    "logloss": 0.9762042175662919
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "category_magnitude_voi",
+    "n": 11520,
+    "logloss": 0.976762241544739
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "without_magnitude",
+    "n": 11520,
+    "logloss": 0.9748443674974794
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "without_magnitude",
+    "n": 11520,
+    "logloss": 0.9753471866082921
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "combined",
+    "n": 11520,
+    "logloss": 0.9576560521886484
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 10,
+    "scheme": "realization_bundle",
+    "model": "combined",
+    "n": 11520,
+    "logloss": 0.9572061290581663
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "category",
+    "n": 11520,
+    "logloss": 1.045575647407657
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "category",
+    "n": 11520,
+    "logloss": 1.0455756474076563
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "category_magnitude",
+    "n": 11520,
+    "logloss": 1.019007028301209
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "category_magnitude",
+    "n": 11520,
+    "logloss": 1.0190867281588987
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "category_voi",
+    "n": 11520,
+    "logloss": 0.9708121325751164
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "category_voi",
+    "n": 11520,
+    "logloss": 0.9714091938567974
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "category_magnitude_voi",
+    "n": 11520,
+    "logloss": 0.9726323936569483
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "category_magnitude_voi",
+    "n": 11520,
+    "logloss": 0.9726999524213439
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "without_magnitude",
+    "n": 11520,
+    "logloss": 0.9757155397050511
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "without_magnitude",
+    "n": 11520,
+    "logloss": 0.9724395092261175
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "combined",
+    "n": 11520,
+    "logloss": 0.9570068384374963
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 11,
+    "scheme": "realization_bundle",
+    "model": "combined",
+    "n": 11520,
+    "logloss": 0.9556108947507023
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "category",
+    "n": 11520,
+    "logloss": 1.0535631332496374
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "category",
+    "n": 11520,
+    "logloss": 1.053563133249637
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "category_magnitude",
+    "n": 11520,
+    "logloss": 1.0210589280829179
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "category_magnitude",
+    "n": 11520,
+    "logloss": 1.024991720875859
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "category_voi",
+    "n": 11520,
+    "logloss": 0.9744653411339511
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "category_voi",
+    "n": 11520,
+    "logloss": 0.9780323197284567
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "category_magnitude_voi",
+    "n": 11520,
+    "logloss": 0.971849470054487
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "category_magnitude_voi",
+    "n": 11520,
+    "logloss": 0.9763705410254108
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "without_magnitude",
+    "n": 11520,
+    "logloss": 0.9660448826072073
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "without_magnitude",
+    "n": 11520,
+    "logloss": 0.9720744470876493
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "combined",
+    "n": 11520,
+    "logloss": 0.9473473274254268
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 12,
+    "scheme": "activity_bundle",
+    "model": "combined",
+    "n": 11520,
+    "logloss": 0.9516066044042197
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "category",
+    "n": 11520,
+    "logloss": 1.0446869290681418
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "category",
+    "n": 11520,
+    "logloss": 1.0446869290681424
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "category_magnitude",
+    "n": 11520,
+    "logloss": 1.0125207775929579
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "category_magnitude",
+    "n": 11520,
+    "logloss": 1.016326957636897
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "category_voi",
+    "n": 11520,
+    "logloss": 0.9719702502684529
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "category_voi",
+    "n": 11520,
+    "logloss": 0.9759180695419574
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "category_magnitude_voi",
+    "n": 11520,
+    "logloss": 0.9687437901896203
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "category_magnitude_voi",
+    "n": 11520,
+    "logloss": 0.9734704888736373
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "without_magnitude",
+    "n": 11520,
+    "logloss": 0.9667755298163482
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "without_magnitude",
+    "n": 11520,
+    "logloss": 0.9725510269909111
+  },
+  {
+    "bank": "original",
+    "regime": "optional",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "combined",
+    "n": 11520,
+    "logloss": 0.9517837877854807
+  },
+  {
+    "bank": "revised_GLS",
+    "regime": "optional",
+    "fold": 13,
+    "scheme": "activity_bundle",
+    "model": "combined",
+    "n": 11520,
+    "logloss": 0.9557551538113126
+  }
+]

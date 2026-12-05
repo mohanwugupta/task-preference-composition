@@ -1,0 +1,11 @@
+{
+  "python": "3.11.8",
+  "numpy": "2.2.6",
+  "scipy": "1.16.1",
+  "matplotlib": "3.10.5",
+  "command": "S2_PYTHON=/Users/mg9965/Desktop/abstract-task-feature-space/.venv/bin/python sh run_all.sh",
+  "network_required": false,
+  "credential_required": false,
+  "new_API_calls": 0,
+  "new_spending_USD": 0
+}

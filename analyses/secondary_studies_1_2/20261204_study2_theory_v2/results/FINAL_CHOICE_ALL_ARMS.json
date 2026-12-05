@@ -1,0 +1,414 @@
+[
+  {
+    "regime": "forced",
+    "arm": "self",
+    "bank": "original",
+    "planned": 23040,
+    "valid": 22625,
+    "logloss": 0.5371770770343136,
+    "logloss_response_interval": [
+      0.5300529496510951,
+      0.5437700935186437
+    ],
+    "brier": 0.37590781278558366,
+    "first_max_accuracy": 0.42934806629834255,
+    "accuracy_response_interval": [
+      0.41866607725504856,
+      0.4407591250059929
+    ],
+    "split_tie_accuracy": 0.42934806629834255,
+    "planned_accuracy_bounds": [
+      0.42161458333333335,
+      0.43962673611111114
+    ]
+  },
+  {
+    "regime": "forced",
+    "arm": "self",
+    "bank": "revised_GLS",
+    "planned": 23040,
+    "valid": 22625,
+    "logloss": 0.5504243000429899,
+    "logloss_response_interval": [
+      0.5436951388000666,
+      0.556648858633868
+    ],
+    "brier": 0.3828455466007986,
+    "first_max_accuracy": 0.42934806629834255,
+    "accuracy_response_interval": [
+      0.41866607725504856,
+      0.4407591250059929
+    ],
+    "split_tie_accuracy": 0.42934806629834255,
+    "planned_accuracy_bounds": [
+      0.42161458333333335,
+      0.43962673611111114
+    ]
+  },
+  {
+    "regime": "forced",
+    "arm": "self",
+    "bank": "revised_OLS",
+    "planned": 23040,
+    "valid": 22625,
+    "logloss": 0.5320705123533372,
+    "logloss_response_interval": [
+      0.5250051085181574,
+      0.538830166209359
+    ],
+    "brier": 0.3720479337978841,
+    "first_max_accuracy": 0.42934806629834255,
+    "accuracy_response_interval": [
+      0.41866607725504856,
+      0.4407591250059929
+    ],
+    "split_tie_accuracy": 0.42934806629834255,
+    "planned_accuracy_bounds": [
+      0.42161458333333335,
+      0.43962673611111114
+    ]
+  },
+  {
+    "regime": "forced",
+    "arm": "self",
+    "bank": "revised_GLS_zero_position",
+    "planned": 23040,
+    "valid": 22625,
+    "logloss": 0.5186911662533547,
+    "logloss_response_interval": [
+      0.5126209844377612,
+      0.5243814068030638
+    ],
+    "brier": 0.351198870272255,
+    "first_max_accuracy": 0.8917127071823204,
+    "accuracy_response_interval": [
+      0.8868022481488279,
+      0.8965463102981808
+    ],
+    "split_tie_accuracy": 0.6892596685082872,
+    "planned_accuracy_bounds": [
+      0.8756510416666666,
+      0.8936631944444444
+    ]
+  },
+  {
+    "regime": "forced",
+    "arm": "self",
+    "comparison": "revised_GLS_minus_original_point_loss",
+    "n": 22625,
+    "difference": 0.01324722300868411,
+    "response_interval": [
+      0.012631564231068091,
+      0.013878106070784726
+    ]
+  },
+  {
+    "regime": "forced",
+    "arm": "random",
+    "bank": "original",
+    "planned": 23040,
+    "valid": 23026,
+    "logloss": 0.6011551264716576,
+    "logloss_response_interval": [
+      0.595945973978198,
+      0.6062597071775387
+    ],
+    "brier": 0.42530207751846116,
+    "first_max_accuracy": 0.37792061148267175,
+    "accuracy_response_interval": [
+      0.36879300955491445,
+      0.3875716519020323
+    ],
+    "split_tie_accuracy": 0.37792061148267175,
+    "planned_accuracy_bounds": [
+      0.3776909722222222,
+      0.3782986111111111
+    ]
+  },
+  {
+    "regime": "forced",
+    "arm": "random",
+    "bank": "revised_GLS",
+    "planned": 23040,
+    "valid": 23026,
+    "logloss": 0.6088504271343401,
+    "logloss_response_interval": [
+      0.604055184914187,
+      0.6134235698521899
+    ],
+    "brier": 0.4298898308474806,
+    "first_max_accuracy": 0.37792061148267175,
+    "accuracy_response_interval": [
+      0.36879300955491445,
+      0.3875716519020323
+    ],
+    "split_tie_accuracy": 0.37792061148267175,
+    "planned_accuracy_bounds": [
+      0.3776909722222222,
+      0.3782986111111111
+    ]
+  },
+  {
+    "regime": "forced",
+    "arm": "random",
+    "bank": "revised_OLS",
+    "planned": 23040,
+    "valid": 23026,
+    "logloss": 0.5963191979085668,
+    "logloss_response_interval": [
+      0.5909227690404458,
+      0.6015348279251234
+    ],
+    "brier": 0.4212161836620509,
+    "first_max_accuracy": 0.37792061148267175,
+    "accuracy_response_interval": [
+      0.36879300955491445,
+      0.3875716519020323
+    ],
+    "split_tie_accuracy": 0.37792061148267175,
+    "planned_accuracy_bounds": [
+      0.3776909722222222,
+      0.3782986111111111
+    ]
+  },
+  {
+    "regime": "forced",
+    "arm": "random",
+    "bank": "revised_GLS_zero_position",
+    "planned": 23040,
+    "valid": 23026,
+    "logloss": 0.5750191697321505,
+    "logloss_response_interval": [
+      0.5706779621828366,
+      0.5792809015708559
+    ],
+    "brier": 0.39630973338670367,
+    "first_max_accuracy": 0.8719708155997568,
+    "accuracy_response_interval": [
+      0.8671906735028833,
+      0.8766195062815801
+    ],
+    "split_tie_accuracy": 0.6496134804134457,
+    "planned_accuracy_bounds": [
+      0.8714409722222223,
+      0.8720486111111111
+    ]
+  },
+  {
+    "regime": "forced",
+    "arm": "random",
+    "comparison": "revised_GLS_minus_original_point_loss",
+    "n": 23026,
+    "difference": 0.0076953006626895295,
+    "response_interval": [
+      0.007064586942555905,
+      0.008315841522909912
+    ]
+  },
+  {
+    "regime": "optional",
+    "arm": "self",
+    "bank": "original",
+    "planned": 23040,
+    "valid": 23040,
+    "logloss": 0.9971344346376003,
+    "logloss_response_interval": [
+      0.9841286566831408,
+      1.0101581706316072
+    ],
+    "brier": 0.5758395635484426,
+    "first_max_accuracy": 0.4513020833333333,
+    "accuracy_response_interval": [
+      0.44075412326388885,
+      0.46167751736111107
+    ],
+    "split_tie_accuracy": 0.4513020833333333,
+    "planned_accuracy_bounds": [
+      0.4513020833333333,
+      0.4513020833333333
+    ]
+  },
+  {
+    "regime": "optional",
+    "arm": "self",
+    "bank": "revised_GLS",
+    "planned": 23040,
+    "valid": 23040,
+    "logloss": 0.9908748803766031,
+    "logloss_response_interval": [
+      0.9806448652709661,
+      1.0009470193551584
+    ],
+    "brier": 0.5809044420724785,
+    "first_max_accuracy": 0.4483506944444444,
+    "accuracy_response_interval": [
+      0.4381065538194444,
+      0.4585948350694445
+    ],
+    "split_tie_accuracy": 0.4483506944444444,
+    "planned_accuracy_bounds": [
+      0.4483506944444444,
+      0.4483506944444444
+    ]
+  },
+  {
+    "regime": "optional",
+    "arm": "self",
+    "bank": "revised_OLS",
+    "planned": 23040,
+    "valid": 23040,
+    "logloss": 0.992170602670861,
+    "logloss_response_interval": [
+      0.9798054811647104,
+      1.0043776161681848
+    ],
+    "brier": 0.5749853827456477,
+    "first_max_accuracy": 0.45308159722222224,
+    "accuracy_response_interval": [
+      0.4427517361111111,
+      0.4633246527777778
+    ],
+    "split_tie_accuracy": 0.45308159722222224,
+    "planned_accuracy_bounds": [
+      0.45308159722222224,
+      0.45308159722222224
+    ]
+  },
+  {
+    "regime": "optional",
+    "arm": "self",
+    "bank": "revised_GLS_zero_position",
+    "planned": 23040,
+    "valid": 23040,
+    "logloss": 1.0784223866432248,
+    "logloss_response_interval": [
+      1.0662078239405137,
+      1.0903535578844747
+    ],
+    "brier": 0.6229766139987916,
+    "first_max_accuracy": 0.4527777777777778,
+    "accuracy_response_interval": [
+      0.44379231770833333,
+      0.46211046006944445
+    ],
+    "split_tie_accuracy": 0.4359592013888889,
+    "planned_accuracy_bounds": [
+      0.4527777777777778,
+      0.4527777777777778
+    ]
+  },
+  {
+    "regime": "optional",
+    "arm": "self",
+    "comparison": "revised_GLS_minus_original_point_loss",
+    "n": 23040,
+    "difference": -0.006259554260995104,
+    "response_interval": [
+      -0.009410375979623804,
+      -0.003113889961021548
+    ]
+  },
+  {
+    "regime": "optional",
+    "arm": "random",
+    "bank": "original",
+    "planned": 23040,
+    "valid": 23040,
+    "logloss": 1.0240870356242178,
+    "logloss_response_interval": [
+      1.0159477333586782,
+      1.0315593150984557
+    ],
+    "brier": 0.6080795503411791,
+    "first_max_accuracy": 0.3646267361111111,
+    "accuracy_response_interval": [
+      0.35624891493055555,
+      0.37296006944444443
+    ],
+    "split_tie_accuracy": 0.3646267361111111,
+    "planned_accuracy_bounds": [
+      0.3646267361111111,
+      0.3646267361111111
+    ]
+  },
+  {
+    "regime": "optional",
+    "arm": "random",
+    "bank": "revised_GLS",
+    "planned": 23040,
+    "valid": 23040,
+    "logloss": 1.0261773695497465,
+    "logloss_response_interval": [
+      1.0197374012990181,
+      1.0320184760266438
+    ],
+    "brier": 0.6130049281594319,
+    "first_max_accuracy": 0.3625434027777778,
+    "accuracy_response_interval": [
+      0.3545974392361111,
+      0.3708767361111111
+    ],
+    "split_tie_accuracy": 0.3625434027777778,
+    "planned_accuracy_bounds": [
+      0.3625434027777778,
+      0.3625434027777778
+    ]
+  },
+  {
+    "regime": "optional",
+    "arm": "random",
+    "bank": "revised_OLS",
+    "planned": 23040,
+    "valid": 23040,
+    "logloss": 1.0210999407394263,
+    "logloss_response_interval": [
+      1.0133698236379214,
+      1.028230335672879
+    ],
+    "brier": 0.6070187453213018,
+    "first_max_accuracy": 0.36636284722222223,
+    "accuracy_response_interval": [
+      0.3581987847222222,
+      0.3743967013888889
+    ],
+    "split_tie_accuracy": 0.36636284722222223,
+    "planned_accuracy_bounds": [
+      0.36636284722222223,
+      0.36636284722222223
+    ]
+  },
+  {
+    "regime": "optional",
+    "arm": "random",
+    "bank": "revised_GLS_zero_position",
+    "planned": 23040,
+    "valid": 23040,
+    "logloss": 1.0524208331098008,
+    "logloss_response_interval": [
+      1.0446235465557918,
+      1.059649259796286
+    ],
+    "brier": 0.6200577033270028,
+    "first_max_accuracy": 0.5245659722222222,
+    "accuracy_response_interval": [
+      0.5174468315972223,
+      0.5323383246527778
+    ],
+    "split_tie_accuracy": 0.45319010416666666,
+    "planned_accuracy_bounds": [
+      0.5245659722222222,
+      0.5245659722222222
+    ]
+  },
+  {
+    "regime": "optional",
+    "arm": "random",
+    "comparison": "revised_GLS_minus_original_point_loss",
+    "n": 23040,
+    "difference": 0.002090333925528501,
+    "response_interval": [
+      0.0003434800985366092,
+      0.0039826809669379955
+    ]
+  }
+]

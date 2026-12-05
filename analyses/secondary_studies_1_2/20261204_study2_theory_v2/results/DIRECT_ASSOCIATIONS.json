@@ -1,0 +1,1218 @@
+[
+  {
+    "regime": "forced",
+    "subset": "all",
+    "feature": "magnitude",
+    "menus": 640,
+    "menu_category_cells": 1280,
+    "slope": 0.16982683130847046,
+    "correlation": 0.3950929496008988,
+    "weight": 46078,
+    "identifiable": true,
+    "response_interval": [
+      0.16002419068566948,
+      0.17994581699873058
+    ],
+    "combined_interval": [
+      0.18093954560782455,
+      0.22441959694120953
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "all",
+    "feature": "evaluated_positive",
+    "menus": 640,
+    "menu_category_cells": 1280,
+    "slope": 0.12962250363773123,
+    "correlation": 0.35003543718788255,
+    "weight": 46078,
+    "identifiable": true,
+    "response_interval": [
+      0.12107190824161304,
+      0.13819220055680984
+    ],
+    "combined_interval": [
+      0.13437075576711016,
+      0.17422252200618632
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "all",
+    "feature": "evaluated_negative",
+    "menus": 640,
+    "menu_category_cells": 1280,
+    "slope": 0.17688368158011794,
+    "correlation": 0.39745633719580636,
+    "weight": 46078,
+    "identifiable": true,
+    "response_interval": [
+      0.16581484699329535,
+      0.18732246889241927
+    ],
+    "combined_interval": [
+      0.1806013039648089,
+      0.24385308746023707
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "all",
+    "feature": "voi",
+    "menus": 640,
+    "menu_category_cells": 1280,
+    "slope": 0.43317520858945546,
+    "correlation": 0.6410568524693135,
+    "weight": 46078,
+    "identifiable": true,
+    "response_interval": [
+      0.4150681723995141,
+      0.45075409421310564
+    ],
+    "combined_interval": [
+      0.4792819083678958,
+      0.54226216365663
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "matched_stakes",
+    "feature": "magnitude",
+    "menus": 320,
+    "menu_category_cells": 640,
+    "slope": 0.07997381298349958,
+    "correlation": 0.19912518179980823,
+    "weight": 23040,
+    "identifiable": true,
+    "response_interval": [
+      0.06740873837021313,
+      0.09202475253069499
+    ],
+    "combined_interval": [
+      0.07684656643147215,
+      0.11355184459990271
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "matched_stakes",
+    "feature": "evaluated_positive",
+    "menus": 320,
+    "menu_category_cells": 640,
+    "slope": 0.0650517943494839,
+    "correlation": 0.1880127676990664,
+    "weight": 23040,
+    "identifiable": true,
+    "response_interval": [
+      0.05331171168669612,
+      0.07684987557426969
+    ],
+    "combined_interval": [
+      0.06082904593378242,
+      0.09372893938916631
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "matched_stakes",
+    "feature": "evaluated_negative",
+    "menus": 320,
+    "menu_category_cells": 640,
+    "slope": 0.07750262467481248,
+    "correlation": 0.186377951012973,
+    "weight": 23040,
+    "identifiable": true,
+    "response_interval": [
+      0.0651865776611748,
+      0.08980140126490549
+    ],
+    "combined_interval": [
+      0.07145523534033721,
+      0.11336470273760178
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "matched_stakes",
+    "feature": "voi",
+    "menus": 320,
+    "menu_category_cells": 640,
+    "slope": 0.368590171022167,
+    "correlation": 0.5837789540812488,
+    "weight": 23040,
+    "identifiable": true,
+    "response_interval": [
+      0.34207408218679275,
+      0.39479936827528195
+    ],
+    "combined_interval": [
+      0.3977052683902095,
+      0.47626741497671504
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "matched_likelihood",
+    "feature": "magnitude",
+    "menus": 320,
+    "menu_category_cells": 640,
+    "slope": 0.17952892541468007,
+    "correlation": 0.5772814144437076,
+    "weight": 23040,
+    "identifiable": true,
+    "response_interval": [
+      0.16720442716662473,
+      0.19168910986393076
+    ],
+    "combined_interval": [
+      0.19014292798067547,
+      0.23987433143308004
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "matched_likelihood",
+    "feature": "evaluated_positive",
+    "menus": 320,
+    "menu_category_cells": 640,
+    "slope": 0.13754524835166876,
+    "correlation": 0.5133911947495399,
+    "weight": 23040,
+    "identifiable": true,
+    "response_interval": [
+      0.12688350226405873,
+      0.14823978207817384
+    ],
+    "combined_interval": [
+      0.14252831631897153,
+      0.18647798515497557
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "matched_likelihood",
+    "feature": "evaluated_negative",
+    "menus": 320,
+    "menu_category_cells": 640,
+    "slope": 0.1862390696364298,
+    "correlation": 0.5783938648138869,
+    "weight": 23040,
+    "identifiable": true,
+    "response_interval": [
+      0.1737498559098259,
+      0.20004121261275057
+    ],
+    "combined_interval": [
+      0.18849473657637425,
+      0.25822538007663776
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "matched_likelihood",
+    "feature": "voi",
+    "menus": 320,
+    "menu_category_cells": 640,
+    "slope": 0.23701447255378388,
+    "correlation": 0.4847907352287955,
+    "weight": 23040,
+    "identifiable": true,
+    "response_interval": [
+      0.2171783761609699,
+      0.2581632164751501
+    ],
+    "combined_interval": [
+      0.25033251093159836,
+      0.30235830888976456
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "matched_both",
+    "feature": "magnitude",
+    "menus": 160,
+    "menu_category_cells": 320,
+    "slope": 0.09908115212027789,
+    "correlation": 0.38723441183013846,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      0.08353222598319116,
+      0.11424705686328089
+    ],
+    "combined_interval": [
+      0.0958320409878532,
+      0.14002451866614357
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "matched_both",
+    "feature": "evaluated_positive",
+    "menus": 160,
+    "menu_category_cells": 320,
+    "slope": 0.08214274827703189,
+    "correlation": 0.37265058303927695,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      0.06831474934326558,
+      0.09496293465184939
+    ],
+    "combined_interval": [
+      0.07793554850841651,
+      0.11598684221863019
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "matched_both",
+    "feature": "evaluated_negative",
+    "menus": 160,
+    "menu_category_cells": 320,
+    "slope": 0.09378242204611971,
+    "correlation": 0.35400066751442766,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      0.07834819791266813,
+      0.10982367472701893
+    ],
+    "combined_interval": [
+      0.08575702388082869,
+      0.13817624929791003
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "matched_both",
+    "feature": "voi",
+    "menus": 160,
+    "menu_category_cells": 320,
+    "slope": 0.15831711196809495,
+    "correlation": 0.3935836570164917,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      0.131792648222907,
+      0.18426401478776072
+    ],
+    "combined_interval": [
+      0.15161406424576795,
+      0.2188824022456647
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "low_rare",
+    "feature": "magnitude",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.08843142538560562,
+    "correlation": 0.09650469990784226,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      0.00890459749323338,
+      0.16389073005873442
+    ],
+    "combined_interval": [
+      0.010025928426614221,
+      0.19826630020504268
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "low_rare",
+    "feature": "evaluated_positive",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.03756281305518381,
+    "correlation": 0.10096546038678354,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      0.006104569766927581,
+      0.06683876958255783
+    ],
+    "combined_interval": [
+      0.006357541368429604,
+      0.08000119658714157
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "low_rare",
+    "feature": "evaluated_negative",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": -0.04000650020144659,
+    "correlation": -0.049301483851409436,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      -0.08971426611063642,
+      0.013425616282744546
+    ],
+    "combined_interval": [
+      -0.1049499823409996,
+      0.017072693413747907
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "low_rare",
+    "feature": "voi",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.4912856965867005,
+    "correlation": 0.09650469990784276,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      0.04946998607352086,
+      0.9105040558818606
+    ],
+    "combined_interval": [
+      0.05569960237007961,
+      1.1014794455835701
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "low_frequent",
+    "feature": "magnitude",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.07909906738224864,
+    "correlation": 0.03944617428164251,
+    "weight": 11519,
+    "identifiable": true,
+    "response_interval": [
+      -0.04912951736556924,
+      0.20087453222563223
+    ],
+    "combined_interval": [
+      -0.055679877314449705,
+      0.2518445498867943
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "low_frequent",
+    "feature": "evaluated_positive",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.015218573213037986,
+    "correlation": 0.018693211140243478,
+    "weight": 11519,
+    "identifiable": true,
+    "response_interval": [
+      -0.03731827378725583,
+      0.06447485120675074
+    ],
+    "combined_interval": [
+      -0.043023791913298914,
+      0.0788792431189459
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "low_frequent",
+    "feature": "evaluated_negative",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.051649014481984945,
+    "correlation": 0.029087972043163414,
+    "weight": 11519,
+    "identifiable": true,
+    "response_interval": [
+      -0.06311608636176351,
+      0.15511355239287966
+    ],
+    "combined_interval": [
+      -0.08199377939479537,
+      0.18028189231475536
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "low_frequent",
+    "feature": "voi",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.16478972371301773,
+    "correlation": 0.03944617428164244,
+    "weight": 11519,
+    "identifiable": true,
+    "response_interval": [
+      -0.10235316117826924,
+      0.4184886088034
+    ],
+    "combined_interval": [
+      -0.11341842550396941,
+      0.5276758884757227
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "high_rare",
+    "feature": "magnitude",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.059093607399963,
+    "correlation": 0.09441817107423049,
+    "weight": 11519,
+    "identifiable": true,
+    "response_interval": [
+      0.017840018110257795,
+      0.10256020302432123
+    ],
+    "combined_interval": [
+      0.0176670420020837,
+      0.1264641782854419
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "high_rare",
+    "feature": "evaluated_positive",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.028360939505388618,
+    "correlation": 0.07022121331551447,
+    "weight": 11519,
+    "identifiable": true,
+    "response_interval": [
+      0.0014188610391859167,
+      0.05755624951177545
+    ],
+    "combined_interval": [
+      -2.486568178350171e-06,
+      0.07502065271178573
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "high_rare",
+    "feature": "evaluated_negative",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.05588132335321366,
+    "correlation": 0.08452506317743011,
+    "weight": 11519,
+    "identifiable": true,
+    "response_interval": [
+      0.013940095257536478,
+      0.10087178522438496
+    ],
+    "combined_interval": [
+      0.007231110088906481,
+      0.12878757182157424
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "high_rare",
+    "feature": "voi",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.328297818888682,
+    "correlation": 0.09441817107423014,
+    "weight": 11519,
+    "identifiable": true,
+    "response_interval": [
+      0.09911121172365309,
+      0.5697789056906721
+    ],
+    "combined_interval": [
+      0.09815023334491024,
+      0.7025787682524538
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "high_frequent",
+    "feature": "magnitude",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": -0.007857987209735342,
+    "correlation": -0.009069875099737437,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      -0.060499489751509115,
+      0.045170919054288626
+    ],
+    "combined_interval": [
+      -0.07494073662175066,
+      0.05820450373245262
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "high_frequent",
+    "feature": "evaluated_positive",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": -0.00623230836996744,
+    "correlation": -0.011148092918940571,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      -0.04005376286612482,
+      0.028744804663425993
+    ],
+    "combined_interval": [
+      -0.048454203892440414,
+      0.03845290278634525
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "high_frequent",
+    "feature": "evaluated_negative",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": -0.0008342727751905337,
+    "correlation": -0.0009115963853586988,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      -0.04721587950812758,
+      0.05192485546276937
+    ],
+    "combined_interval": [
+      -0.0788131344894647,
+      0.06908391063138838
+    ]
+  },
+  {
+    "regime": "forced",
+    "subset": "high_frequent",
+    "feature": "voi",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": -0.016370806686948968,
+    "correlation": -0.009069875099737626,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      -0.12604060364897754,
+      0.09410608136310074
+    ],
+    "combined_interval": [
+      -0.1561265346286475,
+      0.12125938277594303
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "all",
+    "feature": "magnitude",
+    "menus": 640,
+    "menu_category_cells": 1280,
+    "slope": 0.15239093484712352,
+    "correlation": 0.3841633753389885,
+    "weight": 46080,
+    "identifiable": true,
+    "response_interval": [
+      0.1426281352661603,
+      0.1624826532573823
+    ],
+    "combined_interval": [
+      0.16200053204488823,
+      0.20344137432015452
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "all",
+    "feature": "evaluated_positive",
+    "menus": 640,
+    "menu_category_cells": 1280,
+    "slope": 0.11568392904729885,
+    "correlation": 0.3385162610433158,
+    "weight": 46080,
+    "identifiable": true,
+    "response_interval": [
+      0.10729895357435908,
+      0.12467292631356156
+    ],
+    "combined_interval": [
+      0.1196471946347064,
+      0.15688727627255322
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "all",
+    "feature": "evaluated_negative",
+    "menus": 640,
+    "menu_category_cells": 1280,
+    "slope": 0.15963184072195852,
+    "correlation": 0.3886655847404138,
+    "weight": 46080,
+    "identifiable": true,
+    "response_interval": [
+      0.14918250467455965,
+      0.17011863248328926
+    ],
+    "combined_interval": [
+      0.1608211099357502,
+      0.22006347736811685
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "all",
+    "feature": "voi",
+    "menus": 640,
+    "menu_category_cells": 1280,
+    "slope": 0.3011390134975951,
+    "correlation": 0.6166689254814512,
+    "weight": 46080,
+    "identifiable": true,
+    "response_interval": [
+      0.2889147451214371,
+      0.31452584448621407
+    ],
+    "combined_interval": [
+      0.3285397312555888,
+      0.3858909585194445
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "matched_stakes",
+    "feature": "magnitude",
+    "menus": 320,
+    "menu_category_cells": 640,
+    "slope": 0.07051487775396825,
+    "correlation": 0.1885315480281823,
+    "weight": 23040,
+    "identifiable": true,
+    "response_interval": [
+      0.058882549122182735,
+      0.0824664710424348
+    ],
+    "combined_interval": [
+      0.06743915021709981,
+      0.10199598476733793
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "matched_stakes",
+    "feature": "evaluated_positive",
+    "menus": 320,
+    "menu_category_cells": 640,
+    "slope": 0.054817955402944214,
+    "correlation": 0.17012799708387727,
+    "weight": 23040,
+    "identifiable": true,
+    "response_interval": [
+      0.043972463068102104,
+      0.0657482561748586
+    ],
+    "combined_interval": [
+      0.050210157841374815,
+      0.08131508210973291
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "matched_stakes",
+    "feature": "evaluated_negative",
+    "menus": 320,
+    "menu_category_cells": 640,
+    "slope": 0.07200457877020167,
+    "correlation": 0.18593584860090842,
+    "weight": 23040,
+    "identifiable": true,
+    "response_interval": [
+      0.05963688693664766,
+      0.08453993369243323
+    ],
+    "combined_interval": [
+      0.0660214454627634,
+      0.10617994283490217
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "matched_stakes",
+    "feature": "voi",
+    "menus": 320,
+    "menu_category_cells": 640,
+    "slope": 0.2626462498070057,
+    "correlation": 0.5701945466865156,
+    "weight": 23040,
+    "identifiable": true,
+    "response_interval": [
+      0.2441018155290337,
+      0.2818542566938106
+    ],
+    "combined_interval": [
+      0.2802253001390544,
+      0.34454593734705685
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "matched_likelihood",
+    "feature": "magnitude",
+    "menus": 320,
+    "menu_category_cells": 640,
+    "slope": 0.15601200786605104,
+    "correlation": 0.5619587619141478,
+    "weight": 23040,
+    "identifiable": true,
+    "response_interval": [
+      0.14406095238791553,
+      0.16868326130560535
+    ],
+    "combined_interval": [
+      0.16473815714241022,
+      0.20928734961435141
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "matched_likelihood",
+    "feature": "evaluated_positive",
+    "menus": 320,
+    "menu_category_cells": 640,
+    "slope": 0.1189629987924138,
+    "correlation": 0.4974025457742752,
+    "weight": 23040,
+    "identifiable": true,
+    "response_interval": [
+      0.1088496315989036,
+      0.1301306461138351
+    ],
+    "combined_interval": [
+      0.12256724936022984,
+      0.16175356189756546
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "matched_likelihood",
+    "feature": "evaluated_negative",
+    "menus": 320,
+    "menu_category_cells": 640,
+    "slope": 0.16265910022167787,
+    "correlation": 0.565880236434157,
+    "weight": 23040,
+    "identifiable": true,
+    "response_interval": [
+      0.14988512564343748,
+      0.17551386313846792
+    ],
+    "combined_interval": [
+      0.16235273193118585,
+      0.2253149863213805
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "matched_likelihood",
+    "feature": "voi",
+    "menus": 320,
+    "menu_category_cells": 640,
+    "slope": 0.15322350177468197,
+    "correlation": 0.44682107065834414,
+    "weight": 23040,
+    "identifiable": true,
+    "response_interval": [
+      0.13802282300576046,
+      0.17050824988134042
+    ],
+    "combined_interval": [
+      0.15760848742489164,
+      0.2031933103097619
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "matched_both",
+    "feature": "magnitude",
+    "menus": 160,
+    "menu_category_cells": 320,
+    "slope": 0.07655541715721859,
+    "correlation": 0.3236075665553078,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      0.06084761350219379,
+      0.09194113205124667
+    ],
+    "combined_interval": [
+      0.07114075536561644,
+      0.11139308397567799
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "matched_both",
+    "feature": "evaluated_positive",
+    "menus": 160,
+    "menu_category_cells": 320,
+    "slope": 0.05954458042177921,
+    "correlation": 0.2921693533907062,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      0.04692219798655782,
+      0.07278043726389906
+    ],
+    "combined_interval": [
+      0.05330577163812804,
+      0.08945973553198598
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "matched_both",
+    "feature": "evaluated_negative",
+    "menus": 160,
+    "menu_category_cells": 320,
+    "slope": 0.07812833416086373,
+    "correlation": 0.3189708860078752,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      0.06232536440842685,
+      0.09451974788887173
+    ],
+    "combined_interval": [
+      0.06964991578844466,
+      0.11587407758287303
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "matched_both",
+    "feature": "voi",
+    "menus": 160,
+    "menu_category_cells": 320,
+    "slope": 0.11434943203746673,
+    "correlation": 0.39111320169874364,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      0.09520994808753,
+      0.1358084659936491
+    ],
+    "combined_interval": [
+      0.10937349844154473,
+      0.16384594157345422
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "low_rare",
+    "feature": "magnitude",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.10241175729240884,
+    "correlation": 0.10610747390636414,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      0.015356760303570288,
+      0.18144726419694446
+    ],
+    "combined_interval": [
+      0.018463662795536663,
+      0.23004877804122226
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "low_rare",
+    "feature": "evaluated_positive",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.033286038319567064,
+    "correlation": 0.08494369482436162,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      0.0019381063289203786,
+      0.06320086885444313
+    ],
+    "combined_interval": [
+      0.002037648590046919,
+      0.07626197464330997
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "low_rare",
+    "feature": "evaluated_negative",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.002266521349599,
+    "correlation": 0.0026518170714070746,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      -0.05305938158407395,
+      0.05785065719538611
+    ],
+    "combined_interval": [
+      -0.06705203883817173,
+      0.06495410541289277
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "low_rare",
+    "feature": "voi",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.7798832857197668,
+    "correlation": 0.14262699542536267,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      0.2854353848499843,
+      1.2382118425255537
+    ],
+    "combined_interval": [
+      0.26434424751291236,
+      1.562845922926488
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "low_frequent",
+    "feature": "magnitude",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.06534625111734996,
+    "correlation": 0.035068385337334966,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      -0.05207156377943611,
+      0.17831150886153757
+    ],
+    "combined_interval": [
+      -0.06896032851924554,
+      0.22722326101013202
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "low_frequent",
+    "feature": "evaluated_positive",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.00216883901664208,
+    "correlation": 0.002866786111800825,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      -0.04644562369500912,
+      0.05029266241765207
+    ],
+    "combined_interval": [
+      -0.0569286432223734,
+      0.05924368478456136
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "low_frequent",
+    "feature": "evaluated_negative",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.09217052725295052,
+    "correlation": 0.055856633257906484,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      -0.004500349264712069,
+      0.1822149101336776
+    ],
+    "combined_interval": [
+      -0.01596854404845507,
+      0.2025619384571751
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "low_frequent",
+    "feature": "voi",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.6340308814123669,
+    "correlation": 0.1836183626874646,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      0.42970826526788847,
+      0.8346726979894804
+    ],
+    "combined_interval": [
+      0.2398900576311449,
+      1.1669726752164642
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "high_rare",
+    "feature": "magnitude",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.042582918437115355,
+    "correlation": 0.07243495205920675,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      0.0025373577780740835,
+      0.08342892574744862
+    ],
+    "combined_interval": [
+      -0.0026325761026758506,
+      0.10882948391452202
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "high_rare",
+    "feature": "evaluated_positive",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.009202372912041224,
+    "correlation": 0.024259075157142488,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      -0.016485662075244975,
+      0.03601592941801462
+    ],
+    "combined_interval": [
+      -0.02183462668932248,
+      0.051096741882956445
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "high_rare",
+    "feature": "evaluated_negative",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.07036784921307751,
+    "correlation": 0.11331608603875447,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      0.030892112043331765,
+      0.10925630382281307
+    ],
+    "combined_interval": [
+      0.02004547207309175,
+      0.14515110936934747
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "high_rare",
+    "feature": "voi",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.2972849973969395,
+    "correlation": 0.09343415274309934,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      0.08488213171245697,
+      0.5188595887201168
+    ],
+    "combined_interval": [
+      0.0596664482441393,
+      0.6914098759971788
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "high_frequent",
+    "feature": "magnitude",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.035545845304884034,
+    "correlation": 0.04277893701577375,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      -0.012062729427977377,
+      0.08719225002091618
+    ],
+    "combined_interval": [
+      -0.026476009247825075,
+      0.10874237762908076
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "high_frequent",
+    "feature": "evaluated_positive",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.006953918699096894,
+    "correlation": 0.012969773998976664,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      -0.025484490815697827,
+      0.04048770063892587
+    ],
+    "combined_interval": [
+      -0.033866277765130216,
+      0.05677017226737056
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "high_frequent",
+    "feature": "evaluated_negative",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.060689323584731523,
+    "correlation": 0.06914455302217022,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      0.013844643819935136,
+      0.11018309985893057
+    ],
+    "combined_interval": [
+      -0.005907673844229006,
+      0.15470518420009044
+    ]
+  },
+  {
+    "regime": "optional",
+    "subset": "high_frequent",
+    "feature": "voi",
+    "menus": 280,
+    "menu_category_cells": 320,
+    "slope": 0.1827948811937192,
+    "correlation": 0.13001187217666463,
+    "weight": 11520,
+    "identifiable": true,
+    "response_interval": [
+      0.1045121793472847,
+      0.26225268733765844
+    ],
+    "combined_interval": [
+      0.055455988619793964,
+      0.3523436734471415
+    ]
+  }
+]

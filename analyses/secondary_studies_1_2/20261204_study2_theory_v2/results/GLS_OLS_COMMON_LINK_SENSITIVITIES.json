@@ -1,0 +1,290 @@
+[
+  {
+    "logloss": 0.9567461414029562,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9339131932559211,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9573764430600301,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9365517097110293,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9616868342351512,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9393599161237169,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9730324464522911,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9525832116003582,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9735582182556655,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.954352848450869,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9740618367393086,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9565750351642227,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "OLS_bridge_point"
+  },
+  {
+    "logloss": 0.9587897708286721,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9348046018319524,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9578562621857201,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9367283022586942,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9620218424030453,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9394835530507635,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9748811996130828,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9536888515667942,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9742996431124454,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9546208805864806,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9746910582439363,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9564186119010466,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "common_link_point"
+  },
+  {
+    "logloss": 0.9587897708286721,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9348046018319524,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9578562621857202,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9367283022586944,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9620218424030453,
+    "model": "category_magnitude_voi",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9394835530507635,
+    "model": "combined",
+    "n": 23039,
+    "regime": "forced",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.974920514949524,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9536808791077662,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "activity_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9743406577856747,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9546170510771078,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "pair",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9747310969830415,
+    "model": "category_magnitude_voi",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  },
+  {
+    "logloss": 0.9564085119044342,
+    "model": "combined",
+    "n": 23040,
+    "regime": "optional",
+    "scheme": "realization_bundle",
+    "setting": "primary_point"
+  }
+]

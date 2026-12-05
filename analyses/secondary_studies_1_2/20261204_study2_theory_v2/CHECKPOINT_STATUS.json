@@ -1,0 +1,25 @@
+{
+  "status": "completed_six_theoretical_summaries_stopped_for_researcher_review",
+  "researcher_authorization": "Checkpoint 2 approved; revised source bank; GLS primary and OLS sensitivity; no new data or paid calls",
+  "software_and_integrity_checks": "PASS",
+  "all_scientific_gates_pass": false,
+  "historical_failed_gates_preserved": true,
+  "full_covariance_marginal_GLS_panel": "deferred_by_researcher_not_passed",
+  "new_main_acquisition": false,
+  "new_API_calls": 0,
+  "new_spending_USD": 0,
+  "menus_retained": 640,
+  "planned_final_dispositions_retained": 92160,
+  "frozen_matched_contrasts_retained": 2560,
+  "new_original_point_bank_grouped_fits": 168,
+  "theoretical_figures": 6,
+  "tests_passed": 10,
+  "root_README_changed": false,
+  "unresolved": [
+    "Magnitude/range/forced-VOI equivalence within likelihood and entropy/difference-probability aliasing",
+    "Limited wording-linked utility variation within stakes-by-likelihood cells",
+    "Systematic shrinkage shift in existing conditional source refits; no validated coverage",
+    "Choice-link position transport, weakly identified tie parameters, optional decline and concentrated invalidity",
+    "Historical source covariance/numerical-path and comprehension/stakes failed gates"
+  ]
+}

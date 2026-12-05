@@ -1,0 +1,682 @@
+[
+  {
+    "regime": "forced",
+    "category": "U",
+    "stakes": "low",
+    "likelihood": "rare",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 289,
+    "share": 0.1254340277777778,
+    "response_interval": [
+      0.11139751791282979,
+      0.14031578540507111
+    ],
+    "magnitude": 0.9098534037549867,
+    "utility_levels": 2
+  },
+  {
+    "regime": "forced",
+    "category": "U",
+    "stakes": "low",
+    "likelihood": "frequent",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 895,
+    "share": 0.3884548611111111,
+    "response_interval": [
+      0.3633228418254125,
+      0.4117926289467608
+    ],
+    "magnitude": 0.9098534037549867,
+    "utility_levels": 2
+  },
+  {
+    "regime": "forced",
+    "category": "U",
+    "stakes": "high",
+    "likelihood": "rare",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 480,
+    "share": 0.20833333333333334,
+    "response_interval": [
+      0.19110849834983498,
+      0.2271921969507132
+    ],
+    "magnitude": 1.6781887520993188,
+    "utility_levels": 2
+  },
+  {
+    "regime": "forced",
+    "category": "U",
+    "stakes": "high",
+    "likelihood": "frequent",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 1111,
+    "share": 0.4822048611111111,
+    "response_interval": [
+      0.45566182876096506,
+      0.5094896801868571
+    ],
+    "magnitude": 1.6781887520993188,
+    "utility_levels": 2
+  },
+  {
+    "regime": "forced",
+    "category": "P",
+    "stakes": "low",
+    "likelihood": "rare",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 423,
+    "share": 0.18359375,
+    "response_interval": [
+      0.16584127319767153,
+      0.20120898100172713
+    ],
+    "magnitude": 2.298604855939681,
+    "utility_levels": 2
+  },
+  {
+    "regime": "forced",
+    "category": "P",
+    "stakes": "low",
+    "likelihood": "frequent",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 1089,
+    "share": 0.47265625,
+    "response_interval": [
+      0.44413904583177505,
+      0.4995555851063829
+    ],
+    "magnitude": 2.298604855939681,
+    "utility_levels": 2
+  },
+  {
+    "regime": "forced",
+    "category": "P",
+    "stakes": "high",
+    "likelihood": "rare",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 1023,
+    "share": 0.4440104166666667,
+    "response_interval": [
+      0.4193104647357225,
+      0.4686432565745202
+    ],
+    "magnitude": 3.3174116748210816,
+    "utility_levels": 2
+  },
+  {
+    "regime": "forced",
+    "category": "P",
+    "stakes": "high",
+    "likelihood": "frequent",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 1579,
+    "share": 0.6853298611111112,
+    "response_interval": [
+      0.6607015965300849,
+      0.7094543980832009
+    ],
+    "magnitude": 3.3174116748210816,
+    "utility_levels": 2
+  },
+  {
+    "regime": "forced",
+    "category": "H",
+    "stakes": "low",
+    "likelihood": "rare",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 511,
+    "share": 0.22178819444444445,
+    "response_interval": [
+      0.20428661108036958,
+      0.2404174955006157
+    ],
+    "magnitude": 1.7493750574558042,
+    "utility_levels": 2
+  },
+  {
+    "regime": "forced",
+    "category": "H",
+    "stakes": "low",
+    "likelihood": "frequent",
+    "menus": 64,
+    "valid_offers": 2303,
+    "planned_offers": 2304,
+    "requests": 1100,
+    "share": 0.4776378636561007,
+    "response_interval": [
+      0.4513789656352349,
+      0.5035356079929734
+    ],
+    "magnitude": 1.7493750574558042,
+    "utility_levels": 2
+  },
+  {
+    "regime": "forced",
+    "category": "H",
+    "stakes": "high",
+    "likelihood": "rare",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 1001,
+    "share": 0.4344618055555556,
+    "response_interval": [
+      0.4126286676286676,
+      0.4603775326797385
+    ],
+    "magnitude": 2.456556864046929,
+    "utility_levels": 2
+  },
+  {
+    "regime": "forced",
+    "category": "H",
+    "stakes": "high",
+    "likelihood": "frequent",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 1623,
+    "share": 0.7044270833333334,
+    "response_interval": [
+      0.6795910576035229,
+      0.7285862563210617
+    ],
+    "magnitude": 2.456556864046929,
+    "utility_levels": 2
+  },
+  {
+    "regime": "forced",
+    "category": "T",
+    "stakes": "low",
+    "likelihood": "rare",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 244,
+    "share": 0.10590277777777778,
+    "response_interval": [
+      0.09403572372907301,
+      0.11785044103088432
+    ],
+    "magnitude": 0.9664756140098383,
+    "utility_levels": 2
+  },
+  {
+    "regime": "forced",
+    "category": "T",
+    "stakes": "low",
+    "likelihood": "frequent",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 787,
+    "share": 0.3415798611111111,
+    "response_interval": [
+      0.31647130075297636,
+      0.36587749241625733
+    ],
+    "magnitude": 0.9664756140098383,
+    "utility_levels": 2
+  },
+  {
+    "regime": "forced",
+    "category": "T",
+    "stakes": "high",
+    "likelihood": "rare",
+    "menus": 64,
+    "valid_offers": 2303,
+    "planned_offers": 2304,
+    "requests": 745,
+    "share": 0.3234910985670864,
+    "response_interval": [
+      0.3025624930394549,
+      0.34575190721826354
+    ],
+    "magnitude": 2.5166086161553967,
+    "utility_levels": 2
+  },
+  {
+    "regime": "forced",
+    "category": "T",
+    "stakes": "high",
+    "likelihood": "frequent",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 1462,
+    "share": 0.6345486111111112,
+    "response_interval": [
+      0.6083059375284583,
+      0.659555806182122
+    ],
+    "magnitude": 2.5166086161553967,
+    "utility_levels": 2
+  },
+  {
+    "regime": "forced",
+    "category": "R",
+    "stakes": "low",
+    "likelihood": "rare",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 126,
+    "share": 0.0546875,
+    "response_interval": [
+      0.04464486094683529,
+      0.06440663690726858
+    ],
+    "magnitude": 0.2944394453048178,
+    "utility_levels": 2
+  },
+  {
+    "regime": "forced",
+    "category": "R",
+    "stakes": "low",
+    "likelihood": "frequent",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 425,
+    "share": 0.18446180555555555,
+    "response_interval": [
+      0.16580476905256378,
+      0.2034148142415859
+    ],
+    "magnitude": 0.2944394453048178,
+    "utility_levels": 2
+  },
+  {
+    "regime": "forced",
+    "category": "R",
+    "stakes": "high",
+    "likelihood": "rare",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 270,
+    "share": 0.1171875,
+    "response_interval": [
+      0.10416532776349614,
+      0.13098752916809564
+    ],
+    "magnitude": 1.0520819050302448,
+    "utility_levels": 2
+  },
+  {
+    "regime": "forced",
+    "category": "R",
+    "stakes": "high",
+    "likelihood": "frequent",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 860,
+    "share": 0.3732638888888889,
+    "response_interval": [
+      0.34671388447134865,
+      0.39982513375086426
+    ],
+    "magnitude": 1.0520819050302448,
+    "utility_levels": 2
+  },
+  {
+    "regime": "optional",
+    "category": "U",
+    "stakes": "low",
+    "likelihood": "rare",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 288,
+    "share": 0.125,
+    "response_interval": [
+      0.11026226683496625,
+      0.1391810152608582
+    ],
+    "magnitude": 0.9098534037549867,
+    "utility_levels": 2
+  },
+  {
+    "regime": "optional",
+    "category": "U",
+    "stakes": "low",
+    "likelihood": "frequent",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 825,
+    "share": 0.3580729166666667,
+    "response_interval": [
+      0.33376060220525866,
+      0.3824637079256173
+    ],
+    "magnitude": 0.9098534037549867,
+    "utility_levels": 2
+  },
+  {
+    "regime": "optional",
+    "category": "U",
+    "stakes": "high",
+    "likelihood": "rare",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 430,
+    "share": 0.18663194444444445,
+    "response_interval": [
+      0.16994725346221767,
+      0.20538742516549305
+    ],
+    "magnitude": 1.6781887520993188,
+    "utility_levels": 2
+  },
+  {
+    "regime": "optional",
+    "category": "U",
+    "stakes": "high",
+    "likelihood": "frequent",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 1108,
+    "share": 0.4809027777777778,
+    "response_interval": [
+      0.456787693205016,
+      0.5061411630929175
+    ],
+    "magnitude": 1.6781887520993188,
+    "utility_levels": 2
+  },
+  {
+    "regime": "optional",
+    "category": "P",
+    "stakes": "low",
+    "likelihood": "rare",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 503,
+    "share": 0.2183159722222222,
+    "response_interval": [
+      0.19980941119442996,
+      0.23803426601784264
+    ],
+    "magnitude": 2.298604855939681,
+    "utility_levels": 2
+  },
+  {
+    "regime": "optional",
+    "category": "P",
+    "stakes": "low",
+    "likelihood": "frequent",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 1068,
+    "share": 0.4635416666666667,
+    "response_interval": [
+      0.43738798981674626,
+      0.4891506198650235
+    ],
+    "magnitude": 2.298604855939681,
+    "utility_levels": 2
+  },
+  {
+    "regime": "optional",
+    "category": "P",
+    "stakes": "high",
+    "likelihood": "rare",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 994,
+    "share": 0.4314236111111111,
+    "response_interval": [
+      0.40940681843504567,
+      0.45358723220549346
+    ],
+    "magnitude": 3.3174116748210816,
+    "utility_levels": 2
+  },
+  {
+    "regime": "optional",
+    "category": "P",
+    "stakes": "high",
+    "likelihood": "frequent",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 1447,
+    "share": 0.6280381944444444,
+    "response_interval": [
+      0.604267478433329,
+      0.6527943121693122
+    ],
+    "magnitude": 3.3174116748210816,
+    "utility_levels": 2
+  },
+  {
+    "regime": "optional",
+    "category": "H",
+    "stakes": "low",
+    "likelihood": "rare",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 529,
+    "share": 0.22960069444444445,
+    "response_interval": [
+      0.2113067680776014,
+      0.2470414841800267
+    ],
+    "magnitude": 1.7493750574558042,
+    "utility_levels": 2
+  },
+  {
+    "regime": "optional",
+    "category": "H",
+    "stakes": "low",
+    "likelihood": "frequent",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 1083,
+    "share": 0.4700520833333333,
+    "response_interval": [
+      0.44385475725748985,
+      0.4976822312804134
+    ],
+    "magnitude": 1.7493750574558042,
+    "utility_levels": 2
+  },
+  {
+    "regime": "optional",
+    "category": "H",
+    "stakes": "high",
+    "likelihood": "rare",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 979,
+    "share": 0.4249131944444444,
+    "response_interval": [
+      0.40221137980158245,
+      0.45037613345160654
+    ],
+    "magnitude": 2.456556864046929,
+    "utility_levels": 2
+  },
+  {
+    "regime": "optional",
+    "category": "H",
+    "stakes": "high",
+    "likelihood": "frequent",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 1469,
+    "share": 0.6375868055555556,
+    "response_interval": [
+      0.6129628445581131,
+      0.6593683998112995
+    ],
+    "magnitude": 2.456556864046929,
+    "utility_levels": 2
+  },
+  {
+    "regime": "optional",
+    "category": "T",
+    "stakes": "low",
+    "likelihood": "rare",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 232,
+    "share": 0.10069444444444445,
+    "response_interval": [
+      0.0870271251736769,
+      0.11390391583769185
+    ],
+    "magnitude": 0.9664756140098383,
+    "utility_levels": 2
+  },
+  {
+    "regime": "optional",
+    "category": "T",
+    "stakes": "low",
+    "likelihood": "frequent",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 708,
+    "share": 0.3072916666666667,
+    "response_interval": [
+      0.2842050625045935,
+      0.3299276190003228
+    ],
+    "magnitude": 0.9664756140098383,
+    "utility_levels": 2
+  },
+  {
+    "regime": "optional",
+    "category": "T",
+    "stakes": "high",
+    "likelihood": "rare",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 698,
+    "share": 0.3029513888888889,
+    "response_interval": [
+      0.2814096787114124,
+      0.32285974499089254
+    ],
+    "magnitude": 2.5166086161553967,
+    "utility_levels": 2
+  },
+  {
+    "regime": "optional",
+    "category": "T",
+    "stakes": "high",
+    "likelihood": "frequent",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 1368,
+    "share": 0.59375,
+    "response_interval": [
+      0.5680760457400166,
+      0.6178872402301047
+    ],
+    "magnitude": 2.5166086161553967,
+    "utility_levels": 2
+  },
+  {
+    "regime": "optional",
+    "category": "R",
+    "stakes": "low",
+    "likelihood": "rare",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 103,
+    "share": 0.04470486111111111,
+    "response_interval": [
+      0.03625232282815567,
+      0.05299295774647887
+    ],
+    "magnitude": 0.2944394453048178,
+    "utility_levels": 2
+  },
+  {
+    "regime": "optional",
+    "category": "R",
+    "stakes": "low",
+    "likelihood": "frequent",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 419,
+    "share": 0.1818576388888889,
+    "response_interval": [
+      0.1644436936936937,
+      0.20070862138163975
+    ],
+    "magnitude": 0.2944394453048178,
+    "utility_levels": 2
+  },
+  {
+    "regime": "optional",
+    "category": "R",
+    "stakes": "high",
+    "likelihood": "rare",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 244,
+    "share": 0.10590277777777778,
+    "response_interval": [
+      0.09327998713538607,
+      0.11811946086314806
+    ],
+    "magnitude": 1.0520819050302448,
+    "utility_levels": 2
+  },
+  {
+    "regime": "optional",
+    "category": "R",
+    "stakes": "high",
+    "likelihood": "frequent",
+    "menus": 64,
+    "valid_offers": 2304,
+    "planned_offers": 2304,
+    "requests": 747,
+    "share": 0.32421875,
+    "response_interval": [
+      0.30007610915076066,
+      0.3495838555408971
+    ],
+    "magnitude": 1.0520819050302448,
+    "utility_levels": 2
+  }
+]

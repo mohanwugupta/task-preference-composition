@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "planned_trials": 92160,
+  "valid_final_responses": 91731,
+  "unique_menus": 640,
+  "original_final_probability_max_error": 3.3306690738754696e-16,
+  "source_prediction_files_checked": 36,
+  "source_calibration_files_checked": 14,
+  "all_grouped_splits_disjoint": true,
+  "original_files_changed": 0,
+  "forced_consequence_voi_identity_max_error": 1.1102230246251565e-15,
+  "bootstrap_direct_count_replay": true,
+  "standalone_scale_max_error": 8.881784197001252e-16,
+  "conditional_manual_magnitude_max_error": 0.0,
+  "new_API_calls": 0,
+  "new_spending_USD": 0,
+  "base_commit": "86f1e1be0931b63ce065d5711a3c91e106c8069b",
+  "root_README_sha256": "6e509e815a2cd51f43078d74a87efac4a2b70a42d896da259493ec0629ffe657"
+}

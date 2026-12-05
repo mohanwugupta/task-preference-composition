@@ -1,0 +1,202 @@
+[
+  {
+    "regime": "forced",
+    "arm": "self",
+    "model": "independently_revised_EU",
+    "n": 22625,
+    "planned": 23040,
+    "logloss": 0.5457415175683281,
+    "accuracy": 0.42934806629834255,
+    "scope": "Existing BC32-source-draw mixture;position and tie models trained only on grouped training menus;not directly equal to new point-bank comparison"
+  },
+  {
+    "regime": "forced",
+    "arm": "self",
+    "model": "zero_position_EU",
+    "n": 22625,
+    "planned": 23040,
+    "logloss": 0.5163566153721314,
+    "accuracy": 0.8917127071823204,
+    "scope": "Existing BC32-source-draw mixture;position and tie models trained only on grouped training menus;not directly equal to new point-bank comparison"
+  },
+  {
+    "regime": "forced",
+    "arm": "self",
+    "model": "EU_train_position",
+    "n": 22625,
+    "planned": 23040,
+    "logloss": 0.29821176048050113,
+    "accuracy": 0.8725745856353592,
+    "scope": "Existing BC32-source-draw mixture;position and tie models trained only on grouped training menus;not directly equal to new point-bank comparison"
+  },
+  {
+    "regime": "forced",
+    "arm": "self",
+    "model": "tie_sensitive",
+    "n": 22625,
+    "planned": 23040,
+    "logloss": 0.2356039883941978,
+    "accuracy": 0.8725745856353592,
+    "scope": "Existing BC32-source-draw mixture;position and tie models trained only on grouped training menus;not directly equal to new point-bank comparison"
+  },
+  {
+    "regime": "forced",
+    "arm": "self",
+    "model": "position_only",
+    "n": 22625,
+    "planned": 23040,
+    "logloss": 0.5142753573709936,
+    "accuracy": 0.7898342541436464,
+    "scope": "Existing BC32-source-draw mixture;position and tie models trained only on grouped training menus;not directly equal to new point-bank comparison"
+  },
+  {
+    "regime": "forced",
+    "arm": "random",
+    "model": "independently_revised_EU",
+    "n": 23026,
+    "planned": 23040,
+    "logloss": 0.604365626902784,
+    "accuracy": 0.37792061148267175,
+    "scope": "Existing BC32-source-draw mixture;position and tie models trained only on grouped training menus;not directly equal to new point-bank comparison"
+  },
+  {
+    "regime": "forced",
+    "arm": "random",
+    "model": "zero_position_EU",
+    "n": 23026,
+    "planned": 23040,
+    "logloss": 0.5730522535797076,
+    "accuracy": 0.8719708155997568,
+    "scope": "Existing BC32-source-draw mixture;position and tie models trained only on grouped training menus;not directly equal to new point-bank comparison"
+  },
+  {
+    "regime": "forced",
+    "arm": "random",
+    "model": "EU_train_position",
+    "n": 23026,
+    "planned": 23040,
+    "logloss": 0.33823305867183573,
+    "accuracy": 0.8594197863284982,
+    "scope": "Existing BC32-source-draw mixture;position and tie models trained only on grouped training menus;not directly equal to new point-bank comparison"
+  },
+  {
+    "regime": "forced",
+    "arm": "random",
+    "model": "tie_sensitive",
+    "n": 23026,
+    "planned": 23040,
+    "logloss": 0.278920409165527,
+    "accuracy": 0.8594197863284982,
+    "scope": "Existing BC32-source-draw mixture;position and tie models trained only on grouped training menus;not directly equal to new point-bank comparison"
+  },
+  {
+    "regime": "forced",
+    "arm": "random",
+    "model": "position_only",
+    "n": 23026,
+    "planned": 23040,
+    "logloss": 0.48769116367662635,
+    "accuracy": 0.8090853817423782,
+    "scope": "Existing BC32-source-draw mixture;position and tie models trained only on grouped training menus;not directly equal to new point-bank comparison"
+  },
+  {
+    "regime": "optional",
+    "arm": "self",
+    "model": "independently_revised_EU",
+    "n": 23040,
+    "planned": 23040,
+    "logloss": 0.9988878283414185,
+    "accuracy": 0.4401909722222222,
+    "scope": "Existing BC32-source-draw mixture;position and tie models trained only on grouped training menus;not directly equal to new point-bank comparison"
+  },
+  {
+    "regime": "optional",
+    "arm": "self",
+    "model": "zero_position_EU",
+    "n": 23040,
+    "planned": 23040,
+    "logloss": 1.0891787041601655,
+    "accuracy": 0.45186631944444444,
+    "scope": "Existing BC32-source-draw mixture;position and tie models trained only on grouped training menus;not directly equal to new point-bank comparison"
+  },
+  {
+    "regime": "optional",
+    "arm": "self",
+    "model": "EU_train_position",
+    "n": 23040,
+    "planned": 23040,
+    "logloss": 0.8829004763992325,
+    "accuracy": 0.6229166666666667,
+    "scope": "Existing BC32-source-draw mixture;position and tie models trained only on grouped training menus;not directly equal to new point-bank comparison"
+  },
+  {
+    "regime": "optional",
+    "arm": "self",
+    "model": "tie_sensitive",
+    "n": 23040,
+    "planned": 23040,
+    "logloss": 0.8829004763992325,
+    "accuracy": 0.6229166666666667,
+    "scope": "Existing BC32-source-draw mixture;position and tie models trained only on grouped training menus;not directly equal to new point-bank comparison"
+  },
+  {
+    "regime": "optional",
+    "arm": "self",
+    "model": "position_only",
+    "n": 23040,
+    "planned": 23040,
+    "logloss": 1.0134263631286267,
+    "accuracy": 0.5835069444444444,
+    "scope": "Existing BC32-source-draw mixture;position and tie models trained only on grouped training menus;not directly equal to new point-bank comparison"
+  },
+  {
+    "regime": "optional",
+    "arm": "random",
+    "model": "independently_revised_EU",
+    "n": 23040,
+    "planned": 23040,
+    "logloss": 1.0300111459040489,
+    "accuracy": 0.35360243055555557,
+    "scope": "Existing BC32-source-draw mixture;position and tie models trained only on grouped training menus;not directly equal to new point-bank comparison"
+  },
+  {
+    "regime": "optional",
+    "arm": "random",
+    "model": "zero_position_EU",
+    "n": 23040,
+    "planned": 23040,
+    "logloss": 1.0582727840261794,
+    "accuracy": 0.52421875,
+    "scope": "Existing BC32-source-draw mixture;position and tie models trained only on grouped training menus;not directly equal to new point-bank comparison"
+  },
+  {
+    "regime": "optional",
+    "arm": "random",
+    "model": "EU_train_position",
+    "n": 23040,
+    "planned": 23040,
+    "logloss": 1.02700013921269,
+    "accuracy": 0.3880642361111111,
+    "scope": "Existing BC32-source-draw mixture;position and tie models trained only on grouped training menus;not directly equal to new point-bank comparison"
+  },
+  {
+    "regime": "optional",
+    "arm": "random",
+    "model": "tie_sensitive",
+    "n": 23040,
+    "planned": 23040,
+    "logloss": 1.02700013921269,
+    "accuracy": 0.3880642361111111,
+    "scope": "Existing BC32-source-draw mixture;position and tie models trained only on grouped training menus;not directly equal to new point-bank comparison"
+  },
+  {
+    "regime": "optional",
+    "arm": "random",
+    "model": "position_only",
+    "n": 23040,
+    "planned": 23040,
+    "logloss": 1.0974002120581137,
+    "accuracy": 0.451953125,
+    "scope": "Existing BC32-source-draw mixture;position and tie models trained only on grouped training menus;not directly equal to new point-bank comparison"
+  }
+]

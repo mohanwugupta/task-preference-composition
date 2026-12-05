@@ -1,0 +1,34 @@
+[
+  {
+    "regime": "forced",
+    "n_categories": 5,
+    "slope": 0.13158808329408792,
+    "correlation": 0.9340017149584241,
+    "weight": 5,
+    "identifiable": true,
+    "response_correlation_interval": [
+      0.9075725340953844,
+      0.9542882649852068
+    ],
+    "combined_correlation_interval": [
+      0.9007137976318453,
+      0.9531560831430581
+    ]
+  },
+  {
+    "regime": "optional",
+    "n_categories": 5,
+    "slope": 0.13361295756153257,
+    "correlation": 0.9406589170147099,
+    "weight": 5,
+    "identifiable": true,
+    "response_correlation_interval": [
+      0.9169218795990519,
+      0.9590823195331944
+    ],
+    "combined_correlation_interval": [
+      0.911367264432332,
+      0.9595591213304157
+    ]
+  }
+]

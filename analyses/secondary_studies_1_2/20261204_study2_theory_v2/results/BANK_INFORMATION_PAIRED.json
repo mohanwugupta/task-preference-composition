@@ -1,0 +1,170 @@
+[
+  {
+    "regime": "forced",
+    "scheme": "pair",
+    "model": "category",
+    "original_loss": 1.0557046597423243,
+    "revised_loss": 1.055704659742325,
+    "difference": 3.295732154180464e-16,
+    "response_interval": [
+      8.661850263914347e-17,
+      5.759460993871914e-16
+    ],
+    "n": 23039,
+    "scope": "Point banks;paired heldout losses conditional on fits;no refit in this interval"
+  },
+  {
+    "regime": "forced",
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "original_loss": 1.0164158839588833,
+    "revised_loss": 1.0175618572337037,
+    "difference": 0.0011459732748202083,
+    "response_interval": [
+      0.0007486878697892509,
+      0.001565051667751248
+    ],
+    "n": 23039,
+    "scope": "Point banks;paired heldout losses conditional on fits;no refit in this interval"
+  },
+  {
+    "regime": "forced",
+    "scheme": "pair",
+    "model": "category_voi",
+    "original_loss": 0.9590552585952796,
+    "revised_loss": 0.9602911827776618,
+    "difference": 0.0012359241823821467,
+    "response_interval": [
+      0.000739774870276034,
+      0.0017691474730421538
+    ],
+    "n": 23039,
+    "scope": "Point banks;paired heldout losses conditional on fits;no refit in this interval"
+  },
+  {
+    "regime": "forced",
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "original_loss": 0.9569527821627637,
+    "revised_loss": 0.9578562621857201,
+    "difference": 0.0009034800229561917,
+    "response_interval": [
+      0.00035366896833955455,
+      0.0014934253116240756
+    ],
+    "n": 23039,
+    "scope": "Point banks;paired heldout losses conditional on fits;no refit in this interval"
+  },
+  {
+    "regime": "forced",
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "original_loss": 0.9535071132860755,
+    "revised_loss": 0.9554556527602284,
+    "difference": 0.0019485394741528786,
+    "response_interval": [
+      0.0014010177296704723,
+      0.0025378105852160416
+    ],
+    "n": 23039,
+    "scope": "Point banks;paired heldout losses conditional on fits;no refit in this interval"
+  },
+  {
+    "regime": "forced",
+    "scheme": "pair",
+    "model": "combined",
+    "original_loss": 0.9358384487501475,
+    "revised_loss": 0.9367283022586943,
+    "difference": 0.000889853508546689,
+    "response_interval": [
+      0.0005630354218196356,
+      0.0012226988094929025
+    ],
+    "n": 23039,
+    "scope": "Point banks;paired heldout losses conditional on fits;no refit in this interval"
+  },
+  {
+    "regime": "optional",
+    "scheme": "pair",
+    "model": "category",
+    "original_loss": 1.0516514402497763,
+    "revised_loss": 1.0516514402497756,
+    "difference": -5.553042593654645e-16,
+    "response_interval": [
+      -8.910792628460642e-16,
+      -2.1001333388386775e-16
+    ],
+    "n": 23040,
+    "scope": "Point banks;paired heldout losses conditional on fits;no refit in this interval"
+  },
+  {
+    "regime": "optional",
+    "scheme": "pair",
+    "model": "category_magnitude",
+    "original_loss": 1.0193789151326262,
+    "revised_loss": 1.0202684654120264,
+    "difference": 0.0008895502794001118,
+    "response_interval": [
+      0.0005226091608491177,
+      0.001258422126921936
+    ],
+    "n": 23040,
+    "scope": "Point banks;paired heldout losses conditional on fits;no refit in this interval"
+  },
+  {
+    "regime": "optional",
+    "scheme": "pair",
+    "model": "category_voi",
+    "original_loss": 0.9765275137111761,
+    "revised_loss": 0.9776564759029842,
+    "difference": 0.001128962191808264,
+    "response_interval": [
+      0.0008229334081765874,
+      0.0014630866798636532
+    ],
+    "n": 23040,
+    "scope": "Point banks;paired heldout losses conditional on fits;no refit in this interval"
+  },
+  {
+    "regime": "optional",
+    "scheme": "pair",
+    "model": "category_magnitude_voi",
+    "original_loss": 0.9734656660443487,
+    "revised_loss": 0.9743406577856746,
+    "difference": 0.0008749917413260383,
+    "response_interval": [
+      0.0004931250499152096,
+      0.0012718574109381554
+    ],
+    "n": 23040,
+    "scope": "Point banks;paired heldout losses conditional on fits;no refit in this interval"
+  },
+  {
+    "regime": "optional",
+    "scheme": "pair",
+    "model": "without_magnitude",
+    "original_loss": 0.969245038966731,
+    "revised_loss": 0.9709305438092432,
+    "difference": 0.0016855048425120066,
+    "response_interval": [
+      0.0012822357790516629,
+      0.00209818437869699
+    ],
+    "n": 23040,
+    "scope": "Point banks;paired heldout losses conditional on fits;no refit in this interval"
+  },
+  {
+    "regime": "optional",
+    "scheme": "pair",
+    "model": "combined",
+    "original_loss": 0.9536546356680601,
+    "revised_loss": 0.9546170510771078,
+    "difference": 0.0009624154090477553,
+    "response_interval": [
+      0.0006092595734438913,
+      0.0013164738252508064
+    ],
+    "n": 23040,
+    "scope": "Point banks;paired heldout losses conditional on fits;no refit in this interval"
+  }
+]

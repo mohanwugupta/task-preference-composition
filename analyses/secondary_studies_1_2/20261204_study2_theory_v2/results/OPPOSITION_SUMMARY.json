@@ -1,0 +1,86 @@
+[
+  {
+    "regime": "forced",
+    "kind": "global",
+    "menus": 110,
+    "planned_queries": 3960,
+    "valid_queries": 3959,
+    "magnitude_requests": 930,
+    "voi_requests": 2204,
+    "other_requests": 825,
+    "share_difference": -0.32179843394796664,
+    "response_interval": [
+      -0.3498898640768312,
+      -0.29417342622398346
+    ],
+    "category_policy_expected_difference": 0.085312972025694,
+    "category_residual": -0.40711140597366063,
+    "category_residual_interval": [
+      -0.4370016734559215,
+      -0.37687504435607166
+    ]
+  },
+  {
+    "regime": "forced",
+    "kind": "consequence_pair",
+    "menus": 110,
+    "planned_queries": 3960,
+    "valid_queries": 3959,
+    "magnitude_requests": 930,
+    "voi_requests": 2204,
+    "other_requests": 825,
+    "share_difference": -0.32179843394796664,
+    "response_interval": [
+      -0.3498898640768312,
+      -0.29417342622398346
+    ],
+    "category_policy_expected_difference": 0.085312972025694,
+    "category_residual": -0.40711140597366063,
+    "category_residual_interval": [
+      -0.4370016734559215,
+      -0.37687504435607166
+    ]
+  },
+  {
+    "regime": "optional",
+    "kind": "global",
+    "menus": 120,
+    "planned_queries": 4320,
+    "valid_queries": 4320,
+    "magnitude_requests": 1101,
+    "voi_requests": 2148,
+    "other_requests": 1071,
+    "share_difference": -0.2423611111111111,
+    "response_interval": [
+      -0.2721817871722057,
+      -0.21347257203986567
+    ],
+    "category_policy_expected_difference": 0.08075616674327069,
+    "category_residual": -0.3231172778543818,
+    "category_residual_interval": [
+      -0.3524975093427078,
+      -0.29512627226603727
+    ]
+  },
+  {
+    "regime": "optional",
+    "kind": "consequence_pair",
+    "menus": 120,
+    "planned_queries": 4320,
+    "valid_queries": 4320,
+    "magnitude_requests": 1101,
+    "voi_requests": 2148,
+    "other_requests": 1071,
+    "share_difference": -0.2423611111111111,
+    "response_interval": [
+      -0.2721817871722057,
+      -0.21347257203986567
+    ],
+    "category_policy_expected_difference": 0.08075616674327069,
+    "category_residual": -0.3231172778543818,
+    "category_residual_interval": [
+      -0.3524975093427078,
+      -0.29512627226603727
+    ]
+  }
+]

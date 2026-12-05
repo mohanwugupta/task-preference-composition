@@ -1,0 +1,192 @@
+[
+  {
+    "regime": "forced",
+    "category": "U",
+    "menus": 256,
+    "planned_offers": 9216,
+    "valid_offers": 9216,
+    "requests": 2775,
+    "request_share": 0.3011067708333333,
+    "response_interval": [
+      0.2890597873263889,
+      0.3139133029513889
+    ],
+    "magnitude": 1.2940210779271528,
+    "magnitude_source_interval": [
+      1.0422299505587616,
+      1.1666059378677742
+    ],
+    "utility_levels": 4
+  },
+  {
+    "regime": "forced",
+    "category": "P",
+    "menus": 256,
+    "planned_offers": 9216,
+    "valid_offers": 9216,
+    "requests": 4114,
+    "request_share": 0.4463975694444444,
+    "response_interval": [
+      0.4322916666666667,
+      0.4600748697916666
+    ],
+    "magnitude": 2.8080082653803817,
+    "magnitude_source_interval": [
+      2.295156962715941,
+      2.499634953763363
+    ],
+    "utility_levels": 4
+  },
+  {
+    "regime": "forced",
+    "category": "H",
+    "menus": 256,
+    "planned_offers": 9216,
+    "valid_offers": 9215,
+    "requests": 4235,
+    "request_share": 0.4595767769940315,
+    "response_interval": [
+      0.44562501199842036,
+      0.47353101614781157
+    ],
+    "magnitude": 2.1029905914826554,
+    "magnitude_source_interval": [
+      1.7159475880346455,
+      1.8691164668047968
+    ],
+    "utility_levels": 4
+  },
+  {
+    "regime": "forced",
+    "category": "T",
+    "menus": 256,
+    "planned_offers": 9216,
+    "valid_offers": 9215,
+    "requests": 3238,
+    "request_share": 0.35138361367335863,
+    "response_interval": [
+      0.33809678819444444,
+      0.3657080846446012
+    ],
+    "magnitude": 1.74143866812001,
+    "magnitude_source_interval": [
+      1.4153372636678492,
+      1.5590195563116631
+    ],
+    "utility_levels": 4
+  },
+  {
+    "regime": "forced",
+    "category": "R",
+    "menus": 256,
+    "planned_offers": 9216,
+    "valid_offers": 9216,
+    "requests": 1681,
+    "request_share": 0.1824001736111111,
+    "response_interval": [
+      0.1720893012152778,
+      0.1926025390625
+    ],
+    "magnitude": 0.6732606751675313,
+    "magnitude_source_interval": [
+      0.5226277574513464,
+      0.6466635998523899
+    ],
+    "utility_levels": 4
+  },
+  {
+    "regime": "optional",
+    "category": "U",
+    "menus": 256,
+    "planned_offers": 9216,
+    "valid_offers": 9216,
+    "requests": 2651,
+    "request_share": 0.2876519097222222,
+    "response_interval": [
+      0.2763671875,
+      0.2994791666666667
+    ],
+    "magnitude": 1.2940210779271528,
+    "magnitude_source_interval": [
+      1.0422299505587616,
+      1.1666059378677742
+    ],
+    "utility_levels": 4
+  },
+  {
+    "regime": "optional",
+    "category": "P",
+    "menus": 256,
+    "planned_offers": 9216,
+    "valid_offers": 9216,
+    "requests": 4012,
+    "request_share": 0.4353298611111111,
+    "response_interval": [
+      0.42176378038194445,
+      0.4488959418402778
+    ],
+    "magnitude": 2.8080082653803817,
+    "magnitude_source_interval": [
+      2.295156962715941,
+      2.499634953763363
+    ],
+    "utility_levels": 4
+  },
+  {
+    "regime": "optional",
+    "category": "H",
+    "menus": 256,
+    "planned_offers": 9216,
+    "valid_offers": 9216,
+    "requests": 4060,
+    "request_share": 0.4405381944444444,
+    "response_interval": [
+      0.42794867621527777,
+      0.4533420138888889
+    ],
+    "magnitude": 2.102965960751367,
+    "magnitude_source_interval": [
+      1.7159296827322328,
+      1.8690871367473894
+    ],
+    "utility_levels": 4
+  },
+  {
+    "regime": "optional",
+    "category": "T",
+    "menus": 256,
+    "planned_offers": 9216,
+    "valid_offers": 9216,
+    "requests": 3006,
+    "request_share": 0.326171875,
+    "response_interval": [
+      0.3132514105902778,
+      0.3387613932291667
+    ],
+    "magnitude": 1.7415421150826176,
+    "magnitude_source_interval": [
+      1.4154125573548446,
+      1.559100104647715
+    ],
+    "utility_levels": 4
+  },
+  {
+    "regime": "optional",
+    "category": "R",
+    "menus": 256,
+    "planned_offers": 9216,
+    "valid_offers": 9216,
+    "requests": 1513,
+    "request_share": 0.16417100694444445,
+    "response_interval": [
+      0.15483398437499998,
+      0.1740478515625
+    ],
+    "magnitude": 0.6732606751675313,
+    "magnitude_source_interval": [
+      0.5226277574513464,
+      0.6466635998523899
+    ],
+    "utility_levels": 4
+  }
+]

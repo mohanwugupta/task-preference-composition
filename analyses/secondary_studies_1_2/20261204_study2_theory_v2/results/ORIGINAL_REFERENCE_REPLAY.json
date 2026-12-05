@@ -1,0 +1,10 @@
+[
+  {
+    "regime": "forced",
+    "max_absolute_error": 2.1316282072803006e-14
+  },
+  {
+    "regime": "optional",
+    "max_absolute_error": 2.1316282072803006e-14
+  }
+]
